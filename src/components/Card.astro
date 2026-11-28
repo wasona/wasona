@@ -1,21 +1,17 @@
 ---
 import { postsById } from "@/lib/content";
 
-// import fs from "fs";
-
 interface Props {
   url: string;
 }
 const { url } = Astro.props;
 
-// const sites: Record<string, Record<string, string>> = JSON.parse(
-//   fs.readFileSync("content/sites.json", "utf-8"),
-// );
-// const { img, title, desc } = Object.keys(sites).includes(url)
-//   ? sites[url]
-//   : { img: "", title: "", desc: "" };
-
-let img = `/icons/${url.split("/")[1]}.png`;
+const icons = import.meta.glob<string>("../icons/*.svg", {
+  eager: true,
+  query: "?raw",
+  import: "default",
+});
+const icon = icons[`../icons/${url.split("/")[1]}.svg`];
 let post = postsById.get(url)!;
 let title = post.data.title;
 let desc = post.data.description;
@@ -36,7 +32,7 @@ let desc = post.data.description;
   /*.card:hover {
     background-color: var(--bg-1);
   }*/
-  .card:hover img {
+  .card:hover :global(svg) {
     transform: scale(1.1);
   }
   .title {
@@ -51,9 +47,9 @@ let desc = post.data.description;
   a:hover {
     color: unset !important;
   }
-  img {
+  .icon :global(svg) {
     width: 100%;
-    border-radius: 15px;
+    display: block;
     transition: all 0.1s ease;
     opacity: 0.9;
   }
@@ -66,7 +62,7 @@ let desc = post.data.description;
 
 <a class="card" href={`/${url}`}>
   <div class="sp">
-    {img && <img src={img} />}
+    {icon && <span class="icon" set:html={icon} />}
   </div>
   <div>
     <span class="title" set:html={title} />
