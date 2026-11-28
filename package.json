@@ -5,6 +5,7 @@
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
+    "practice:sync": "node scripts/sync-practice.mjs",
     "test:languages": "node --experimental-strip-types tests/language-recommendations.test.mjs",
     "preview": "astro preview",
     "astro": "astro",
