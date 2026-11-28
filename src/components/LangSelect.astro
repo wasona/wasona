@@ -39,14 +39,25 @@ const languageLinks = langs
   nav a {
     text-decoration: none;
   }
-  .selector-actions,
   .recommendations {
     display: inline;
   }
   .all-language-list {
+    columns: 155px 4;
+    column-gap: 0;
     padding-top: 20px;
     margin-top: 20px;
     border-top: 3px dotted var(--accent);
+  }
+  .all-language-list a,
+  .all-language-list strong {
+    display: block;
+    break-inside: avoid;
+    padding: 5px;
+    text-align: left;
+    text-transform: capitalize;
+    white-space: normal;
+    overflow-wrap: anywhere;
   }
   :global(html.language-selector-js) .all-language-list:not([data-open]) {
     display: none;
@@ -86,9 +97,9 @@ const languageLinks = langs
   <div class="selector-actions">
     {
       currentPageLang === "en" ? (
-        <strong lang="en">English</strong>
+        <strong lang="en" data-default-language>English</strong>
       ) : (
-        <a href={getRelativeLocaleUrl("en")} lang="en">English</a>
+        <a href={getRelativeLocaleUrl("en")} lang="en" data-default-language>English</a>
       )
     }
     <span class="recommendations" data-recommendations></span>
@@ -100,17 +111,13 @@ const languageLinks = langs
       : <a href="/translate/">Add language</a>}
     <div class="all-language-list" id={listId} role="region" aria-labelledby={toggleId} data-all-language-list>
       {
-        languageLinks
-          .map(({ code, name, url }) =>
-            code === currentPageLang ? (
-              <strong lang={code} dir="auto" data-language-option={code}>{name}</strong>
-            ) : (
-              <a href={url} lang={code} dir="auto" data-language-option={code}>{name}</a>
-            ),
-          )
-          .reduce((previous, current) => (
-            <>{previous}<b class="separator" aria-hidden="true">{" · "}</b>{current}</>
-          ))
+        languageLinks.map(({ code, name, url }) =>
+          code === currentPageLang ? (
+            <strong lang={code} dir="auto" data-language-option={code}>{name}</strong>
+          ) : (
+            <a href={url} lang={code} dir="auto" data-language-option={code}>{name}</a>
+          ),
+        )
       }
     </div>
   </div>
@@ -118,8 +125,8 @@ const languageLinks = langs
 
 <script>
   import timeZoneData from "@/data/timezone-countries.json";
-  import fallbackLanguagesByZone from "@/data/timezone-language-fallbacks.json";
-  import { recommendLanguages, type LanguageMetadata } from "@/lib/language-recommendations";
+import fallbackLanguagesByZone from "@/data/timezone-language-fallbacks.json";
+import { recommendLanguages, type LanguageMetadata } from "@/lib/language-recommendations";
 
   const constructedLanguages = ["isv", "eo"];
   const disclosureStorageKey = "wasona:language-selector:open";
@@ -172,6 +179,9 @@ const languageLinks = langs
     });
     const container = selector.querySelector<HTMLElement>("[data-recommendations]");
     if (!container) return;
+    const noRecommendations = recommendations.length === 0;
+    selector.querySelector<HTMLElement>("[data-default-language]")?.toggleAttribute("hidden", noRecommendations);
+    selector.querySelector<HTMLElement>(".toggle-separator")?.toggleAttribute("hidden", noRecommendations);
 
     for (const code of recommendations) {
       const option = selector.querySelector<HTMLElement>(`[data-language-option="${code}"]`);
