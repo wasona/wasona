@@ -71,14 +71,13 @@ practice:
     junkChips: ["e"]
 ---
 
+import Link from "@/components/Link.astro";
 import Sentence from "@/components/Sentence.astro";
 import List from "@/components/List.astro";
 import Word from "@/components/Word.astro";
 import Practice from "@/components/Practice.astro";
 
-## Namen
-
-Dingen aanwijzen is goed en wel, maar soms is het fijn om wat specifieker te zijn. Ik presenteer: namen! Een revolutionaire technologie waarmee je kunt praten over iemand of iets in het bijzonder.
+Dingen aanwijzen is goed en wel, maar soms is het fijn om wat specifieker te zijn. Ik presenteer: namen! Een revolutionaire technologie waarmee je kunt praten over iemand of iets in het bijzonder. Deze woorden beschrijven dingen die vaak namen dragen:
 
 {/* A note for translators */}
 {/*
@@ -86,8 +85,6 @@ Dingen aanwijzen is goed en wel, maar soms is het fijn om wat specifieker te zij
   to be a TV presenter trying to sell you something. Feel free
   to adapt the joke or drop it, at your discretion.
 */}
-
-Deze woorden beschrijven dingen die vaak namen dragen:
 
 <List>
   <Word sl="nimi" m="naam, woord" />
@@ -151,6 +148,6 @@ Tijd om te oefenen hoe je de nieuwe woorden en namen in zinnen gebruikt:
 
 <Practice exercises={frontmatter.practice} />
 
-## See also
-* [Q: wat is mijn naam in het Toki Pona?](/en/make-a-name/)
-* [Q: namen zien er zo lang uit in sitelen pona; hoe kan ik ze korter schrijven?](/en/simpler-cartouches/)
+## Zie ook
+* <Link url="make-a-name" />
+* <Link url="simpler-cartouches" />

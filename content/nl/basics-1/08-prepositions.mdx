@@ -73,12 +73,11 @@ practice:
     junkChips: ["tawa"]
 ---
 
+import Link from "@/components/Link.astro";
 import Sentence from "@/components/Sentence.astro";
 import List from "@/components/List.astro";
 import Word from "@/components/Word.astro";
 import Practice from "@/components/Practice.astro";
-
-## Voorzetsels
 
 Nu we een paar landen kennen, kunnen we het over reizen hebben! Maar hoe zeg je “gaan naar” en “komen uit”? Daarvoor hebben we werkwoorden en voorzetsels nodig:
 
@@ -87,6 +86,11 @@ Nu we een paar landen kennen, kunnen we het over reizen hebben! Maar hoe zeg je 
   <Word sl="pana" m="geven, neerzetten" />
   <Word sl="kama" m="komen, arriveren" />
   <Word sl="awen" m="blijven, beschermen" />
+</List>
+
+Next to these verbs you will often find prepositions:
+
+<List>
   <Word sl="tawa" m="naar" />
   <Word sl="lon" m="in, op, bij" />
   <Word sl="tan" m="uit, van, omdat" />
@@ -164,6 +168,6 @@ Laten we wat oefenen met de volgende zinnen:
 
 <Practice exercises={frontmatter.practice} />
 
-## See also
-* [Q: moet ik taal- en landnamen uit het hoofd leren?](/en/languages-countries/)
-* [Q: is de constructie ‘jan li toki Netelan’ niet een beetje raar?](/en/named-verbs/)
+## Zie ook
+* <Link url="languages-countries" />
+* <Link url="named-verbs" />

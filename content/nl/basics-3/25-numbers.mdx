@@ -44,6 +44,7 @@ practice:
     alsoAccept: ["mun nanpa tu tu li open."]
 ---
 
+import Link from "@/components/Link.astro";
 import Sentence from "@/components/Sentence.astro";
 import List from "@/components/List.astro";
 import Word from "@/components/Word.astro";
@@ -103,4 +104,4 @@ Maar dit zijn *rangtelwoorden*: die drukken een hoeveelheid uit. Er zijn ook *ra
 <Practice exercises={frontmatter.practice} />
 
 ## Zie ook
-* [Q: hoe praat ik over grote getallen?](/en/large-numbers/)
+* <Link url="large-numbers" />

@@ -70,12 +70,11 @@ practice:
     alsoAccept: ["jan musi li alasa e jan weka."]
 ---
 
+import Link from "@/components/Link.astro";
 import Sentence from "@/components/Sentence.astro";
 import List from "@/components/List.astro";
 import Word from "@/components/Word.astro";
 import Practice from "@/components/Practice.astro";
-
-## Bezigheden
 
 Laten we nog een paar woorden leren voor dingen die je kunt doen!
 
@@ -124,10 +123,12 @@ In het Nederlands noem je deze *hulpwerkwoorden*. Het Toki Pona heeft net zo'n s
 Slechts een paar Toki-Pona-werkwoorden mogen voorwerkwoorden zijn. Hier heb je de rest:
 
 <List>
-  <Word sl="wile" m="willen ..." />
-  <Word sl="ken" m="kunnen ..." />
-  <Word sl="alasa" m="proberen te ..." />
+  <Word sl="wile" m="to want to ...; to want, to require" />
+  <Word sl="ken" m="to be able to ...; to allow, to be possible" />
+  <Word sl="alasa" m="to try to ...; to seek, to hunt, to gather" />
 </List>
+
+Just like **󱤖 kama** and **󱤈 awen**, they can be both preverbs and normal verbs!
 
 Voorwerkwoorden zijn erg veelzijdig! Hier zijn we een paar constructies met voorwerkwoorden erin:
 
@@ -152,5 +153,5 @@ Laten we eens proberen om voorwerkwoorden in een zin te gebruiken:
 
 <Practice exercises={frontmatter.practice} />
 
-## See also
-* [Q: zijn er nog meer voorwerkwoorden?](/en/more-preverbs/)
+## Zie ook
+* <Link url="more-preverbs" />

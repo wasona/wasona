@@ -7,6 +7,7 @@ description: "Lees je eerste verhaal in het Toki Pona!"
 import Tabbed from "@/components/Tabbed.astro";
 import Row from "@/components/Row.astro";
 import { KALAMA } from "@/lib/audio";
+import AudioPlayer from "@/components/AudioPlayer.astro";
 
 Zelfstandige naamwoorden, werkwoorden, bijvoeglijke naamwoorden, voornaamwoorden, voorzetsels, voorwerkwoorden -- je hebt ondertussen al een hoop geleerd! Tijd voor een onderbreking. Zoals je weet richt taalonderwijs zich er vaak op om zin na zin in je hoofd te stampen. Maar goed worden in een taal draait niet alleen om oefenen, oefenen, oefenen. Het draait ook om luisteren, lezen en met mensen praten.
 
@@ -16,7 +17,7 @@ In deze les lezen we een kort verhaal in het Toki Pona! Het gebruikt alleen maar
 
 Luister naar de opname, en lees ondertussen mee met de tekst.
 
-<audio controls preload src={`${KALAMA}/kala-asi/story/1.mp3`} />
+<AudioPlayer src={`${KALAMA}/kala-asi/story/1.mp3`} />
 
 Probeer, nadat je geluisterd hebt, de tekst zelf voor te lezen. Kijk of je de betekenis van de tekst kunt volgen! Heb je genoeg lezen en luisteren geoefend, dan kun je de vertaling bekijken!
 
@@ -39,7 +40,7 @@ Probeer, nadat je geluisterd hebt, de tekst zelf voor te lezen. Kijk of je de be
 
 ## deel 2: waso li kalama
 
-<audio controls preload src={`${KALAMA}/kala-asi/story/2.mp3`} />
+<AudioPlayer src={`${KALAMA}/kala-asi/story/2.mp3`} />
 
 <Tabbed id="2">
   <Row sl="waso lili suwi li kama." m="Er kwam een schattige kleine mus." />
@@ -55,7 +56,7 @@ Probeer, nadat je geluisterd hebt, de tekst zelf voor te lezen. Kijk of je de be
 
 ## deel 3: waso li moku pona
 
-<audio controls preload src={`${KALAMA}/kala-asi/story/3.mp3`} />
+<AudioPlayer src={`${KALAMA}/kala-asi/story/3.mp3`} />
 
 <Tabbed id="3">
   <Row sl="ni li ike tawa soweli Mumu." m="Dit maakte Mumu verdrietig." />
@@ -65,8 +66,6 @@ Probeer, nadat je geluisterd hebt, de tekst zelf voor te lezen. Kijk of je de be
   <Row sl="waso li moku e pipi." m="De mus at het insect." />
   <Row sl="ni li pona tawa ona." m="Dit verdreef zijn honger." />
 </Tabbed>
-
-Je merkt misschien dat de vertaling niet zo letterlijk is als bij de voorbeeldzinnen! Dit komt vaak voor. Zodra je een verhaal met meerdere zinnen hebt, helpen ze elkaar verder.
 
 Vond je een van de Toki-Pona-zinnen of de vertalingen onduidelijk? Misschien begrijp je ze nog steeds niet helemaal? Goed zo! Dat hoort ook bij leren. En dit is waar de community kan helpen. Word lid van een actieve Toki-Pona-groep, laat ze de zinnen zien, en vraag om advies. Er zijn altijd mensen die graag helpen!
 
@@ -78,3 +77,13 @@ Vond je een van de Toki-Pona-zinnen of de vertalingen onduidelijk? Misschien beg
   Please note that these two spaces are mostly English-speaking.
   If your language has a healthy Toki Pona community, you may add it here.
 */}
+
+## How to say deer without a word for deer
+
+Interestingly, English and Toki Pona don't match up precisely! A deer and a sparrow in English become "animal" and "bird" in Toki Pona. Why is that?
+
+We only keep the details that matter to get the idea across. Our story wouldn't change if soweli Mumu was a cow, or a squirrel, or a monkey. The reader imagines any animal they want. We do the same in English a little bit: you can imagine waso Siju's feathers in any colour, because it's not important to the story.
+
+What if we continue the story and it becomes important? Then new details will make the picture clearer. Maybe later in the story, waso Siju flies away -- now we know he's not an ostrich. Maybe soweli Mumu's dad has antlers -- now we know she's not a squirrel.
+
+We paint the picture one new detail at a time, until it's specific enough. This way, our 130ish words can come together to describe anything. You already know 40 of them, so keep going!

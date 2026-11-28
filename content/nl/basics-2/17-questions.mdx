@@ -69,12 +69,11 @@ practice:
     junkChips: ["e"]
 ---
 
+import Link from "@/components/Link.astro";
 import Sentence from "@/components/Sentence.astro";
 import List from "@/components/List.astro";
 import Word from "@/components/Word.astro";
 import Practice from "@/components/Practice.astro";
-
-## Vragen
 
 Er zijn grofweg twee soorten vragen:
 
@@ -137,12 +136,33 @@ We hebben zojuist geleerd dat **󱥙 seme** “wat?” betekent, en dat is het b
   <Sentence sl="soweli li utala e jan Ema." m="Het dier viel Emma aan." />
 </List>
 
-Je ziet dat **󱥙 seme** hier vervangen wordt door het antwoord -- de rest van de zin blijft in dezelfde volgorde staan! Dat is anders dan in het Nederlands: daar hussel je de woorden in de vraag zodat het vraagwoord voorop staat. Toki Pona doet dat dus niet.
+The question and answer look exactly the same, except the answer appears in place of **󱥙 seme**. Everything else in the sentence stays in the same order! This is unlike English, where question words (wh-words) move themselves first in the sentence.
+
+{/* A note for translators */}
+{/*
+  If your language has the same word order in questions and statements,
+  highlight this as a similarity between Toki Pona and your language.
+*/}
+
+Protip: if you're ever not sure how to use **󱥙 seme**, imagine with a possible reply first, and then replace the answer in that reply with **󱥙 seme**. Convenient!
+
+<List>
+  <Sentence
+    sp="󱤛󱤧󱤘󱤖󱤜"
+    sl="kiwen li ken kama <u>ko</u>."
+    m="Rock can turn into sand."
+  />
+  <Sentence
+    sp="󱤛󱤧󱤘󱤖󱥙"
+    sl="kiwen li ken kama <u>seme</u>?"
+    m="What can rock turn into?"
+  />
+</List>
 
 <Practice exercises={frontmatter.practice} />
 
-## See also
-* [Q: hoe zeg ik 'doen'?](/en/doing/)
+## Zie ook
+* <Link url="doing" />
 
 {/* A note for translators */}
 {/* By "to do", I mean a generic activity. See above. */}
