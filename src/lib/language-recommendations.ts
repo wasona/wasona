@@ -14,11 +14,6 @@ export interface RecommendationSources {
   fallbackAliases: Record<string, string>;
 }
 
-const languageAliases: Record<string, string> = {
-  in: "id",
-  iw: "he",
-};
-
 export function recommendLanguages({
   languages,
   constructedLanguages,
@@ -28,6 +23,7 @@ export function recommendLanguages({
   fallbackLanguagesByZone,
   fallbackAliases,
 }: RecommendationSources): string[] {
+  const languageAliases: Record<string, string> = { in: "id", iw: "he" };
   const recommendations: string[] = [];
 
   function add(code: string) {

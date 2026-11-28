@@ -53,7 +53,8 @@ const prevnext = post.filePath!.includes("index.md")
   lang={lang}
 >
   <SessionRestore slot="head"></SessionRestore>
-  <PageNav prevnext={prevnext} current={post.id} slot="pagenav" />
+  {prevnext && <PageNav prevnext={prevnext} current={post.id} slot="pagenav" />}
+  {!prevnext && <PageNav current={post.id} />}
   <Content />
 </Layout>
 <AndroidNav></AndroidNav>
