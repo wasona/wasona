@@ -3,38 +3,94 @@ slug: "ru/08"
 title: "занятие 8: предлоги"
 description: "Выучим weka, pana, kama, awen, tawa, lon, tan!"
 practice:
+- title: "1. Слова"
+  tasks:
+  - l1: "убрать"
+    l2: "weka"
+    junkChips: ["pana", "kama", "ma"]
+  - l1: "дать"
+    l2: "pana"
+    junkChips: ["weka", "awen", "sona"]
+  - l1: "прийти"
+    l2: "kama"
+    junkChips: ["weka", "awen", "pana"]
+  - l1: "остаться"
+    l2: "awen"
+    junkChips: ["kama", "weka", "pana"]
+  - l1: "к (чему-то)"
+    l2: "tawa"
+    junkChips: ["lon", "e", "tan"]
+  - l1: "в, на (чём-то)"
+    l2: "lon"
+    junkChips: ["e", "tan", "tawa"]
+  - l1: "от (чего-то)"
+    l2: "tan"
+    junkChips: ["tawa", "lon", "e"]
+- title: "2. Повторение"
+  tasks:
   - l1: "в Англии"
     l2: "lon ma Inli"
   - l1: "к Али"
     l2: "tawa jan Ali"
   - l1: "Ты устраняешь букашку из дома."
     l2: "sina weka e pipi tan tomo."
+    junkChips: ["li"]
   - l1: "Растения нравятся мне."
     l2: "kasi li pona tawa mi."
+    junkChips: ["e"]
   - l1: "Я дала птице гусеницу."
     l2: "mi pana e pipi tawa waso."
+    junkChips: ["li"]
   - l1: "Люди остаются дома. (в доме.)"
     l2: "jan li awen lon tomo."
+    junkChips: ["e"]
   - l1: "Ной отправляется во Францию."
     l2: "jan Nowa li tawa ma Kanse."
+    junkChips: ["e"]
   - l1: "Торонто находится в Канаде."
     l2: "ma tomo Towano li lon ma Kanata."
+    junkChips: ["e"]
+    alsoAccept: ["ma Towano li lon ma Kanata."]
+- title: "3. Ещё практика"
+  tasks:
+  - l1: "В ресторане птица."
+    l2: "waso li lon tomo moku."
+    junkChips: ["e"]
+  - l1: "Моя кошка от меня убежала."
+    l2: "soweli mi li weka tan mi."
+    junkChips: ["e"]
+  - l1: "Я остаюсь ради тебя."
+    l2: "mi awen tan sina."
+    junkChips: ["e"]
+  - l1: "География мне важна."
+    l2: "sona ma li suli tawa mi."
+    junkChips: ["e"]
+  - l1: "Сан-Франциско находится в США."
+    l2: "ma Sanpansiko li lon ma Mewika."
+    junkChips: ["e"]
+  - l1: "Птица защищает своё гнездо."
+    l2: "waso li awen e tomo ona."
+    junkChips: ["tawa"]
 ---
 
+import Link from "@/components/Link.astro";
 import Sentence from "@/components/Sentence.astro";
 import List from "@/components/List.astro";
 import Word from "@/components/Word.astro";
 import Practice from "@/components/Practice.astro";
 
-## Предлоги
-
-Раз уж теперь мы знаем ряд стран, поговорим о путешествиях! Но как сказать «поехать в» или «приехать из»? Для этого нам понадобятся предлоги и несколько новых глаголов:
+Раз уж теперь мы знаем несколько стран, поговорим о путешествиях! Но как сказать «поехать в» или «приехать из»? Для этого нам понадобится немного новых глаголов:
 
 <List>
-  <Word sl="weka" m="избавиться, уйти; отсутствующий, прочь" />
+  <Word sl="weka" m="убрать, уйти; отсутствующий, прочь" />
   <Word sl="pana" m="давать, класть" />
   <Word sl="kama" m="приходить, прибывать" />
   <Word sl="awen" m="оставаться, защищать" />
+</List>
+
+Рядом с этими глаголами часто встречаются предлоги:
+
+<List>
   <Word sl="tawa" m="к (кому-то, чему-то)" />
   <Word sl="lon" m="в, на (чём-то)" />
   <Word sl="tan" m="из, от, по причине (кого-то, чего-то)" />
@@ -59,11 +115,11 @@ _Предлог_ — это слово, которое ставится пере
   />
 </List>
 
-Во-вторых, что если мы хотим сказать _только_ о местоположении или направлении _без_ какого-либо действия? Это тоже возможно. Предложные фразы могут идти сразу после **󱤧 li** и сами выступать в роли сказуемого. Находясь в сказуемом, эти предлоги означают: **󱥩 tawa** — «направляться куда-то», **󱤬 lon** — «находиться где-то», **󱥧 tan** — «быть откуда-то»:
+Во-вторых, что если мы хотим сказать _только_ о местоположении или направлении _без_ какого-либо действия? Это тоже возможно. Предложные фразы могут идти сразу после **󱤧 li** и сами выступать в роли сказуемого. Находясь в сказуемом, эти предлоги означают: **󱥩 tawa** -- «направляться куда-то», **󱤬 lon** -- «находиться где-то», **󱥧 tan** -- «быть откуда-то»:
 
 <List>
   <Sentence sl="jan Ema li tawa ma Nijon." m="Эмма едет в Японию." />
-  <Sentence sl="jan Nina li lon ma Lusi." m="Нина находится в России." />
+  <Sentence sl="jan Nina li lon ma Lusi." m="Нина в России." />
   <Sentence sl="jan Mili li tan ma Kanse." m="Милли из Франции." />
 </List>
 
@@ -80,7 +136,7 @@ _Предлог_ — это слово, которое ставится пере
   />
   <Sentence
     sl="soweli suwi li pona tawa mi."
-    m="Милые животные — это хорошо мне.<br />(Мне нравятся милые животные.)"
+    m="Милые животные хороши для меня.<br />(Мне нравятся милые животные.)"
   />
   <Sentence sl="jan Nowa li toki tawa jan Ema." m="Ной говорит Эмме." />
   <Sentence
@@ -91,6 +147,6 @@ _Предлог_ — это слово, которое ставится пере
 
 <Practice exercises={frontmatter.practice} />
 
-## See also
-* [Q: нужно ли заучивать названия стран и языков?](/ru/languages-countries/)
-* [Q: не звучит ли 'jan li toki Inli' как-то странно?](/ru/named-verbs/)
+## См. также
+* <Link url="languages-countries" />
+* <Link url="named-verbs" />

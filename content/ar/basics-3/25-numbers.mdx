@@ -3,6 +3,25 @@ slug: "ar/25"
 title: "الدرس الخامس والعشرون: الأرقام"
 description: "تعلّم nanpa, wan, tu, ale, kipisi!"
 practice:
+- title: "1. المفردات"
+  tasks:
+  - l1: "رقم"
+    l2: "nanpa"
+    junkChips: ["mute", "sama", "li"]
+  - l1: "واحد"
+    l2: "wan"
+    junkChips: ["pini", "nasin", "ni"]
+  - l1: "إثنان"
+    l2: "tu"
+    junkChips: ["sama", "mute", "kipisi"]
+  - l1: "جميع"
+    l2: "ale"
+    junkChips: ["kala", "linja", "ala"]
+  - l1: "قص"
+    l2: "kipisi"
+    junkChips: ["anu", "ken", "weka"]
+- title: "2. راجع"
+  tasks:
   - l1: "ثمانية"
     l2: "luka tu wan"
     junkChips: ["tu"]
@@ -15,6 +34,7 @@ practice:
   - l1: "يمكنني أن أتكلّم ثلاث لغات."
     l2: "mi sona e toki tu wan."
     junkChips: ["luka"]
+    alsoAccept: ["mi sona toki tu wan."]
   - l1: "5 يورو"
     l2: "mani luka pi ma Elopa"
     junkChips: ["tu"]
@@ -24,6 +44,7 @@ practice:
     alsoAccept: ["mun nanpa tu tu li open."]
 ---
 
+import Link from "@/components/Link.astro";
 import Sentence from "@/components/Sentence.astro";
 import List from "@/components/List.astro";
 import Word from "@/components/Word.astro";
@@ -83,4 +104,4 @@ import Practice from "@/components/Practice.astro";
 <Practice exercises={frontmatter.practice} />
 
 ## اقرأ أيضًا
-* [سؤال: كيف أتكلم عن الأرقام الكبيرة؟](/en/large-numbers/)
+* <Link url="large-numbers" text="سؤال: كيف أتكلم عن الأرقام الكبيرة؟" />

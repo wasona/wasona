@@ -3,18 +3,44 @@ slug: "pt/28"
 title: "lição 28: muu!"
 description: "Aprenda taso, n, mu, pu, ku e kijetesantakalu!"
 practice:
+- title: "1. Vocabulário"
+  tasks:
+  - l1: "mas"
+    l2: "taso"
+    junkChips: ["kin", "anu", "la"]
+  - l1: "hmm"
+    l2: "n"
+    junkChips: ["a", "o", "kin"]
+  - l1: "muu"
+    l2: "mu"
+    junkChips: ["musi", "kalama", "soweli"]
+  - l1: "'Toki Pona: The Language of Good (Toki Pona: A Língua do Bem) (2014)' por Sonja Lang"
+    l2: "pu"
+    junkChips: ["ku", "lipu", "toki"]
+  - l1: "'Toki Pona Dictionary (Dicionário Toki Pona) (2021)' por Sonja Lang"
+    l2: "ku"
+    junkChips: ["pu", "lipu", "nimi"]
+  - l1: "guaxinim"
+    l2: "kijetesantakalu"
+    junkChips: ["soweli", "waso", "akesi"]
+- title: "2. Revisão"
+  tasks:
   - l1: "Eu vejo um pato turquesa solitário."
     l2: "mi lukin e waso laso taso."
-    alsoAccept:
-      - "mi lukin e waso taso laso."
-  - l1: "O guaxinim ama você."
+    junkChips: ["pi"]
+    alsoAccept: ["mi lukin e waso taso laso."]
+  - l1: "O céu emitiu um bum terrível."
+    l2: "sewi li pana e mu monsuta."
+    junkChips: ["kute"]
+  - l1: "Eu quero dormir. Mas eu não posso."
+    l2: "mi wile lape. taso mi ken ala."
+    junkChips: ["la"]
+  - l1: "O guaxinim te ama."
     l2: "kijetesantakalu li olin e sina."
-  - l1: "Se desejar, leia 'Toki Pona: The Language of Good' por Sonja Lang."
-    l2: "sina wile la o pu."
-  - l1: "Mas se você não quiser, não há problema."
-    l2: "taso sina wile ala la, ale li pona."
+    junkChips: ["pona"]
 ---
 
+import Link from "@/components/Link.astro";
 import Sentence from "@/components/Sentence.astro";
 import List from "@/components/List.astro";
 import Word from "@/components/Word.astro";
@@ -65,17 +91,8 @@ Analisamos todas as palavras que você *precisa* para falar o idioma. Mas as pes
 </List>
 
 É tão longa! E tão específica! Isso porque é uma piada do Dia da Mentira de 2009. Mas as pessoas se lembraram dela muitos anos depois e adoraram! Ela se tornou uma espécie de mascote.
-Essas duas palavras também exigem uma nota histórica:
 
-<List>
-  <Word sl="pu" m="(interagir com) <i>Toki Pona: The Language of Good (2014)</i>, por jan Sonja" />
-  <Word sl="ku" m="(interagir com) <i>Toki Pona Dictionary (2021)</i>, por jan Sonja" />
-</List>
-
-Essas palavras se referem especificamente aos livros produzidos por [jan Sonja](https://tokipona.org), a criadora de Toki Pona. São bons livros! Por que eles têm palavras especializadas? Provavelmente porque é engraçado.
-Além disso, adoramos falar sobre o que está nos livros e o que não está nos livros — por isso, essas palavras são úteis.
-
-Se você entrar em uma comunidade de Toki Pona, com certeza você vai ver mais palavras. Quando isso acontecer, pense nelas como *artefatos culturais*. Elas não existem para fazer a língua funcionar — você já viu como ela funciona! —, mas sim para experimentar, se divertir, ser criativo e fazer piadas internas.
+Se você entrar em uma comunidade de toki pona, com certeza vai ver mais palavras. Quando isso acontecer, pense nelas como *artefatos culturais*. Elas não existem para fazer a língua funcionar — você já viu como ela funciona! —, mas sim para experimentar, se divertir, ser criativo e fazer piadas internas.
 
 <List>
   <Sentence sl="kijetesantakalu tonsi li lanpan ala lanpan e soko?" m="O guaxinim não-binário rouba cogumelos?" />
@@ -86,6 +103,5 @@ Você pode não conhecer a palavra **󱦅 lanpan**, mas pode ver a tradução e 
 <Practice exercises={frontmatter.practice} />
 
 ## Veja também
-* [P: o que jan Sonja anda fazendo atualmente?](/pt/jan-sonja/)
-* [P: que outras palavras incomuns eu posso encontrar?](/pt/uncommon-words/)
+* <Link url="uncommon-words" />
 * [Vídeo engraçado: os sons dos animais são todos **󱤹 mu**](https://www.youtube.com/watch?v=zh-kLJI43xw)

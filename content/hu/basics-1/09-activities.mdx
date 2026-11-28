@@ -3,6 +3,8 @@ slug: "hu/09"
 title: "9. lecke: tevékenységek"
 description: "Tanuld meg a következő szavakat: utala, lape, musi, nasa, kalama, wile, ken, alasa!"
 practice:
+- title: "1. Revise"
+  tasks:
   - l1: "Egy cuki madár alszik."
     l2: "waso suwi li lape."
   - l1: "A neve hosszú."
@@ -19,6 +21,7 @@ practice:
     l2: "mi alasa tawa ma Sonko."
 ---
 
+import Link from "@/components/Link.astro";
 import Sentence from "@/components/Sentence.astro";
 import List from "@/components/List.astro";
 import Word from "@/components/Word.astro";
@@ -93,5 +96,4 @@ Használjunk előigéket mondatokban:
 <Practice exercises={frontmatter.practice} />
 
 ## See also
-* [Van több előige?](/hu/more-preverbs/)
-
+* <Link url="more-preverbs" />

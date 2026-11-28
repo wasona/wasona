@@ -3,28 +3,78 @@ slug: "pt/09"
 title: "lição 9: atividades"
 description: "Aprenda utala, lape, musi, nasa, kalama, wile, ken e alasa!"
 practice:
+- title: "1. Vocabulário"
+  tasks:
+  - l1: "briga"
+    l2: "utala"
+    junkChips: ["weka", "kalama", "wile"]
+  - l1: "dormir"
+    l2: "lape"
+    junkChips: ["ona", "nasa", "musi"]
+  - l1: "engraçado"
+    l2: "musi"
+    junkChips: ["ma", "kalama", "alasa"]
+  - l1: "estranho"
+    l2: "nasa"
+    junkChips: ["ma", "wile", "utala"]
+  - l1: "barulho"
+    l2: "kalama"
+    junkChips: ["pana", "sona", "musi"]
+  - l1: "desejo"
+    l2: "wile"
+    junkChips: ["ken", "alasa", "lape"]
+  - l1: "poder"
+    l2: "ken"
+    junkChips: ["alasa", "waso", "kalama"]
+  - l1: "tentar"
+    l2: "alasa"
+    junkChips: ["pipi", "ni", "wile"]
+- title: "2. Revisão"
+  tasks:
   - l1: "Um pássaro fofo dorme."
     l2: "waso suwi li lape."
+    junkChips: ["e"]
   - l1: "Seu nome é longo."
     l2: "nimi ona li suli."
+    junkChips: ["e"]
   - l1: "querer se divertir"
     l2: "wile musi"
   - l1: "tentar cantar"
     l2: "alasa kalama"
   - l1: "Eu começo a desenhar a planta."
     l2: "mi kama sitelen e kasi."
+    junkChips: ["li"]
   - l1: "O filhote pode brigar divertidamente."
     l2: "soweli lili li ken utala musi."
+    junkChips: ["e"]
   - l1: "Eu estou tentando ir para a China."
     l2: "mi alasa tawa ma Sonko."
+    junkChips: ["li"]
+- title: "3. Mais prática"
+  tasks:
+  - l1: "O pássaro ainda quer dormir."
+    l2: "waso li awen wile lape."
+    junkChips: ["e"]
+  - l1: "O inseto quer ser forte."
+    l2: "pipi li wile wawa."
+    junkChips: ["e"]
+  - l1: "Lutar requer força."
+    l2: "utala li wile e wawa."
+    junkChips: ["pipi"]
+  - l1: "Eu começo a cantar de alegria."
+    l2: "mi kama kalama tan musi."
+    junkChips: ["e"]
+  - l1: "As jogadoras tentam encontrar a pessoa ausente."
+    l2: "jan musi li alasa lukin e jan weka."
+    junkChips: ["li"]
+    alsoAccept: ["jan musi li alasa e jan weka."]
 ---
 
+import Link from "@/components/Link.astro";
 import Sentence from "@/components/Sentence.astro";
 import List from "@/components/List.astro";
 import Word from "@/components/Word.astro";
 import Practice from "@/components/Practice.astro";
-
-## Atividades
 
 Vamos aprender mais palavras para coisas que você pode fazer!
 
@@ -53,7 +103,7 @@ Essas palavras são bem simples! Vamos usar elas em frases:
 
 Às vezes nós não queremos falar só sobre a atividade em si, mas sobre nós nos relacionamos com ela. Às vezes nós _queremos_ fazer algo. Às vezes nós _podemos_ fazer algo. Às vezes nós _começamos_ ou _continuamos_ fazendo algo.
 
-Se você sabe inglês, deve saber que na língua inglesa eles são conhecidos como *verbos auxiliares e modais*. Toki Pona tem um sistema parecido, gostamos de chamá-los de _pré-verbos_! Um pré-verbo é um verbo adicional que vem antes do verbo principal. Você já conhece alguns deles! Vamos aprender o que eles significam quando atuam como pré-verbos:
+Se você sabe inglês, deve saber que na língua inglesa eles são conhecidos como *modal verbs*. Toki pona tem um sistema parecido, gostamos de chamá-los de _pré-verbos_! Um pré-verbo é um verbo adicional que vem antes do verbo principal. Você já conhece alguns deles! Vamos aprender o que eles significam quando atuam como pré-verbos:
 
 <List>
   <Word sl="kama" m="começar a..., virar..." />
@@ -61,7 +111,7 @@ Se você sabe inglês, deve saber que na língua inglesa eles são conhecidos co
   {/* <Word sl="sona" m="saber como..." /> */}
 </List>
 
-Apenas alguns verbos em Toki Pona podem ser pré-verbos. Então vamos aprender também o resto:
+Apenas alguns verbos em toki pona podem ser pré-verbos. Então vamos aprender também o resto:
 
 <List>
   <Word sl="wile" m="querer..." />
@@ -84,7 +134,7 @@ Vamos tentar usar os pré-verbos em frases:
 <List>
   <Sentence sl="waso lili li wile lape." m="O passarinho quer dormir." />
   {/* <Sentence sl="jan li sona moku e kasi." m="Pessoas sabem como comer plantas." /> */}
-  <Sentence sl="mi kama sona e toki pona." m="Eu aprendo Toki Pona." />
+  <Sentence sl="mi kama sona e toki pona." m="Eu aprendo toki pona." />
   <Sentence sl="sina alasa tawa ma Tosi." m="Você tenta ir para a Alemanha." />
   <Sentence
     sl="toki ona li awen nasa tawa mi."
@@ -95,4 +145,4 @@ Vamos tentar usar os pré-verbos em frases:
 <Practice exercises={frontmatter.practice} />
 
 ## Veja também
-* [P: existem mais pré-verbos?](/pt/more-preverbs/)
+* <Link url="more-preverbs" />

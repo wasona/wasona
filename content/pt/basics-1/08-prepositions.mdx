@@ -3,6 +3,31 @@ slug: "pt/08"
 title: "lição 8: preposições"
 description: "Aprenda weka, pana, kama, awen, tawa, lon e tan!"
 practice:
+- title: "1. Vocabulário"
+  tasks:
+  - l1: "remover"
+    l2: "weka"
+    junkChips: ["pana", "kama", "ma"]
+  - l1: "entregar"
+    l2: "pana"
+    junkChips: ["weka", "awen", "sona"]
+  - l1: "chegar"
+    l2: "kama"
+    junkChips: ["weka", "awen", "pana"]
+  - l1: "ficar"
+    l2: "awen"
+    junkChips: ["kama", "weka", "pana"]
+  - l1: "para"
+    l2: "tawa"
+    junkChips: ["lon", "e", "tan"]
+  - l1: "sobre"
+    l2: "lon"
+    junkChips: ["e", "tan", "tawa"]
+  - l1: "de"
+    l2: "tan"
+    junkChips: ["tawa", "lon", "e"]
+- title: "2. Revisão"
+  tasks:
   - l1: "na Inglaterra"
     l2: "lon ma Inli"
   - l1: "para Ali"
@@ -21,14 +46,13 @@ practice:
     l2: "ma tomo Towano li lon ma Kanata."
 ---
 
+import Link from "@/components/Link.astro";
 import Sentence from "@/components/Sentence.astro";
 import List from "@/components/List.astro";
 import Word from "@/components/Word.astro";
 import Practice from "@/components/Practice.astro";
 
-## Preposições
-
-Agora que nós conhecemos alguns países, vamos falar sobre viagem! Mas como você diz "ir para" e "vir de"? Para isso, vamos precisar de alguns verbos e preposições:
+Agora que conhecemos alguns países, vamos falar sobre viagem! Mas como se diz "ir para" e "vir de"? Para isso, vamos precisar de alguns verbos e preposições:
 
 <List>
   <Word sl="weka" m="remover, ir embora; ausente, longe" />
@@ -40,7 +64,7 @@ Agora que nós conhecemos alguns países, vamos falar sobre viagem! Mas como voc
   <Word sl="tan" m="de, por causa de" />
 </List>
 
-Uma _preposição_ é uma palavra que vem antes de outra. Ela diz como se relaciona com a frase. Uma preposição + a palavra que ela introduz formam uma _frase preposicional_:
+Uma _preposição_ é uma palavra que vem antes de outra. Ela diz como algo se relaciona com a frase. Uma preposição + a palavra que ela introduz formam uma _frase preposicional_:
 
 <List>
   <Word sl="tawa soweli" m="Em direção ao animal" />
@@ -48,18 +72,18 @@ Uma _preposição_ é uma palavra que vem antes de outra. Ela diz como se relaci
   <Word sl="tan tomo" m="da casa" />
 </List>
 
-Em Toki Pona, frases preposicionais podem ser usadas de duas maneiras. Primeiro, podemos colocá-las no final da frase. Podemos fazer isso para mencionar a localização ou direção de uma ação:
+Em toki pona, frases preposicionais podem ser usadas de duas maneiras. Primeiro, podemos colocá-las no final da frase. Podemos fazer isso para mencionar a localização ou direção de uma ação:
 
 <List>
   <Sentence sl="mi pana e waso tawa kasi." m="Eu coloquei o pássaro em uma árvore." />
-  <Sentence sl="waso li awen lon kasi." m="O pássaro continua em uma árvore." />
+  <Sentence sl="waso li awen lon kasi." m="O pássaro continua na árvore." />
   <Sentence
     sl="sina weka e waso tan kasi."
     m="Você remove o pássaro da árvore."
   />
 </List>
 
-Segundo, e se nós quisermos falar sobre localização ou direção... sem nada a mais? Felizmente, nós podemos fazer isso também. Frases preposicionais podem vir diretamente depois de **󱤧 li**, e atuarem como verbo por si sós. Quando preposições agem como verbos, elas significam: **󱥩 tawa** 'ir para', **󱤬 lon** 'estar em', **󱥧 tan** 'vir de':
+Segundo, e se nós quisermos falar sobre localização ou direção... sem nada a mais? Felizmente, nós podemos fazer isso também. Frases preposicionais podem vir diretamente depois de **󱤧 li** e atuarem como verbo por si sós. Quando estas preposições agem como verbos elas significam: **󱥩 tawa** 'ir para', **󱤬 lon** 'estar em', **󱥧 tan** 'vir/ser de':
 
 <List>
   <Sentence sl="jan Ema li tawa ma Nijon." m="Emma vai para o Japão." />
@@ -92,5 +116,5 @@ Vamos praticar com essas frases:
 <Practice exercises={frontmatter.practice} />
 
 ## Veja também
-* [P: eu tenho de memorizar nomes de idiomas e países?](/pt/languages-countries/)
-* [P: 'jan li toki Inli' não é um pouco estranho?](/pt/named-verbs/)
+* <Link url="languages-countries" />
+* <Link url="named-verbs" />

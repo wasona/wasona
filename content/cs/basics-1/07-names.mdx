@@ -3,6 +3,8 @@ slug: "cs/07"
 title: "lekce 7: jména"
 description: "Naučte se nimi, jan, sitelen, toki, ma, tomo!"
 practice:
+- title: "1. Revise"
+  tasks:
   - l1: "Kreslím zemi."
     l2: "mi sitelen e ma."
     junkChips: ["li"]
@@ -27,6 +29,7 @@ practice:
     junkChips: ["li"]
 ---
 
+import Link from "@/components/Link.astro";
 import Sentence from "@/components/Sentence.astro";
 import List from "@/components/List.astro";
 import Word from "@/components/Word.astro";
@@ -57,7 +60,7 @@ Jedno jméno už znáte: _sitelen Lasina_! Podívejme se na nějaká jména lid�
 Z těchto jmen můžete vidět:
 1. Jména jsou přídavná jména: následují další slovo.
 2. Jména začínají velkým písmenem. Když v toki poně vidíte slovo s velkým písmenem, hned víte, že to je jméno!
-3. V _sitelen poně_ píšeme jména ve velkém **󱥂 nimi**. Tomuto rámečku na jména říkáme _kartuše_ jako těm v egyptských hieroglyfech. Pro každou hlásku daného jména vybereme jedno slovo, které na ni začíná. Například 'Ema' může být napsána 󱤉 **e**, 󱤶 **m**oku, 󱤂 **a**la. 
+3. V _sitelen poně_ píšeme jména ve velkém **󱥂 nimi**. Tomuto rámečku na jména říkáme _kartuše_ jako těm v egyptských hieroglyfech. Pro každou hlásku daného jména vybereme jedno slovo, které na ni začíná. Například 'Ema' může být napsána 󱤉 **e**, 󱤶 **m**oku, 󱤂 **a**la.
 
 Lidé ale nejsou jediní, kteří mají jména! Podívejme se na jazyk, zemi a město:
 
@@ -93,5 +96,5 @@ Procvičme si pouižívání nových slov a jmen ve větách:
 <Practice exercises={frontmatter.practice} />
 
 ## Viz také
-* [O: jak se řekne moje jméno v toki poně? [eng]](/en/make-a-name/)
-* [O: v sitelen poně jsou jména dlouhá. Jak je můžu zkrátit? [eng]](/en/simpler-cartouches/)
+* <Link url="make-a-name" text="O: jak se řekne moje jméno v toki poně?" />
+* <Link url="simpler-cartouches" text="O: v sitelen poně jsou jména dlouhá. Jak je můžu zkrátit?" />

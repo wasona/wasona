@@ -3,6 +3,8 @@ slug: "cs/09"
 title: "lekce 9: činnosti"
 description: "Naučte se utala, lape, musi, nasa, kalama, wile, ken, alasa!"
 practice:
+- title: "1. Revise"
+  tasks:
   - l1: "Roztomilý pták spí."
     l2: "waso suwi li lape."
     junkChips: ["e"]
@@ -24,6 +26,7 @@ practice:
     junkChips: ["li"]
 ---
 
+import Link from "@/components/Link.astro";
 import Sentence from "@/components/Sentence.astro";
 import List from "@/components/List.astro";
 import Word from "@/components/Word.astro";
@@ -97,4 +100,4 @@ Zkusme použít předslovesa ve větách:
 <Practice exercises={frontmatter.practice} />
 
 ## Viz také
-* [O: jsou ještě nějaká předslovesa? [eng]](/en/more-preverbs/)
+* <Link url="more-preverbs" text="O: existují ještě nějaká předslovesa?" />

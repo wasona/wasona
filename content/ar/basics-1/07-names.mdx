@@ -3,6 +3,28 @@ slug: "ar/07"
 title: "الدرس السابع: الأسماء"
 description: "تعلّم nimi، jan، sitelen، toki، ma، tomo!"
 practice:
+- title: "1. المفردات"
+  tasks:
+  - l1: "كلمة"
+    l2: "nimi"
+    junkChips: ["toki", "sitelen", "sona"]
+  - l1: "شخص"
+    l2: "jan"
+    junkChips: ["toki", "ma", "mi"]
+  - l1: "زسمة"
+    l2: "sitelen"
+    junkChips: ["nimi", "ma", "sona"]
+  - l1: "التحدث"
+    l2: "toki"
+    junkChips: ["jan", "tomo", "sona"]
+  - l1: "أرض"
+    l2: "ma"
+    junkChips: ["jan", "tomo", "sina"]
+  - l1: "مبنى"
+    l2: "tomo"
+    junkChips: ["ma", "nimi", "kasi"]
+- title: "2. راجع"
+  tasks:
   - l1: "أرْسمُ الأرض."
     l2: "mi sitelen e ma."
     junkChips: ["li"]
@@ -22,11 +44,34 @@ practice:
   - l1: "مدينة تورونتو كبيرة."
     l2: "ma tomo Towano li suli."
     junkChips: ["e"]
+    alsoAccept: ["ma Towano li suli."]
   - l1: "أرى كتابة كيريلية."
     l2: "mi lukin e sitelen Kililisa."
     junkChips: ["li"]
+- title: "3. المزيد من التدرب"
+  tasks:
+  - l1: "لديك اسم لطيف."
+    l2: "nimi sina li suwi."
+    junkChips: ["toki"]
+  - l1: "بيت الكلاب كبير بالكفاية."
+    l2: "tomo soweli li suli pona."
+    junkChips: ["e"]
+  - l1: "هذه الكتابة هي الأبجدية اللاتينية."
+    l2: "sitelen ni li sitelen Lasina."
+    junkChips: ["toki"]
+    alsoAccept: ["ni li sitelen Lasina."]
+  - l1: "أنا أكتب ما تقوله."
+    l2: "mi sitelen e toki sina."
+    junkChips: ["sona"]
+  - l1: "أنك تصور الأشخاص الذين يتحدثون."
+    l2: "sina sitelen e jan toki."
+    junkChips: ["li"]
+  - l1: "سونيتا تتكلم بالفرنسية عن اليابان."
+    l2: "jan Sunita li toki Kanse e ma Nijon."
+    junkChips: ["e"]
 ---
 
+import Link from "@/components/Link.astro";
 import Sentence from "@/components/Sentence.astro";
 import List from "@/components/List.astro";
 import Word from "@/components/Word.astro";
@@ -94,5 +139,5 @@ import Practice from "@/components/Practice.astro";
 <Practice exercises={frontmatter.practice} />
 
 ## اقرأ أيضًا
-* [سؤال: ما اسمي في التوكي بونا؟](/en/make-a-name/)
-* [سؤال: في sitelen pona، تبدو الأسماء طويلة. كيف يمكنني اختصارها؟](/en/simpler-cartouches/)
+* <Link url="make-a-name" text="سؤال: ما اسمي في التوكي بونا؟" />
+* <Link url="simpler-cartouches" text="سؤال: في sitelen pona، تبدو الأسماء طويلة. كيف يمكنني اختصارها؟" />

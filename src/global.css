@@ -1,3 +1,22 @@
+@font-face {
+    font-family: "Noto Sans Hebrew";
+    src: url("./styles/fonts/noto-sans-hebrew.woff2") format("woff2");
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+    unicode-range: U+0590-05FF, U+200C-2010, U+20AA, U+25CC, U+FB1D-FB4F;
+}
+@font-face {
+    font-family: "Noto Sans Arabic";
+    src: url("./styles/fonts/noto-sans-arabic.woff2") format("woff2");
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+    unicode-range: U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891,
+        U+0898-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41,
+        U+FB50-FDFF, U+FE70-FEFF;
+}
+
 :root {
     --accent: #d46000;
     --accent-1: #7d3900;
@@ -16,85 +35,22 @@
     --button-out: #202020;
 }
 
+html {
+    /* Suppress the default blue tap highlight on mobile Chromium */
+    -webkit-tap-highlight-color: transparent;
+}
+
 .sp {
     font-size: 150%;
 }
 .sl {
     font-style: italic;
 }
-/*
-Section dedicated to the React widget;
-I don't like React's native CSS handling
-So into global.css it goes
-*/
 
-.exercise {
-    padding: 20px;
-    /* max-width: 600px; */
-    margin: auto;
+.inputprefix {
+    color: var(--accent);
 }
-.exercise-progress-container {
-    height: 20px;
-    border: 1px solid var(--grey);
-    background-color: var(--bg-2);
-    border-radius: 10px;
-}
-.exercise-progress {
-    height: 20px;
-    border-radius: 10px;
-    background-color: var(--accent);
-    transition: width 0.5s ease;
-}
-.exercise-assembled {
-    min-height: 60px;
-    /* border: 1px dashed #ccc; */
-    padding: 10px;
-    margin-bottom: 20px;
-    /* border-radius: 8px; */
-    border-top: 2px dotted var(--grey);
-    border-bottom: 2px dotted var(--grey);
-}
-.exercise-unused {
-    min-height: 60px;
-    /* border: 1px dashed #ccc; */
-    padding: 10px;
-    border-radius: 8px;
-    text-align: center;
-    max-width: 500px;
-    margin: auto;
-}
-.exercise-footer {
-    display: flex;
-    gap: 10px;
-    align-items: center;
-}
-.exercise-footer p {
-    margin: 0;
-}
-.exercise-button {
-    font-size: 110%;
-    min-width: 20%;
-    flex-shrink: 0;
-}
-.chip {
-    display: inline-block;
-    background-color: var(--bg-1);
-    padding: 10px 17px;
-    border-radius: 15px;
-    border: 1px solid var(--grey-1);
-    box-shadow: 0px 2px var(--grey-1);
-    margin: 4px;
-    cursor: pointer;
-    user-select: none;
-    font-size: 120%;
-    font-family: inherit;
-}
-.chip:not(.hidden):active {
-    box-shadow: 0 0;
-    transform: translate(0, 2px);
-}
-.hidden {
-    cursor: initial;
-    color: var(--grey-1);
-    background-color: var(--grey-1);
+
+.inputmatch {
+    color: #0eb90e;
 }

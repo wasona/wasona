@@ -1,24 +1,77 @@
 ---
-slug: he/07
+slug: "he/07"
 title: "שיעור 7: שמות עצם פרטיים"
 description: בשיעור זה נכיר את המילים nimi, jan, sitelen, toki, ma, tomo!
 practice:
-  - l1: אני ציירתי את האדמה.
-    l2: mi sitelen e ma.
-  - l1: התמונה שלך גדולה.
-    l2: sitelen sina li suli.
-  - l1: אנשים מדברים על בניינים.
-    l2: jan li toki e tomo.
-  - l1: השם שלך הוא מאיה.
-    l2: nimi sina li jan Maja.
-  - l1: עימאן מדבר ערבית.
-    l2: jan Iman li toki Alapi.
-  - l1: העיר טורונטו גדולה.
-    l2: ma tomo Towano li suli.
-  - l1: אני רואה כתב קירילי
-    l2: mi lukin e sitelen Kililisa.
+- title: "1. Vocab"
+  tasks:
+  - l1: "מילה"
+    l2: "nimi"
+    junkChips: ["toki", "sitelen", "sona"]
+  - l1: "איש"
+    l2: "jan"
+    junkChips: ["toki", "ma", "mi"]
+  - l1: "ציור"
+    l2: "sitelen"
+    junkChips: ["nimi", "ma", "sona"]
+  - l1: "דיבור"
+    l2: "toki"
+    junkChips: ["jan", "tomo", "sona"]
+  - l1: "אדמה"
+    l2: "ma"
+    junkChips: ["jan", "tomo", "sina"]
+  - l1: "מבנה"
+    l2: "tomo"
+    junkChips: ["ma", "nimi", "kasi"]
+- title: "2. Revise"
+  tasks:
+  - l1: "אני ציירתי את האדמה"
+    l2: "mi sitelen e ma."
+    junkChips: ["li"]
+  - l1: "התמונה שלך גדולה"
+    l2: "sitelen sina li suli."
+    junkChips: ["e"]
+  - l1: "אנשים מדברים על בניינים"
+    l2: "jan li toki e tomo."
+    junkChips: ["ma"]
+  - l1: "השם שלך הוא מאיה"
+    l2: "nimi sina li jan Maja."
+    junkChips: ["e"]
+    alsoAccept: ["sina jan Maja."]
+  - l1: "עימאן מדבר ערבית"
+    l2: "jan Iman li toki Alapi."
+    junkChips: ["e"]
+  - l1: "העיר טורנטו היא גדולה"
+    l2: "ma tomo Towano li suli."
+    junkChips: ["e"]
+    alsoAccept: ["ma Towano li suli."]
+  - l1: "אני רואה כתב קירילי"
+    l2: "mi lukin e sitelen Kililisa."
+    junkChips: ["li"]
+- title: "3. More practice"
+  tasks:
+  - l1: "השם שלך חמוד"
+    l2: "nimi sina li suwi."
+    junkChips: ["toki"]
+  - l1: "המלונה מספיק גדולה"
+    l2: "tomo soweli li suli pona."
+    junkChips: ["e"]
+  - l1: "המערכת כתיבה הזאתי היא כתב לטיני"
+    l2: "sitelen ni li sitelen Lasina."
+    junkChips: ["toki"]
+    alsoAccept: ["ni li sitelen Lasina."]
+  - l1: "אני כותבת את מה שאת אומרת"
+    l2: "mi sitelen e toki sina."
+    junkChips: ["sona"]
+  - l1: "אתה מצלם תמונה של אנשים מנהלים שיחה"
+    l2: "sina sitelen e jan toki."
+    junkChips: ["li"]
+  - l1: "סוניטה מדברת בצרפתית על יפן"
+    l2: "jan Sunita li toki Kanse e ma Nijon."
+    junkChips: ["e"]
 ---
 
+import Link from "@/components/Link.astro";
 import Sentence from "@/components/Sentence.astro";
 import List from "@/components/List.astro";
 import Word from "@/components/Word.astro";
@@ -27,7 +80,7 @@ import Practice from "@/components/Practice.astro";
 
 ## שם עצם פרטי
 
-בשיעור הקודם השתמשנו בכינויי גוף כדי להצביע על האלמנטים שמשתתפים במשפט. בהרבה מקרים יש צורך להיות ספציפים יותר, ולשם כך אנחנו משתמשים בשמות פרטיים, טכניקה "מהפכנית" שמאפשרת לנו להתייחס למישהו או משהו בשמו. 
+בשיעור הקודם השתמשנו בכינויי גוף כדי להצביע על האלמנטים שמשתתפים במשפט. בהרבה מקרים יש צורך להיות ספציפים יותר, ולשם כך אנחנו משתמשים בשמות פרטיים, טכניקה "מהפכנית" שמאפשרת לנו להתייחס למישהו או משהו בשמו.
 
 תחילה נכיר כמה מילים הקשורות לעצמים שנהוג לתת להם שם פרטי:
 
@@ -37,7 +90,7 @@ import Practice from "@/components/Practice.astro";
   <Word sl="sitelen" m="תמונה, כתב, לצייר, לכתוב" />
   <Word sl="toki" m="דיבור, שפה, לדבר, לשוחח" />
   <Word sl="ma" m="אדמה, ארץ" />
-  <Word sl="tomo" m="מבנה, חדר, בית" /> 
+  <Word sl="tomo" m="מבנה, חדר, בית" />
 </List>
 
 שם עצם פרטי אחד אתם כבר מכירים: _sitelen Lasina_, זהו השם שניתן לכתב הלטיני. הנה דוגמא לשמות של אנשים:
@@ -51,7 +104,7 @@ import Practice from "@/components/Practice.astro";
 
 1. השם הפרטי יופיע מיד אחרי שם העצם אותו הוא מתאר, ממש כמו שם תואר.
 2. שמות עצם פרטיים מתחילים באות גדולה. למעשה, כל פעם שתפגשו מילה שמתחילה באות גדולה, תוכלו להסיק שמדובר על שם עצם פרטי.
-3. במערכת הכתב _sitelen pona_ כותבים את השמות הפרטיים בצורה כזאת: **󱥂 nimi**. את השם מקיפים במסגרת אובלית שנקראת "כרטוש" (_cartouche_), בדומה למסגרת שמקיפה את כתב היתדות העתיק. בתוך הכרטוש כותבים את השם בצורה הבאה: לכל אות של השם בוחרים מילה שמתחילה באות הזו, ורושמים את הסמלים של המילים שבחרנו ברצף. למשל: את השם Ema ניתן לכתוב באמצעות הסמלים של המילים הבאות: 󱤉 **e**, 󱤶 **m**oku, 󱤂 **a**la. 
+3. במערכת הכתב _sitelen pona_ כותבים את השמות הפרטיים בצורה כזאת: **󱥂 nimi**. את השם מקיפים במסגרת אובלית שנקראת "כרטוש" (_cartouche_), בדומה למסגרת שמקיפה את כתב היתדות העתיק. בתוך הכרטוש כותבים את השם בצורה הבאה: לכל אות של השם בוחרים מילה שמתחילה באות הזו, ורושמים את הסמלים של המילים שבחרנו ברצף. למשל: את השם Ema ניתן לכתוב באמצעות הסמלים של המילים הבאות: 󱤉 **e**, 󱤶 **m**oku, 󱤂 **a**la.
 
 חוץ משמות של אנשים, מכנים בשמות גם מדינות, ערים ושפות. הנה כמה דוגמאות:
 
@@ -70,7 +123,7 @@ import Practice from "@/components/Practice.astro";
 מהדוגמאות האלה אפשר ללמוד על הדרך שבה טוקי פונה בוחרת לאיית את השמות:
 
 1. כל שם עצם פרטי עובר _התאמה_ לכללים הפונטים של השפה. כך, למשל, השם Tosi, שנבחר עבור גרמניה, מתחיל באות **t**, בשונה מהשם המקורי (Deutsch) שמתחיל באות **d**. הסיבה לכך היא ש **d** אינו חלק מהעיצורים התקניים של טוקי פונה. חלק מהשמות עובר שינוי קטן יחסית, כמו למשל _Noah_ שהפך ל־_Nowa_. אחרים עוברים שינוי גדול יותר, כמו  _français_ שהפך ל־_Kanse_.
-2. השם בטוקי פונה תמיד יתבסס על הצורה שבה הוא מופיע בשפת המקור שלו. כך, למשל, המילה "גרמניה" לא לקוחה מהשם האנגלי Germany אלא מהשם Deutchland, שהוא השם המקובל בקרב דוברי גרמנית. 
+2. השם בטוקי פונה תמיד יתבסס על הצורה שבה הוא מופיע בשפת המקור שלו. כך, למשל, המילה "גרמניה" לא לקוחה מהשם האנגלי Germany אלא מהשם Deutchland, שהוא השם המקובל בקרב דוברי גרמנית.
 
 הגיע הזמן לבנות משפטים מהמילים החדשות שהכרנו:
 
@@ -88,5 +141,5 @@ import Practice from "@/components/Practice.astro";
 
 ## לקריאה נוספת
 
-* [שאלה: איך לבחור לעצמי שם תקני בשפה?](/he/make-a-name)
-* [שאלה: איך אפשר לקצר את השמות הארוכים של _sitelen pona_?](/he/simpler-cartouches)
+* <Link url="make-a-name" />
+* <Link url="simpler-cartouches" />

@@ -3,6 +3,8 @@ slug: "es/09"
 title: "Lección 9: Actividades"
 description: "¡Aprende utala, lape, musi, nasa, kalama, wile, ken, alasa!"
 practice:
+- title: "1. Revise"
+  tasks:
   - l1: "Un pájaro adorable duerme."
     l2: "waso suwi li lape."
   - l1: "Su nombre es largo."
@@ -19,6 +21,7 @@ practice:
     l2: "mi alasa tawa ma Sonko."
 ---
 
+import Link from "@/components/Link.astro";
 import Sentence from "@/components/Sentence.astro";
 import List from "@/components/List.astro";
 import Word from "@/components/Word.astro";
@@ -95,4 +98,4 @@ Probemos a usarlos en oraciones:
 <Practice exercises={frontmatter.practice} />
 
 ## See also
-* [Q: ¿Existe algún preverbo más?](/es/more-preverbs//)
+* <Link url="more-preverbs" />

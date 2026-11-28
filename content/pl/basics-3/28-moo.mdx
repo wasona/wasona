@@ -3,18 +3,44 @@ slug: "pl/28"
 title: "lekcja 28: muu!"
 description: "Naucz się słów: taso, n, mu, pu, ku, kijetesantakalu!"
 practice:
+- title: "1. Słowa"
+  tasks:
+  - l1: "ale"
+    l2: "taso"
+    junkChips: ["kin", "anu", "la"]
+  - l1: "hmm"
+    l2: "n"
+    junkChips: ["a", "o", "kin"]
+  - l1: "miau"
+    l2: "mu"
+    junkChips: ["musi", "kalama", "soweli"]
+  - l1: "'Toki Pona: The Language of Good (2014)' autorstwa Sonji Lang"
+    l2: "pu"
+    junkChips: ["ku", "lipu", "toki"]
+  - l1: "'Toki Pona Dictionary (2021)' autorstwa Sonji Lang"
+    l2: "ku"
+    junkChips: ["pu", "lipu", "nimi"]
+  - l1: "szop"
+    l2: "kijetesantakalu"
+    junkChips: ["soweli", "waso", "akesi"]
+- title: "2. Powtórzenie"
+  tasks:
   - l1: "Widzę samotną modrą kaczkę."
     l2: "mi lukin e waso laso taso."
-    alsoAccept:
-      - "mi lukin e waso taso laso."
+    junkChips: ["pi"]
+    alsoAccept: ["mi lukin e waso taso laso."]
+  - l1: "Niebo wydało przerażający huk."
+    l2: "sewi li pana e mu monsuta."
+    junkChips: ["kute"]
+  - l1: "Chcę spać. Ale nie mogę."
+    l2: "mi wile lape. taso mi ken ala."
+    junkChips: ["la"]
   - l1: "Szop cię kocha."
     l2: "kijetesantakalu li olin e sina."
-  - l1: "Jeśli chcesz, przeczytaj 'Toki Pona: The Language of Good' autorstwa Sonii Lang."
-    l2: "sina wile la o pu."
-  - l1: "Ale jeśli nie chcesz, żaden problem."
-    l2: "taso sina wile ala la, ale li pona."
+    junkChips: ["pona"]
 ---
 
+import Link from "@/components/Link.astro";
 import Sentence from "@/components/Sentence.astro";
 import List from "@/components/List.astro";
 import Word from "@/components/Word.astro";
@@ -64,17 +90,7 @@ Spojrzeliśmy na wszystkie słowa, których *potrzebujesz*, aby mówić w tym j�
   <Word sl="kijetesantakalu" m="szop pracz; zwierzę szopowate, np. kotofretka, czerwona panda, kinkażu" />
 </List>
 
-To takie długie i bardzo specyficzne! To dlatego, że jan Sonja stworzyła je na prima aprilis w 2009, ale ludzie je zapamiętali wiele lat później i je pokochali! Stało się w swoim rodzaju maskotką.
-
-Te dwa słowa też wymagają notki historycznej:
-
-<List>
-  <Word sl="pu" m="(wchodzić w interakcję z) <i>Toki Pona: The Language of Good (2014)</i>, autorstwa jan Sonji" />
-  <Word sl="ku" m="(wchodzić w interakcję z) <i>Toki Pona Dictionary (2021)</i>, autorstwa jan Sonji" />
-</List>
-
-Te słowa odnoszą się szczególnie do książek, które napisała [jan Sonja](https://tokipona.org), twórczyni toki pony. To są dobre książki! Dlaczego mają specjalne słowa? Chyba dlatego, że to śmieszne.
-Poza tym lubimy mówić o tym, co jest w tych książkach, a co nie -- więc te słowa się przydają.
+To takie długie i bardzo specyficzne! To dlatego, że Sonja Lang stworzyła je na prima aprilis w 2009, ale ludzie je zapamiętali wiele lat później i je pokochali! Stało się w swoim rodzaju maskotką.
 
 Gdy dołączysz do społeczności toki pony, na pewno zobaczysz więcej słów. W takim razie potraktuj je jako *artefakty kulturowe*. One istnieją nie po to, aby język mógł działać -- już zobaczyłeś wszystko o tym, jak działa! -- raczej po to, by eksperymentować, bawić się, wykazywać się kreatywnością czy tworzyć żarty środowiskowe.
 
@@ -87,6 +103,5 @@ Być może nie znasz słowa **󱦅 lanpan**, ale widzisz tłumaczenie i teraz wi
 <Practice exercises={frontmatter.practice} />
 
 ## Zobacz też
-* [P: czym się obecnie zajmuje jan Sonja?](/pl/jan-sonja/)
-* [P: jakie są inne niezbyt częste słowa, które mogę napotkać?](/pl/uncommon-words/)
+* <Link url="uncommon-words" />
 * [śmieszny klip wideo: wszystkie dźwięki zwierząt to **󱤹 mu**](https://www.youtube.com/watch?v=zh-kLJI43xw)

@@ -3,6 +3,28 @@ slug: "en/07"
 title: "lesson 7: names"
 description: "Learn nimi, jan, sitelen, toki, ma, tomo!"
 practice:
+- title: "1. Vocab"
+  tasks:
+  - l1: "word"
+    l2: "nimi"
+    junkChips: ["toki", "sitelen", "sona"]
+  - l1: "person"
+    l2: "jan"
+    junkChips: ["toki", "ma", "mi"]
+  - l1: "drawing"
+    l2: "sitelen"
+    junkChips: ["nimi", "ma", "sona"]
+  - l1: "talk"
+    l2: "toki"
+    junkChips: ["jan", "tomo", "sona"]
+  - l1: "land"
+    l2: "ma"
+    junkChips: ["jan", "tomo", "sina"]
+  - l1: "building"
+    l2: "tomo"
+    junkChips: ["ma", "nimi", "kasi"]
+- title: "2. Review"
+  tasks:
   - l1: "I draw the land."
     l2: "mi sitelen e ma."
     junkChips: ["li"]
@@ -22,19 +44,40 @@ practice:
   - l1: "The city of Toronto is large."
     l2: "ma tomo Towano li suli."
     junkChips: ["e"]
+    alsoAccept: ["ma Towano li suli."]
   - l1: "I see Cyrillic writing."
     l2: "mi lukin e sitelen Kililisa."
     junkChips: ["li"]
+- title: "3. More practice"
+  tasks:
+  - l1: "You have a lovely name."
+    l2: "nimi sina li suwi."
+    junkChips: ["toki"]
+  - l1: "The doghouse is sufficiently large."
+    l2: "tomo soweli li suli pona."
+    junkChips: ["e"]
+  - l1: "This writing system is the Latin alphabet."
+    l2: "sitelen ni li sitelen Lasina."
+    junkChips: ["toki"]
+    alsoAccept: ["ni li sitelen Lasina."]
+  - l1: "I am writing what you are saying."
+    l2: "mi sitelen e toki sina."
+    junkChips: ["sona"]
+  - l1: "You take a picture of people who are having a conversation."
+    l2: "sina sitelen e jan toki."
+    junkChips: ["li"]
+  - l1: "Sunita talks in French about Japan."
+    l2: "jan Sunita li toki Kanse e ma Nijon."
+    junkChips: ["e"]
 ---
 
+import Link from "@/components/Link.astro";
 import Sentence from "@/components/Sentence.astro";
 import List from "@/components/List.astro";
 import Word from "@/components/Word.astro";
 import Practice from "@/components/Practice.astro";
 
-## Names
-
-Pointing at things is nice, but sometimes it's nice to be more specific. Introducing: names! A revolutionary technology that allows you to talk about someone or something in particular.
+Pointing at things is nice, but sometimes it's nice to be more specific. Introducing: names! A revolutionary technology that allows you to talk about someone or something in particular. Let's learn the words for things that often have names:
 
 {/* A note for translators */}
 {/*
@@ -42,8 +85,6 @@ Pointing at things is nice, but sometimes it's nice to be more specific. Introdu
   to be a TV presenter trying to sell you something. Feel free
   to adapt the joke or drop it, at your discretion.
 */}
-
-Let's learn the words for things that often have names:
 
 <List>
   <Word sl="nimi" m="name, word" />
@@ -71,7 +112,7 @@ From these names you can see:
 
 1. Names are adjectives: they come after another word.
 2. Names start with a capital letter. If you spot a capitalised word in Toki Pona, you immediately know it's a name!
-3. In _sitelen pona_, we write names inside a big **󱥂 nimi**. We call this name-block a _cartouche_, like the ones used in Egyptian hieroglyphs. For each sound in the name, we pick a word that starts with that sound. For example, 'Ema' can be spelled 󱤉 **e**, 󱤶 **m**oku, 󱤂 **a**la. 
+3. In _sitelen pona_, we write names inside a big **󱥂 nimi**. We call this name-block a _cartouche_, like the ones used in Egyptian hieroglyphs. For each sound in the name, we pick a word that starts with that sound. For example, 'Ema' can be spelled 󱤉 **e**, 󱤶 **m**oku, 󱤂 **a**la.
 
 People aren't the only ones to have names! Let's look at a language, a country, and a city:
 
@@ -107,5 +148,5 @@ Let's practice using the new words and names in sentences:
 <Practice exercises={frontmatter.practice} />
 
 ## See also
-* [Q: what's my name in Toki Pona?](/en/make-a-name/)
-* [Q: in sitelen pona, names look long. How can I make them shorter?](/en/simpler-cartouches/)
+* <Link url="make-a-name" />
+* <Link url="simpler-cartouches" />

@@ -3,6 +3,8 @@ slug: "cs/25"
 title: "lekce 25: čísla"
 description: "Naučte se nanpa, wan, tu, ale, kipisi!"
 practice:
+- title: "1. Revise"
+  tasks:
   - l1: "osm"
     l2: "luka tu wan"
     junkChips: ["tu"]
@@ -15,7 +17,8 @@ practice:
   - l1: "Znám tři jazyky."
     l2: "mi sona e toki tu wan."
     junkChips: ["luka"]
-  - l1: "5 eur"
+    alsoAccept: ["mi sona toki tu wan."]
+  - l1: "5 euro"
     l2: "mani luka pi ma Elopa"
     junkChips: ["tu"]
   - l1: "Duben začal."
@@ -24,6 +27,7 @@ practice:
     alsoAccept: ["mun nanpa tu tu li open."]
 ---
 
+import Link from "@/components/Link.astro";
 import Sentence from "@/components/Sentence.astro";
 import List from "@/components/List.astro";
 import Word from "@/components/Word.astro";
@@ -57,7 +61,7 @@ Toki pona má slova pro 1, 2, 5, ale ne pro 3 nebo 4! To ale není zas tak zvlá
     <Word sl="luka luka" m="deset" />
 </List>
 
-V mnoho situacích bude stačit znát malé čísla. Ale když chcete mluvit o nákupech nebo o gregoriánském kalendáři, dole najdete dodatečnou stránku o velkých číslech.
+V mnoho situacích bude stačit znát malá čísla. Ale když chcete mluvit o nákupech nebo o gregoriánském kalendáři, dole najdete dodatečnou stránku o velkých číslech.
 
 ## Řádové číslovky
 
@@ -83,4 +87,4 @@ Ale tohle jsou *základní* číslovky: čísla, která označují množství. E
 <Practice exercises={frontmatter.practice} />
 
 ## Viz také
-* [O: jak mluvit o velkých číslech? [eng]](/en/large-numbers/)
+* <Link url="large-numbers" text="O: jak mluvit o velkých číslech?" />

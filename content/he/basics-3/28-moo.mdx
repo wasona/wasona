@@ -3,25 +3,51 @@ slug: "he/28"
 title: "שיעור 28: מו!"
 description: "בשיעור זה נכיר את המילים taso, n, mu, pu, ku, kijetesantakalu!"
 practice:
-  - l1: "אני רואה רק ברווז לבן."
+- title: "1. Vocab"
+  tasks:
+  - l1: "אבל"
+    l2: "taso"
+    junkChips: ["kin", "anu", "la"]
+  - l1: "הממ"
+    l2: "n"
+    junkChips: ["a", "o", "kin"]
+  - l1: "מו"
+    l2: "mu"
+    junkChips: ["musi", "kalama", "soweli"]
+  - l1: "'טוקי פונה: השפה של הטוב (2014)' מאת: סוניה לאנג"
+    l2: "pu"
+    junkChips: ["ku", "lipu", "toki"]
+  - l1: "'מילון טוקי פונה (2021)' מאת: סוניה לאנג"
+    l2: "ku"
+    junkChips: ["pu", "lipu", "nimi"]
+  - l1: "דביבון"
+    l2: "kijetesantakalu"
+    junkChips: ["soweli", "waso", "akesi"]
+- title: "2. Revise"
+  tasks:
+  - l1: "אני רואה את הברווז התורכיז הבודד"
     l2: "mi lukin e waso laso taso."
-    alsoAccept:
-      - "mi lukin e waso taso laso."
-  - l1: "הדביבון אוהב אותך."
+    junkChips: ["pi"]
+    alsoAccept: ["mi lukin e waso taso laso."]
+  - l1: "השמיים נתנו בום מפחיד"
+    l2: "sewi li pana e mu monsuta."
+    junkChips: ["kute"]
+  - l1: "אני רוצה לישון. אבל אני לא יכול"
+    l2: "mi wile lape. taso mi ken ala."
+    junkChips: ["la"]
+  - l1: "הדביבון אוהב אותך"
     l2: "kijetesantakalu li olin e sina."
-  - l1: "אם מתחשק לך, קרא/י את הספר 'Toki Pona: The language of Good' מאת סוניה לאנג."
-    l2: "sina wile la o pu."
-  - l1: "אבל אם לא מתחשק לך, הכל בסדר."
-    l2: "taso sina wile ala la, ale li pona."
+    junkChips: ["pona"]
 ---
 
+import Link from "@/components/Link.astro";
 import Sentence from "@/components/Sentence.astro";
 import List from "@/components/List.astro";
 import Word from "@/components/Word.astro";
 import Practice from "@/components/Practice.astro";
 
 
-מילה חשובה אחת שכדאי להכיר לפני שנתחיל עם השטויות: 
+מילה חשובה אחת שכדאי להכיר לפני שנתחיל עם השטויות:
 
 <List>
   <Word sl="taso" m="רק, אבל" />
@@ -67,15 +93,6 @@ import Practice from "@/components/Practice.astro";
 
 המילה הארוכה והמוזרה הזאת נוצרה על ידי סוניה לאנג עבור ה־1 באפריל של 2009. למרות שהיא נוצרה כבדיחה, אנשים אהבו אותה ומשתמשים בה עד היום.
 
-קיימות גם שתי מילים נוספות, שיש להן משמעות היסטורית עבור השפה:
-
-<List>
-  <Word sl="pu" m="(התייחסות לספר) <i>Toki Pona: The Language of Good</i>, שסוניה לאנג פירסמה ב־2014." />
-  <Word sl="ku" m="(התייחסות לספר) <i>Toki Pona Dictionary</i>, שסוניה לאנג פרסמה ב־2021." />
-</List>
-
-המילים האלה מתייחסות לספרים שכתבה [סוניה לאנג](https://tokipona.org), היוצרת של שפת טוקי פונה. עם כל הכבוד לספרים המעולים האלה, למה צריך מילים מיוחדות שמתייחסות אליהם? התשובה היא שזה משעשע. וחוץ מזה, בהרבה מקרים, כשמדברים על השפה, מתייחסים לספרים האלה, וכיוון שיש להם שם קצת ארוך, נוח יותר להתייחס אליהם באמצעות מילה קצרה. 
-
 אם תצטרפו לקהילה של טוקי פונה, תגלו שיש גם מילים נוספות שאתם לא מכירים. חלק מהן מילים ניסיוניות, שהוצעו על ידי חברים מהקהילה. חלק התקבלו כתוספת לא רשמית לשפה, חלק פחות. אפשר להסתדר בלי רוב המילים האלה, אבל מידי פעם מישהו/י ממציא/ה מילה כזאת, בין אם זה כ"בלון ניסוי" ובין אם זה כבדיחה או סתם כדי לבטא את היצירתיות של/ה.
 
 הנה משפט שמשלב כמה מהמילים האלה:
@@ -88,7 +105,5 @@ import Practice from "@/components/Practice.astro";
 <Practice exercises={frontmatter.practice} />
 
 ## לקריאה נוספת
-* [שאלה: מה סוניה לאנג עושה בימים אלה?](/he/jan-sonja/)
-* [שאלה: באיזה מילים שלא הכרנו אני עלול להיתקל?](/he/uncommon-words)
+* <Link url="uncommon-words" />
 * [סרטון משעשע: הרבה קולות, מילה אחת: **󱤹 mu**](https://www.youtube.com/watch?v=zh-kLJI43xw)
-

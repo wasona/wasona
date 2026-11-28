@@ -1,16 +1,45 @@
 ---
-slug: he/03
+slug: "he/03"
 title: "שיעור 3: משפטים פשוטים"
 description: "בשיעור זה נכיר את המילים: li, e, soweli, waso, pipi, kasi, moku, lukin, sona!"
 practice:
-  - l1: החיה מכירה את החרק.
-    l2: soweli li sona e pipi.
-  - l1: החרק אוכל צמחים.
-    l2: pipi li moku e kasi.
-  - l1: הציפור רואה צמחים.
-    l2: waso li lukin e kasi.
-  - l1: הציפור מכירה את החיה.
-    l2: waso li sona e soweli.
+- title: "1. Vocab"
+  tasks:
+  - l1: "ציפור"
+    l2: "waso"
+    junkChips: ["soweli", "pipi", "kasi"]
+  - l1: "בהמה"
+    l2: "soweli"
+    junkChips: ["waso", "pipi", "kasi"]
+  - l1: "חרק"
+    l2: "pipi"
+    junkChips: ["soweli", "waso", "kasi"]
+  - l1: "צמח"
+    l2: "kasi"
+    junkChips: ["soweli", "pipi", "waso"]
+  - l1: "לאכול"
+    l2: "moku"
+    junkChips: ["kasi", "lukin", "sona"]
+  - l1: "לראות"
+    l2: "lukin"
+    junkChips: ["waso", "moku", "sona"]
+  - l1: "לדעת"
+    l2: "sona"
+    junkChips: ["pipi", "moku", "lukin"]
+- title: "2. Revise"
+  tasks:
+  - l1: "החיה מכירה את החרק"
+    l2: "soweli li sona e pipi."
+    junkChips: ["waso"]
+  - l1: "החרק אוכל צמחים"
+    l2: "pipi li moku e kasi."
+    junkChips: ["soweli"]
+  - l1: "הציפור רואה צמחים"
+    l2: "waso li lukin e kasi."
+    junkChips: ["moku"]
+  - l1: "הציפור מכירה את החיה"
+    l2: "waso li sona e soweli."
+    junkChips: ["pipi"]
 ---
 
 import Sentence from "@/components/Sentence.astro";
@@ -21,8 +50,8 @@ import Practice from "@/components/Practice.astro";
 
 ## משפטים פשוטים
 
-אחרי שלמדנו לקרוא ולכתוב טוקי פונה, הגיע הזמן ללמוד מילים וליצור מהם משפטים! 
-המילים שנשתמש בהן: 
+אחרי שלמדנו לקרוא ולכתוב טוקי פונה, הגיע הזמן ללמוד מילים וליצור מהם משפטים!
+המילים שנשתמש בהן:
 
 <List>
   <Word sl="soweli" m="בעל חיים יבשתי, כמו חתול, כלב, פרה, עכבר או פיל" />
@@ -43,14 +72,13 @@ import Practice from "@/components/Practice.astro";
   <Sentence sl="waso li sona e kasi." m="הציפור מכירה את העץ." />
 </List>
 
-כמה דגשים שכדאי לשים לב אליהם: 
+כמה דגשים שכדאי לשים לב אליהם:
 
 - סדר המילים במשפטים אלה קבוע: קודם הנושא, אחר כך הנשוא ולבסוף המושא.
-- המילית **󱤧 li** תופיע לפני הנשוא. 
+- המילית **󱤧 li** תופיע לפני הנשוא.
 - המילית **󱤉 e** תופיע לפני מושא ישיר.
 - בטוקי פונה אין הבדל בין שם עצם מיודע (הציפור) לבין שם עצם לא-מיודע (ציפור). כשמתרגמים משפט בודד, הדרך היחידה היא לנחש, או לתרגם על פי מה שנשמע הכי הגיוני או מתאים למשפט אותו מתרגמים. כאשר מתרגמים כמה משפטים שיוצרים סיפור או שיחה, הצורה שיש לבחור ברורה יותר.
 
-במבט ראשוני, במיוחד כשמדובר על משפטים פשוטים, עושה רושם כאילו המילים **󱤧 li** ו **󱤉 e** מיותרות. בהמשך, כשנפגוש משפטים מורכבים יותר, תוכלו להבין מדוע, בכל זאת, יש בהן צורך. 
+במבט ראשוני, במיוחד כשמדובר על משפטים פשוטים, עושה רושם כאילו המילים **󱤧 li** ו **󱤉 e** מיותרות. בהמשך, כשנפגוש משפטים מורכבים יותר, תוכלו להבין מדוע, בכל זאת, יש בהן צורך.
 
 <Practice exercises={frontmatter.practice} />
-

@@ -3,6 +3,8 @@ slug: "cs/06"
 title: "lekce 6: zájmena"
 description: "Naučte se ni, mi, sina, ona!"
 practice:
+- title: "1. Revise"
+  tasks:
   - l1: "Tohle je sladká rostlina."
     l2: "ni li kasi suwi."
     junkChips: ["e"]
@@ -21,14 +23,15 @@ practice:
   - l1: "Jsi roztomilý/á."
     l2: "sina suwi."
     junkChips: ["li"]
-  - l1: "I see them."
-    l2: "Vidím je."
+  - l1: "Vidím je."
+    l2: "mi lukin e ona."
     junkChips: ["li"]
   - l1: "Jí dobře."
     l2: "ona li moku pona."
     junkChips: ["e"]
 ---
 
+import Link from "@/components/Link.astro";
 import Sentence from "@/components/Sentence.astro";
 import List from "@/components/List.astro";
 import Word from "@/components/Word.astro";
@@ -40,11 +43,11 @@ Už máte pravděpodobně dost dlouhých vět a šaškáren se slovnímy druhy. 
 
 <List>
   <Word sl="ni" m="tohle, tamto" />
-  <Sentence sl="ni li soweli." m="Tohle je zvíře." />
-  <Sentence sl="ni li kasi." m="Tohle je rostlina." />
-  <Sentence sl="ni li moku suwi." m="Tohle je sladké jídlo." />
-  <Sentence sl="ni li suli." m="Tohle je důležité." />
-  <Sentence sl="ni li pona wawa." m="Tohle je úžasně dobré." />
+  <Word sl="ni li soweli." m="Tohle je zvíře." />
+  <Word sl="ni li kasi." m="Tohle je rostlina." />
+  <Word sl="ni li moku suwi." m="Tohle je sladké jídlo." />
+  <Word sl="ni li suli." m="Tohle je důležité." />
+  <Word sl="ni li pona wawa." m="Tohle je úžasně dobré." />
 </List>
 
 Tohle jsou naše první _věty bez předmětu_, takže v nich není žádné **󱤉 e**!
@@ -84,4 +87,4 @@ Toki pona má speciální pravidlo: když je podmětem věty **󱤴 mi** nebo **
 <Practice exercises={frontmatter.practice} />
 
 ## Viz také
-* [O: znamená 'li' 'je'? [eng]](/en/li-and-is/)
+* <Link url="li-and-is" text="O: znamená 'li' 'je'?" />

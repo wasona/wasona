@@ -3,28 +3,54 @@ slug: "pt/25"
 title: "lição 25: números"
 description: "Aprenda nanpa, wan, tu, ale e kipisi!"
 practice:
+- title: "1. Vocabulário"
+  tasks:
+  - l1: "número"
+    l2: "nanpa"
+    junkChips: ["mute", "sama", "li"]
+  - l1: "um"
+    l2: "wan"
+    junkChips: ["pini", "nasin", "ni"]
+  - l1: "dois"
+    l2: "tu"
+    junkChips: ["sama", "mute", "kipisi"]
+  - l1: "tudo"
+    l2: "ale"
+    junkChips: ["kala", "linja", "ala"]
+  - l1: "dividir"
+    l2: "kipisi"
+    junkChips: ["anu", "ken", "weka"]
+- title: "2. Revisão"
+  tasks:
   - l1: "oito"
     l2: "luka tu wan"
+    junkChips: ["tu"]
   - l1: "Você corta o pão."
     l2: "sina kipisi e pan."
+    junkChips: ["li"]
   - l1: "Nós dois nos unimos."
     l2: "mi tu li kama wan."
+    junkChips: ["pi"]
   - l1: "Eu falo três idiomas."
     l2: "mi sona e toki tu wan."
+    junkChips: ["luka"]
+    alsoAccept: ["mi sona toki tu wan."]
   - l1: "5 euros"
     l2: "mani luka pi ma Elopa"
+    junkChips: ["tu"]
   - l1: "Abril começa."
     l2: "tenpo mun nanpa tu tu li open."
-    alsoAccept:
-      - "mun nanpa tu tu li open."
+    junkChips: ["suno"]
+    alsoAccept: ["mun nanpa tu tu li open."]
 ---
 
+import Link from "@/components/Link.astro";
 import Sentence from "@/components/Sentence.astro";
 import List from "@/components/List.astro";
 import Word from "@/components/Word.astro";
 import Practice from "@/components/Practice.astro";
 
-## Números cardinais
+## Numerais cardinais
 
 Vamos falar de números!
 
@@ -37,7 +63,7 @@ Vamos falar de números!
   <Word sl="kipisi" m="peça, parte; dividir" />
 </List>
 
-Toki Pona tem palavras para 1, 2, 5, mas não para 3 ou 4! Mas isso não é tão estranho. Você pode imaginar **󱥳 wan**, **󱥮 tu**, **󱤭 luka** como moedas no valor de 1, 2 e 5. Vamos tentar contar de 1 a 10:
+Toki pona tem palavras para 1, 2 e 5, mas não para 3 ou 4! Mas isso não é tão estranho. Você pode imaginar **󱥳 wan**, **󱥮 tu** e **󱤭 luka** como moedas no valor de 1, 2 e 5. Vamos tentar contar de 1 a 10:
 
 <List>
     <Word sl="wan" m="um" />
@@ -52,11 +78,11 @@ Toki Pona tem palavras para 1, 2, 5, mas não para 3 ou 4! Mas isso não é tão
     <Word sl="luka luka" m="dez" />
 </List>
 
-Em muitas situações, saber só os números pequenos já basta. Mas se você quiser falar sobre compras ou o calendário gregoriano, temos uma página extra sobre números grandes abaixo.
+Em muitas situações, conhecer só os números pequenos já basta. Mas se você quiser falar sobre compras ou o calendário gregoriano, temos uma página extra sobre números grandes abaixo.
 
-## Números ordinais
+## Numerais ordinais
 
-Normalmente, números são apenas adjetivos:
+Normalmente, numerais são apenas adjetivos:
 
 <List>
     <Word sl="kala wan" m="um peixe" />
@@ -64,7 +90,7 @@ Normalmente, números são apenas adjetivos:
     <Word sl="mun luka" m="cinco meses" />
 </List>
 
-Mas esses são números *cardinais*: números que se referem a quantidades. Também existem números *ordinais*: os que se referem a ordem. Para formar números ordinais é só usar **󱤽 nanpa** + um número:
+Mas esses são numerais *cardinais*: numerais que se referem a quantidades. Também existem numerais *ordinais*: os que se referem a ordem. Para formar numerais ordinais é só usar **󱤽 nanpa** + um número:
 
 <List>
     <Word sl="nanpa" m="número; -ésimo" />
@@ -77,5 +103,5 @@ Mas esses são números *cardinais*: números que se referem a quantidades. Tamb
 
 <Practice exercises={frontmatter.practice} />
 
-## See also
-* [P: como posso falar sobre números grandes?](/pt/large-numbers/)
+## Veja também
+* <Link url="large-numbers" />

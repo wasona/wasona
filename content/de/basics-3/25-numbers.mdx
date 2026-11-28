@@ -3,22 +3,48 @@ slug: "de/25"
 title: "Lektion 25: Zahlen"
 description: "Lerne nanpa, wan, tu, ale, kipisi!"
 practice:
+- title: "1. Vokabeln"
+  tasks:
+  - l1: "Zahl"
+    l2: "nanpa"
+    junkChips: ["mute", "sama", "li"]
+  - l1: "eins"
+    l2: "wan"
+    junkChips: ["pini", "nasin", "ni"]
+  - l1: "zwei"
+    l2: "tu"
+    junkChips: ["sama", "mute", "kipisi"]
+  - l1: "alle"
+    l2: "ale"
+    junkChips: ["kala", "linja", "ala"]
+  - l1: "teilen"
+    l2: "kipisi"
+    junkChips: ["anu", "ken", "weka"]
+- title: "2. Wiederholung"
+  tasks:
   - l1: "acht"
     l2: "luka tu wan"
+    junkChips: ["tu"]
   - l1: "Du schneidest das Brot."
     l2: "sina kipisi e pan."
+    junkChips: ["li"]
   - l1: "Zwei von uns verbünden sich."
     l2: "mi tu li kama wan."
+    junkChips: ["pi"]
   - l1: "Ich kann drei Sprachen sprechen."
     l2: "mi sona e toki tu wan."
+    junkChips: ["luka"]
+    alsoAccept: ["mi sona toki tu wan."]
   - l1: "5 Euro"
     l2: "mani luka pi ma Elopa"
+    junkChips: ["tu"]
   - l1: "April fängt an."
     l2: "tenpo mun nanpa tu tu li open."
-    alsoAccept:
-      - "mun nanpa tu tu li open."
+    junkChips: ["suno"]
+    alsoAccept: ["mun nanpa tu tu li open."]
 ---
 
+import Link from "@/components/Link.astro";
 import Sentence from "@/components/Sentence.astro";
 import List from "@/components/List.astro";
 import Word from "@/components/Word.astro";
@@ -37,7 +63,7 @@ Reden wir über Zahlen!
   <Word sl="kipisi" m="Stück, Teil, teilen" />
 </List>
 
-Toki Pona hat Wörter für 1, 2, 5, aber nicht 3 oder 4. Das ist aber nicht allzu seltsam. Du kannst dir **󱥳 wan**, **󱥮 tu**, **󱤭 luka** als Münzen, die 1, 2, und 5 wert sind vorstellen. Zählen wir von 1 bis 10:
+Toki Pona hat Wörter für 1, 2, 5, aber nicht 3 oder 4! Das ist aber nicht allzu seltsam. Du kannst dir **󱥳 wan**, **󱥮 tu**, **󱤭 luka** als Münzen vorstellen, die 1, 2, und 5 wert sind. Zählen wir von 1 bis 10:
 
 <List>
     <Word sl="wan" m="eins" />
@@ -52,7 +78,7 @@ Toki Pona hat Wörter für 1, 2, 5, aber nicht 3 oder 4. Das ist aber nicht allz
     <Word sl="luka luka" m="zehn" />
 </List>
 
-In vielen Situationen reichen kleine Zahlen aus. Wenn du aber über Einkäufe oder den gregorianischen Kalender reden möchtest, gibt es unten eine Extraseite über große Zahlen.
+In vielen Situationen reichen kleine Zahlen aus. Wenn du über Käufe oder den gregorianischen Kalender reden möchtest, gibt es unten eine Extraseite über große Zahlen.
 
 ## Ordinalzahlen
 
@@ -78,4 +104,4 @@ Das sind aber *Kardinalzahlen*: Zahlen, die über eine Anzahl reden. Es gibt auc
 <Practice exercises={frontmatter.practice} />
 
 ## Siehe auch
-* [F: Wie redet man über große Zahlen?](/de/large-numbers/)
+* <Link url="large-numbers" />
