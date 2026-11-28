@@ -42,6 +42,9 @@ const languageLinks = langs
   .recommendations {
     display: inline;
   }
+  .recommendations:empty + .toggle-separator {
+    display: none;
+  }
   .all-language-list {
     columns: 155px 4;
     column-gap: 0;
@@ -63,7 +66,8 @@ const languageLinks = langs
     display: none;
   }
   :global(html:not(.language-selector-js)) .all-languages-toggle,
-  :global(html:not(.language-selector-js)) .toggle-separator {
+  :global(html:not(.language-selector-js)) .toggle-separator,
+  :global(html:not(.language-selector-js)) .add-language-separator {
     display: none;
   }
   .all-languages-toggle {
@@ -95,17 +99,10 @@ const languageLinks = langs
   data-languages={JSON.stringify(languageMetadata)}
 >
   <div class="selector-actions">
-    {
-      currentPageLang === "en" ? (
-        <strong lang="en" data-default-language>English</strong>
-      ) : (
-        <a href={getRelativeLocaleUrl("en")} lang="en" data-default-language>English</a>
-      )
-    }
     <span class="recommendations" data-recommendations></span>
     <b class="separator toggle-separator" aria-hidden="true">{" · "}</b>
     <button type="button" class="all-languages-toggle" id={toggleId} aria-controls={listId} aria-expanded="false" data-language-toggle>All languages ({langs.length})</button>
-    <b class="separator" aria-hidden="true">{" · "}</b>
+    <b class="separator add-language-separator" aria-hidden="true">{" · "}</b>
     {currentPageLang === "translate"
       ? <strong>Add language</strong>
       : <a href="/translate/">Add language</a>}
@@ -179,18 +176,18 @@ import { recommendLanguages, type LanguageMetadata } from "@/lib/language-recomm
     });
     const container = selector.querySelector<HTMLElement>("[data-recommendations]");
     if (!container) return;
-    const noRecommendations = recommendations.length === 0;
-    selector.querySelector<HTMLElement>("[data-default-language]")?.toggleAttribute("hidden", noRecommendations);
-    selector.querySelector<HTMLElement>(".toggle-separator")?.toggleAttribute("hidden", noRecommendations);
 
-    for (const code of recommendations) {
+    for (const code of recommendations.length ? ["en", ...recommendations] : []) {
       const option = selector.querySelector<HTMLElement>(`[data-language-option="${code}"]`);
       if (!option) continue;
-      const separator = document.createElement("b");
-      separator.className = "separator";
-      separator.setAttribute("aria-hidden", "true");
-      separator.textContent = " · ";
-      container.append(separator, option.cloneNode(true));
+      if (container.childElementCount) {
+        const separator = document.createElement("b");
+        separator.className = "separator";
+        separator.setAttribute("aria-hidden", "true");
+        separator.textContent = " · ";
+        container.append(separator);
+      }
+      container.append(option.cloneNode(true));
     }
   });
 </script>
