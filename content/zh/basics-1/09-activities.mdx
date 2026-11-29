@@ -70,6 +70,7 @@ practice:
     alsoAccept: ["jan musi li alasa e jan weka."]
 ---
 
+import Link from "@/components/Link.astro";
 import Sentence from "@/components/Sentence.astro";
 import List from "@/components/List.astro";
 import Word from "@/components/Word.astro";
@@ -152,4 +153,4 @@ import Practice from "@/components/Practice.astro";
 <Practice exercises={frontmatter.practice} />
 
 ## See also
-* [问答：还有其他前附词吗？](/zh/more-preverbs/)
+* <Link url="more-preverbs" text="问答：还有其他前附词吗？" />

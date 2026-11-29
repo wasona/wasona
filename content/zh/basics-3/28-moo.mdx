@@ -23,7 +23,7 @@ practice:
   - l1: "raccoon"
     l2: "kijetesantakalu"
     junkChips: ["soweli", "waso", "akesi"]
-- title: "2. Revise"
+- title: "2. Review"
   tasks:
   - l1: "I see a lone turquoise duck."
     l2: "mi lukin e waso laso taso."
@@ -40,6 +40,7 @@ practice:
     junkChips: ["pona"]
 ---
 
+import Link from "@/components/Link.astro";
 import Sentence from "@/components/Sentence.astro";
 import List from "@/components/List.astro";
 import Word from "@/components/Word.astro";
@@ -93,15 +94,6 @@ We have looked over all the words you *need* to speak the language. But people u
 
 It's so long! And so specific! This is because it's an April fools joke from 2009. But people remembered it many years later, and loved it! It has become a bit of a mascot.
 
-These two words also require a history note:
-
-<List>
-  <Word sl="pu" m="(to interact with) <i>Toki Pona: The Language of Good (2014)</i>, by Sonja Lang" />
-  <Word sl="ku" m="(to interact with) <i>Toki Pona Dictionary (2021)</i>, by Sonja Lang" />
-</List>
-
-These words refer specifically to books made by <a href="https://tokipona.org/" rel="nofollow">Sonja Lang</a>, the creator of Toki Pona. Why do they have specialised words? Maybe because they're funny. Maybe because people love to talk about what's in the books, and what's not in the books -- so these words come in handy.
-
 If you join a Toki Pona community, you will almost certainly see more words. When you do, think of them as *cultural artefacts*. They exist not to make the language work -- you've seen all about how it works now! -- but rather to experiment, to have fun, to be creative, to make in-jokes.
 
 <List>
@@ -113,6 +105,5 @@ You might not know the word **󱦅 lanpan**, but you can see the translation, an
 <Practice exercises={frontmatter.practice} />
 
 ## See also
-* [Q: what other, uncommon words might I encounter?](/zh/uncommon-words/)
-* [what is Sonja Lang up to these days?](https://tokipona.org/madame_lang)
+* <Link url="uncommon-words" />
 * [funny video: animal sounds are all **󱤹 mu**](https://www.youtube.com/watch?v=zh-kLJI43xw)

@@ -73,6 +73,7 @@ practice:
     junkChips: ["tawa"]
 ---
 
+import Link from "@/components/Link.astro";
 import Sentence from "@/components/Sentence.astro";
 import List from "@/components/List.astro";
 import Word from "@/components/Word.astro";
@@ -164,5 +165,5 @@ import Practice from "@/components/Practice.astro";
 <Practice exercises={frontmatter.practice} />
 
 ## See also
-* [问答：我需要背熟国家和语言的名字吗？](/zh/languages-countries/)
-* [问答："jan li toki Inli" 这句式不是有点儿奇怪吗？](/zh/named-verbs/)
+* <Link url="languages-countries" text="问答：我需要背熟国家和语言的名字吗？" />
+* <Link url="named-verbs" text="问答：&quot;jan li toki Inli&quot; 这句式不是有点儿奇怪吗？" />

@@ -69,6 +69,7 @@ practice:
     junkChips: ["e"]
 ---
 
+import Link from "@/components/Link.astro";
 import Sentence from "@/components/Sentence.astro";
 import List from "@/components/List.astro";
 import Word from "@/components/Word.astro";
@@ -162,7 +163,7 @@ I don't think we need this part?*/}
 <Practice exercises={frontmatter.practice} />
 
 ## See also
-* [问答：我们怎么能表达「做」？](/zh/doing/)
+* <Link url="doing" text="问答：我们怎么能表达「做」？" />
 
 {/* A note for translators */}
 {/* By "to do", I mean a generic activity. See above. */}
