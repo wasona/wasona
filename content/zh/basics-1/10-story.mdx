@@ -7,6 +7,7 @@ description: "阅读您第一个道本语写的故事！"
 import Tabbed from "@/components/Tabbed.astro";
 import Row from "@/components/Row.astro";
 import { KALAMA } from "@/lib/audio";
+import AudioPlayer from "@/components/AudioPlayer.astro";
 
 名词，动词，形容词，代词，介词，前附词——我们已经看見过很多东西了！不如让我们稍为放慢脚步。很多人学习一种语言时，或会重复地专注于一个又一个例句上练习。但是，如果想达到流利的水平，更重要的是多聆听、多阅读、和多与别人交流。
 
@@ -16,7 +17,7 @@ import { KALAMA } from "@/lib/audio";
 
 聆听录音，随着朗诵一起阅读以下内容：
 
-<audio controls preload src={`${KALAMA}/kala-asi/story/1.mp3`} />
+<AudioPlayer src={`${KALAMA}/kala-asi/story/1.mp3`} />
 
 聆听完毕后，尝试自己开口朗读文章，并尝试理解其意思！当您准备好时，就能揭开答案，与参考翻译比对一下。
 
@@ -39,7 +40,7 @@ import { KALAMA } from "@/lib/audio";
 
 ## 第二节：鸟儿在鸣叫
 
-<audio controls preload src={`${KALAMA}/kala-asi/story/2.mp3`} />
+<AudioPlayer src={`${KALAMA}/kala-asi/story/2.mp3`} />
 
 <Tabbed id="2">
   <Row sl="waso lili suwi li kama." m="一只可爱的小鸟来了。" />
@@ -55,7 +56,7 @@ import { KALAMA } from "@/lib/audio";
 
 ## 第三节：鸟儿吃得好了
 
-<audio controls preload src={`${KALAMA}/kala-asi/story/3.mp3`} />
+<AudioPlayer src={`${KALAMA}/kala-asi/story/3.mp3`} />
 
 <Tabbed id="3">
   <Row sl="ni li ike tawa soweli Mumu." m="Mumu 认为这太令人伤心了。" />
