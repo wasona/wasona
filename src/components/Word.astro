@@ -1,6 +1,6 @@
 ---
-import { encode } from "@/lib/ucsur";
 import linkuCsv from "@/data/linku.csv?raw";
+import { encode } from "@/lib/ucsur";
 interface Props {
   // sitelen pona
   sp?: string;
@@ -44,10 +44,10 @@ const m_ = linku ? `${m} (${linkuData[sl]}%)` : m;
 </style>
 <div class="word">
   <div>
-    <span dir="ltr" class="sp" set:html={sp_} />
+    <span dir="ltr" class="sp" lang="tok" set:html={sp_} />
   </div>
   <div>
-    <span dir="ltr" class="sl" set:html={sl} />
+    <span dir="ltr" class="sl" lang="tok" set:html={sl} />
     <br />
     <span set:html={m_} />
   </div>
