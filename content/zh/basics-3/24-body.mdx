@@ -41,23 +41,23 @@ practice:
   - l1: "你服从。我命令。"
     l2: "sina kute. mi lawa."
     junkChips: ["luka"]
-  - l1: "辣椒烫到我的嘴。"
+  - l1: "辣椒辣到我的嘴。"
     l2: "namako li seli tawa uta mi."
     junkChips: ["e"]
   - l1: "请抚摸可爱的狗狗！"
     l2: "o luka e soweli suwi!"
     junkChips: ["sewi"]
-  - l1: "在荷兰里有没有丘陵？"
+  - l1: "荷兰里有没有丘陵？"
     l2: "nena li lon ala lon ma Netelan?"
     junkChips: ["e"]
-  - l1: "药恢复她的身体"
+  - l1: "药恢复了她的身体。"
     l2: "misikeke li pona e sijelo ona."
     junkChips: ["pi"]
   - l1: "她头发的手感很好。"
     l2: "linja lawa ona li pona tawa luka."
     junkChips: ["e"]
     alsoAccept: ["linja ona li pona tawa luka."]
-- title: "3. More practice"
+- title: "3. 更多练习"
   tasks:
   - l1: "我听见了一个微弱的声音。"
     l2: "mi kute e kalama lili."
@@ -82,16 +82,17 @@ import Word from "@/components/Word.astro";
 import Practice from "@/components/Practice.astro";
 
 我们已经知道对*眼睛*、*心脏*、*脸*、与*后背*的单词，所以让我们学剩下的身体有关的单词吧！
+
 <List>
   <Word sl="lawa" m="头；带领" />
   <Word sl="kute" m="耳朵；听" />
-  <Word sl="nena" m="凸，like a nose, hill, breast" />
-  <Word sl="uta" m="嘴、嘴唇；吻、咬" />
+  <Word sl="nena" m="凸起，如鼻子，丘陵，乳房等" />
+  <Word sl="uta" m="嘴、嘴唇；吻，咬" />
   <Word sl="sijelo" "身体" />
-  <Word sl="luka" m="手、手臂；触摸" />
-  <Word sl="noka" m="脚、腿" />
-  <Word sl="palisa" m="又长又硬的东西，比如树枝，棍，staff" />
-  <Word sl="linja" m="long flexible thing, like a string, rope" />
+  <Word sl="luka" m="手，手臂；触摸" />
+  <Word sl="noka" m="脚，腿" />
+  <Word sl="palisa" m="又长又硬的东西，如树枝，木棍，棒子等" />
+  <Word sl="linja" m="又长又有弹性的东西，如绳子，头发等" />
 </List>
 
 {/* A note for translators */}
@@ -101,14 +102,14 @@ import Practice from "@/components/Practice.astro";
   Same applies to "foot, leg".
 */}
 
-Something fun to notice is how many parts of the body have an associated action! The head leads, the eyes see, the ears hear, the mouth kisses, the heart feels, the hands touch.
-如果你仔细想想，你可以发现很多关于身体的单词可以跟它相关的动
+如果你仔细想想，你可以发现很多关于身体的单词可以跟它相关的动次！头部带领全身，眼睛可以看，耳朵可以听，嘴可以吻，心脏可以感受心情，手可以触摸。
+
 <List>
-    <Sentence sl="mi wile suli e linja lawa mi." m="I want to grow out my hair." />
-  <Sentence sl="jan lawa mi li kute e toki ike mi." m="My boss heard me running my mouth." />
-  <Sentence sl="ilo lukin li pana e sitelen ante." m="The mirror gives off an inverse image." />
-  <Sentence sl="sijelo mi li wile e lape." m="My body requires rest." />
-  <Sentence sl="palisa luka mi li suli. palisa noka mi li lili." m="My fingers are larger than my toes." />
+    <Sentence sl="mi wile suli e linja lawa mi." m="我想要把我头发长的长点。" />
+  <Sentence sl="jan lawa mi li kute e toki ike mi." m="我的老板听见我抱怨的说话。" />
+  <Sentence sl="ilo lukin li pana e sitelen ante." m="镜子反射一个相反的图片。" />
+  <Sentence sl="sijelo mi li wile e lape." m="我的身体需要休息。" />
+  <Sentence sl="palisa luka mi li suli. palisa noka mi li lili." m="我手指比我脚趾长。" />
 </List>
 
 <Practice exercises={frontmatter.practice} />
