@@ -64,7 +64,7 @@ practice:
   - l1: "min bedårende lille due"
     l2: "waso lili suwi mi"
     junkChips: ["e"]
-    alsoAccept: 
+    alsoAccept:
     - "waso lili mi suwi"
     - "waso suwi lili mi"
     - "waso suwi mi lili"
@@ -72,6 +72,7 @@ practice:
     - "waso mi lili suwi"
 ---
 
+import Link from "@/components/Link.astro";
 import Sentence from "@/components/Sentence.astro";
 import List from "@/components/List.astro";
 import Word from "@/components/Word.astro";
@@ -81,11 +82,11 @@ Du er sikkert træt af lange sætninger og ordklassernes drillerier. Lad os sæn
 
 <List>
   <Word sl="ni" m="denne, dette, den her, det her; den, det, den der, det der" />
-  <Sentence sl="ni li soweli." m="Det her er et dyr." />
-  <Sentence sl="ni li kasi." m="Det her er en plante." />
-  <Sentence sl="ni li moku suwi." m="Det her er noget sødt mad." />
-  <Sentence sl="ni li suli." m="Det her er vigtigt."/>
-  <Sentence sl="ni li pona wawa." m="Det her er forbløffende godt." />
+  <Word sl="ni li soweli." m="Det her er et dyr." />
+  <Word sl="ni li kasi." m="Det her er en plante." />
+  <Word sl="ni li moku suwi." m="Det her er noget sødt mad." />
+  <Word sl="ni li suli." m="Det her er vigtigt."/>
+  <Word sl="ni li pona wawa." m="Det her er forbløffende godt." />
 </List>
 
 Disse er vores første _sætninger uden objekt_, så der er ikke noget **󱤉 e** i disse sætninger!
@@ -125,4 +126,4 @@ Toki pona har en speciel regel: når **󱤴 mi** eller **󱥞 sina** er subjekte
 <Practice exercises={frontmatter.practice} />
 
 ## Se også
-* [Q: betyder 'li' 'at være'?](/da/li-and-is/)
+* <Link url="li-and-is" />

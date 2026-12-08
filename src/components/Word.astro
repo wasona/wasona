@@ -1,4 +1,5 @@
 ---
+import linkuCsv from "@/data/linku.csv?raw";
 import { encode } from "@/lib/ucsur";
 interface Props {
   // sitelen pona
@@ -7,12 +8,21 @@ interface Props {
   sl: string;
   // translation
   m: string;
+  // append Linku usage percentage
+  linku?: boolean;
   // spoiler shield for practice
   hide?: "sp" | "sl" | "m";
 }
 const onclick = "this.classList.toggle('revealed')";
-const { sp, sl, m, hide } = Astro.props;
+const { sp, sl, m, hide, linku = false } = Astro.props;
 const sp_ = sp || encode(sl);
+const linkuData = Object.fromEntries(
+  linkuCsv.trim().split("\n").slice(1).map((row) => {
+    const [word, percentage] = row.split(",");
+    return [word, Number(percentage)];
+  }),
+);
+const m_ = linku ? `${m} (${linkuData[sl]}%)` : m;
 ---
 
 <style>
@@ -34,11 +44,11 @@ const sp_ = sp || encode(sl);
 </style>
 <div class="word">
   <div>
-    <span dir="ltr" class="sp" set:html={sp_} />
+    <span dir="ltr" class="sp" lang="tok" set:html={sp_} />
   </div>
   <div>
-    <span dir="ltr" class="sl" set:html={sl} />
+    <span dir="ltr" class="sl" lang="tok" set:html={sl} />
     <br />
-    <span set:html={m} />
+    <span set:html={m_} />
   </div>
 </div>

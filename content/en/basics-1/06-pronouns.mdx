@@ -17,7 +17,7 @@ practice:
   - l1: "they"
     l2: "ona"
     junkChips: ["ni", "mi", "sina"]
-- title: "2. Revise"
+- title: "2. Review"
   tasks:
   - l1: "This is a sweet plant."
     l2: "ni li kasi suwi."
@@ -64,7 +64,7 @@ practice:
   - l1: "my adorable little pigeon"
     l2: "waso lili suwi mi"
     junkChips: ["e"]
-    alsoAccept: 
+    alsoAccept:
     - "waso lili mi suwi"
     - "waso suwi lili mi"
     - "waso suwi mi lili"
@@ -72,6 +72,7 @@ practice:
     - "waso mi lili suwi"
 ---
 
+import Link from "@/components/Link.astro";
 import Sentence from "@/components/Sentence.astro";
 import List from "@/components/List.astro";
 import Word from "@/components/Word.astro";
@@ -82,16 +83,16 @@ You're probably tired of long sentences and parts-of-speech shenanigans. Let's t
 {/* A note for translators */}
 {/*
   By "pointing at things", I mean standing in a room
-  and pointing a finger at objects in your eyesight. 
+  and pointing a finger at objects in your eyesight.
 */}
 
 <List>
   <Word sl="ni" m="this, that" />
-  <Sentence sl="ni li soweli." m="This is an animal." />
-  <Sentence sl="ni li kasi." m="This is a plant." />
-  <Sentence sl="ni li moku suwi." m="This is sweet food." />
-  <Sentence sl="ni li suli." m="This is important." />
-  <Sentence sl="ni li pona wawa." m="This is amazingly good." />
+  <Word sl="ni li soweli." m="This is an animal." />
+  <Word sl="ni li kasi." m="This is a plant." />
+  <Word sl="ni li moku suwi." m="This is sweet food." />
+  <Word sl="ni li suli." m="This is important." />
+  <Word sl="ni li pona wawa." m="This is amazingly good." />
 </List>
 
 These are our first _sentences without an object_, and so there is no **󱤉 e** in these sentences!
@@ -146,4 +147,4 @@ Toki Pona has a special rule: when **󱤴 mi** or **󱥞 sina** is the subject o
 <Practice exercises={frontmatter.practice} />
 
 ## See also
-* [Q: does 'li' mean 'is'?](/en/li-and-is/)
+* <Link url="li-and-is" />

@@ -64,7 +64,7 @@ practice:
   - l1: "حمامتي الصغيرة اللطيفة"
     l2: "waso lili suwi mi"
     junkChips: ["e"]
-    alsoAccept: 
+    alsoAccept:
     - "waso lili mi suwi"
     - "waso suwi lili mi"
     - "waso suwi mi lili"
@@ -72,6 +72,7 @@ practice:
     - "waso mi lili suwi"
 ---
 
+import Link from "@/components/Link.astro";
 import Sentence from "@/components/Sentence.astro";
 import List from "@/components/List.astro";
 import Word from "@/components/Word.astro";
@@ -83,11 +84,11 @@ import Practice from "@/components/Practice.astro";
 
 <List>
   <Word sl="ni" m="هذا، هذه، هذان، هاتان، هؤلاء" />
-  <Sentence sl="ni li soweli." m="هذا حيوان." />
-  <Sentence sl="ni li kasi." m="هذا نبات." />
-  <Sentence sl="ni li moku suwi." m="هذا طعام حلو." />
-  <Sentence sl="ni li suli." m="هذا مهم." />
-  <Sentence sl="ni li pona wawa." m="هذا رائع للغاية." />
+  <Word sl="ni li soweli." m="هذا حيوان." />
+  <Word sl="ni li kasi." m="هذا نبات." />
+  <Word sl="ni li moku suwi." m="هذا طعام حلو." />
+  <Word sl="ni li suli." m="هذا مهم." />
+  <Word sl="ni li pona wawa." m="هذا رائع للغاية." />
 </List>
 
 هذه جملنا الأؤلى _بدون مفعول به_، وهذا يعني أن ليس لديهم كلمة **󱤉 e**!
@@ -127,4 +128,4 @@ import Practice from "@/components/Practice.astro";
 <Practice exercises={frontmatter.practice} />
 
 ## اقرأ أيضًا
-* [سؤال: هل تترجَم "li" إلى "هو"؟](/en/li-and-is/)
+* <Link url="li-and-is" text={"سؤال: هل تترجَم \"li\" إلى \"هو\"؟"} />

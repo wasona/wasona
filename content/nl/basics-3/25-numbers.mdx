@@ -1,0 +1,107 @@
+---
+slug: "nl/25"
+title: "les 25: getallen"
+description: "Leer nanpa, wan, tu, ale, kipisi!"
+practice:
+- title: "1. Woorden"
+  tasks:
+  - l1: "aantal"
+    l2: "nanpa"
+    junkChips: ["mute", "sama", "li"]
+  - l1: "één"
+    l2: "wan"
+    junkChips: ["pini", "nasin", "ni"]
+  - l1: "twee"
+    l2: "tu"
+    junkChips: ["sama", "mute", "kipisi"]
+  - l1: "alle"
+    l2: "ale"
+    junkChips: ["kala", "linja", "ala"]
+  - l1: "splitsen"
+    l2: "kipisi"
+    junkChips: ["anu", "ken", "weka"]
+- title: "2. Oefenen"
+  tasks:
+  - l1: "acht"
+    l2: "luka tu wan"
+    junkChips: ["tu"]
+  - l1: "Je snijdt het brood."
+    l2: "sina kipisi e pan."
+    junkChips: ["li"]
+  - l1: "Wij tweeën komen samen."
+    l2: "mi tu li kama wan."
+    junkChips: ["pi"]
+  - l1: "Ik kan drie talen spreken."
+    l2: "mi sona e toki tu wan."
+    junkChips: ["luka"]
+    alsoAccept: ["mi sona toki tu wan."]
+  - l1: "5 euro"
+    l2: "mani luka pi ma Elopa"
+    junkChips: ["tu"]
+  - l1: "April begint."
+    l2: "tenpo mun nanpa tu tu li open."
+    junkChips: ["suno"]
+    alsoAccept: ["mun nanpa tu tu li open."]
+---
+
+import Link from "@/components/Link.astro";
+import Sentence from "@/components/Sentence.astro";
+import List from "@/components/List.astro";
+import Word from "@/components/Word.astro";
+import Practice from "@/components/Practice.astro";
+
+## Hoofdtelwoorden
+
+Tijd voor wat rekenwerk!
+
+<List>
+  <Word sl="wan" m="één; verbonden" />
+  <Word sl="tu" m="twee; verdeeld" />
+  <Word sl="luka" m="vijf, hand" />
+  <Word sl="mute" m="veel" />
+  <Word sl="ale" m="alles, alle" />
+  <Word sl="kipisi" m="deel; verdelen" />
+</List>
+
+Toki Pona heeft woorden voor 1, 2 en 5, maar niet voor 3 of 4! Maar dat is niet zo vreemd. Je kunt **󱥳 wan**, **󱥮 tu**, **󱤭 luka** zien als munten met de waarde 1, 2 en 5. Dan kunnen we als volgt tellen van 1 tot 10:
+
+<List>
+    <Word sl="wan" m="één" />
+    <Word sl="tu" m="twee" />
+    <Word sl="tu wan" m="drie" />
+    <Word sl="tu tu" m="vier" />
+    <Word sl="luka" m="vijf" />
+    <Word sl="luka wan" m="zes" />
+    <Word sl="luka tu" m="zeven" />
+    <Word sl="luka tu wan" m="acht" />
+    <Word sl="luka tu tu" m="negen" />
+    <Word sl="luka luka" m="tien" />
+</List>
+
+In veel situaties hoef je alleen kleine getallen te kennen. Mocht je willen praten over je aankopen of over de Gregoriaanse kalender, dan vind je beneden een extra pagina over grote getallen.
+
+## Rangtelwoorden
+
+Normaal gesproken zijn getallen bijvoeglijke naamwoorden:
+
+<List>
+    <Word sl="kala wan" m="één vis" />
+    <Word sl="soko tu tu" m="vier paddenstoelen" />
+    <Word sl="mun luka" m="vijf maanden" />
+</List>
+
+Maar dit zijn *hoofdtelwoorden*: die drukken een hoeveelheid uit. Er zijn ook *rangtelwoorden*: die drukken een volgorde uit. Om rangtelwoorden te maken, gebruik je **󱤽 nanpa** + een getal:
+
+<List>
+    <Word sl="nanpa" m="getal; de ...-de" />
+    <Word sl="kala nanpa wan" m="de eerste vis" />
+    <Word sl="soko nanpa tu tu" m="de vierde paddenstoel" />
+    <Word sl="mun nanpa luka" m="de vijfde maand" />
+</List>
+
+(Trouwens, **󱤽 nanpa** is bijzonder: je hebt er geen **󱥍 pi** bij nodig.)
+
+<Practice exercises={frontmatter.practice} />
+
+## Zie ook
+* <Link url="large-numbers" />

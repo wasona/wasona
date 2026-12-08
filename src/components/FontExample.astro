@@ -1,0 +1,30 @@
+---
+import linja_pona from "@/assets/font-examples/linja-pona.svg?raw";
+import nasin_nanpa from "@/assets/font-examples/nasin-nanpa.svg?raw";
+import nasin_sitelen_pu_mono from "@/assets/font-examples/nasin-sitelen-pu-mono.svg?raw";
+import sitelen_seli_kiwen from "@/assets/font-examples/sitelen-seli-kiwen.svg?raw";
+
+interface Props {
+  font: "nasin-nanpa" | "sitelen-seli-kiwen" | "pu-mono" | "linja-pona";
+}
+
+const examples = {
+  "nasin-nanpa": nasin_nanpa,
+  "sitelen-seli-kiwen": sitelen_seli_kiwen,
+  "pu-mono": nasin_sitelen_pu_mono,
+  "linja-pona": linja_pona,
+};
+---
+
+<style>
+  div :global(svg) {
+    fill: var(--txt, #000);
+    width: 300px;
+    max-width: 100%;
+    max-height: 400px;
+    display: block;
+    height: auto;
+  }
+</style>
+
+<div set:html={examples[Astro.props.font]} />

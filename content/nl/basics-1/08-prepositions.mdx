@@ -1,0 +1,173 @@
+---
+slug: "nl/08"
+title: "les 8: voorzetsels"
+description: "Leer weka, pana, kama, awen, tawa, lon, tan!"
+practice:
+- title: "1. Woorden"
+  tasks:
+  - l1: "weghalen"
+    l2: "weka"
+    junkChips: ["pana", "kama", "ma"]
+  - l1: "geven"
+    l2: "pana"
+    junkChips: ["weka", "awen", "sona"]
+  - l1: "komen"
+    l2: "kama"
+    junkChips: ["weka", "awen", "pana"]
+  - l1: "blijven"
+    l2: "awen"
+    junkChips: ["kama", "weka", "pana"]
+  - l1: "naar"
+    l2: "tawa"
+    junkChips: ["lon", "e", "tan"]
+  - l1: "bij"
+    l2: "lon"
+    junkChips: ["e", "tan", "tawa"]
+  - l1: "vanaf"
+    l2: "tan"
+    junkChips: ["tawa", "lon", "e"]
+- title: "2. Oefenen"
+  tasks:
+  - l1: "in Engeland"
+    l2: "lon ma Inli"
+  - l1: "naar Ali"
+    l2: "tawa jan Ali"
+  - l1: "Je haalt het insect weg uit het huis."
+    l2: "sina weka e pipi tan tomo."
+    junkChips: ["li"]
+  - l1: "Ik hou van planten. (Planten zijn goed voor me.)"
+    l2: "kasi li pona tawa mi."
+    junkChips: ["e"]
+  - l1: "Ik geef de vogel een rups."
+    l2: "mi pana e pipi tawa waso."
+    junkChips: ["li"]
+  - l1: "Mensen blijven thuis."
+    l2: "jan li awen lon tomo."
+    junkChips: ["e"]
+  - l1: "Noah gaat naar Frankrijk."
+    l2: "jan Nowa li tawa ma Kanse."
+    junkChips: ["e"]
+  - l1: "Toronto ligt in Canada."
+    l2: "ma tomo Towano li lon ma Kanata."
+    junkChips: ["e"]
+    alsoAccept: ["ma Towano li lon ma Kanata."]
+- title: "3. Extra oefening"
+  tasks:
+  - l1: "Er zit een vogel in het restaurant."
+    l2: "waso li lon tomo moku."
+    junkChips: ["e"]
+  - l1: "Mijn kat is van me weggerend."
+    l2: "soweli mi li weka tan mi."
+    junkChips: ["e"]
+  - l1: "Ik blijf vanwege jou."
+    l2: "mi awen tan sina."
+    junkChips: ["e"]
+  - l1: "Aardrijkskunde vind ik belangrijk."
+    l2: "sona ma li suli tawa mi."
+    junkChips: ["e"]
+  - l1: "San Francisco ligt in de Verenigde Staten."
+    l2: "ma Sanpansiko li lon ma Mewika."
+    junkChips: ["e"]
+  - l1: "De vogel beschermt zijn nest."
+    l2: "waso li awen e tomo ona."
+    junkChips: ["tawa"]
+---
+
+import Link from "@/components/Link.astro";
+import Sentence from "@/components/Sentence.astro";
+import List from "@/components/List.astro";
+import Word from "@/components/Word.astro";
+import Practice from "@/components/Practice.astro";
+
+Nu we een paar landen kennen, kunnen we het over reizen hebben! Maar hoe zeg je “gaan naar” en “komen uit”? Daarvoor hebben we werkwoorden nodig:
+
+<List>
+  <Word sl="weka" m="verwijderen, weggaan; weg" />
+  <Word sl="pana" m="geven, neerzetten" />
+  <Word sl="kama" m="komen, arriveren" />
+  <Word sl="awen" m="blijven, beschermen" />
+</List>
+
+En bij deze werkwoorden zul je vaak voorzetsels aantreffen:
+
+<List>
+  <Word sl="tawa" m="naar" />
+  <Word sl="lon" m="in, op, bij" />
+  <Word sl="tan" m="uit, van, omdat" />
+</List>
+
+{/* A note for translators */}
+{/*
+  If your language has noun case, please think about
+  how "tawa, lon, tan" compare to your noun cases.
+  The terms "dative case" and "locative case" are
+  especially important to check.
+*/}
+
+{/*
+  Note by the Dutch translator: Dutch doesn't seem to have a good translation for “prepositional phrase”. There apparently is “voorzetselconstituent” but this term is so obscure (I had to do a Wikipedia dive to find it) that I think it would be pretty non-pona to apply it here. Therefore I came up with the less-scary term “voorzetselgroep” (= “preposition group”) here.
+*/}
+
+Een _voorzetsel_ is een woord dat voor een ander woord staat. Het voorzetsel vertelt je hoe dat woord zich verhoudt tot de zin. Een voorzetsel en het bijbehorende woord samen noemen we een _voorzetselgroep_:
+
+<List>
+  <Word sl="tawa soweli" m="naar het dier" />
+  <Word sl="lon ma" m="op/in het land" />
+  <Word sl="tan tomo" m="uit het huis" />
+</List>
+
+In Toki Pona kun je voorzetselgroepen op twee manieren gebruiken. Ten eerste kun je ze aan het eind van een zin zetten. Dit duidt de plaats of richting van een handeling aan:
+
+<List>
+  <Sentence sl="mi pana e waso tawa kasi." m="Ik zet een vogel in een boom." />
+  <Sentence sl="waso li awen lon kasi." m="De vogel blijft in een boom." />
+  <Sentence
+    sl="sina weka e waso tan kasi."
+    m="Je haalt de vogel uit de boom."
+  />
+</List>
+
+Ten tweede: wat als we willen praten over plaats of richting zonder dat er iets anders gebeurt? Dat kan gelukkig ook. Voorzetselgroepen kunnen direct achter **󱤧 li** komen, en in hun eentje als werkwoord dienen. In dat geval betekenen ze: **󱥩 tawa** 'naar … gaan', **󱤬 lon** 'in … zijn', **󱥧 tan** 'uit … komen':
+
+<List>
+  <Sentence sl="jan Ema li tawa ma Nijon." m="Emma gaat naar Japan." />
+  <Sentence sl="jan Nina li lon ma Lusi." m="Nina is in Rusland." />
+  <Sentence sl="jan Mili li tan ma Kanse." m="Millie komt uit Frankrijk." />
+</List>
+
+Laten we wat oefenen met de volgende zinnen:
+
+<List>
+  <Sentence
+    sl="mi tawa ma kasi."
+    m="Ik ga naar het land van de planten.<br />(Misschien een bos, een grasveld, een weelderige plek.)"
+  />
+  <Sentence
+    sl="sona li weka tan mi."
+    m="Kennis is van me weggegaan.<br />(Ik ben het vergeten.)"
+  />
+  <Sentence
+    sl="soweli suwi li pona tawa mi."
+    m="Schattige dieren zijn goed naar (= vanuit het perspectief van) mij.<br />(Ik hou van schattige dieren.)"
+  />
+
+{/* A note for translators */}
+{/*
+  Some languages have a verb "I like ...",
+  other languages have a verb more like "to me it is nice ...".
+  If your language is more like the second group,
+  you might not need the text in brackets.
+*/}
+
+  <Sentence sl="jan Nowa li toki tawa jan Ema." m="Noah praat naar (= tegen) Emma." />
+  <Sentence
+    sl="jan li toki Tosi lon ma Tosi."
+    m="In Duitsland spreken de mensen Duits."
+  />
+</List>
+
+<Practice exercises={frontmatter.practice} />
+
+## Zie ook
+* <Link url="languages-countries" />
+* <Link url="named-verbs" />

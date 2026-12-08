@@ -7,14 +7,15 @@ description: "Прочитаем наш первый рассказ на ток�
 import Tabbed from "@/components/Tabbed.astro";
 import Row from "@/components/Row.astro";
 import { KALAMA } from "@/lib/audio";
+import AudioPlayer from "@/components/AudioPlayer.astro";
 
 Существительные, глаголы, прилагательные, местоимения, предлоги, модальные глаголы -- вы уже много чего узнали! Давайте сбавим обороты. Как вы знаете, обучение языку зачастую сосредоточено на многократном повторении предложений, одного за другим. Но чтобы действительно продвигаться вперёд, зазубривания недостаточно. Не менее важно слушать, читать и общаться.
 
 В этом занятии давайте прочитаем короткий рассказ на токи поне! В нём используются только те слова и правила грамматики, которые мы уже изучили.
 
-## часть 1: kalama li lon ma  
+## часть 1: kalama li lon ma
 
-<audio controls preload src={`${KALAMA}/kala-asi/story/1.mp3`} />
+<AudioPlayer src={`${KALAMA}/kala-asi/story/1.mp3`} />
 
 Слушайте запись и параллельно читайте про себя текст. После прослушивания попробуйте прочитать текст вслух. Получается ли уловить смысл? Когда закончите практиковаться, можете проверить перевод!
 
@@ -29,9 +30,9 @@ import { KALAMA } from "@/lib/audio";
   <Row sl="soweli li wile sona e kalama." m="Она хотела узнать, что это был за звук." />
 </Tabbed>
 
-## часть 2: waso li kalama  
+## часть 2: waso li kalama
 
-<audio controls preload src={`${KALAMA}/kala-asi/story/2.mp3`} />
+<AudioPlayer src={`${KALAMA}/kala-asi/story/2.mp3`} />
 
 <Tabbed id="2">
   <Row sl="waso lili suwi li kama." m="Появился милый воробушек." />
@@ -45,9 +46,9 @@ import { KALAMA } from "@/lib/audio";
   <Row sl="ona li kalama suli tan ni." m="Вот почему он громко чирикал." />
 </Tabbed>
 
-## часть 3: waso li moku pona  
+## часть 3: waso li moku pona
 
-<audio controls preload src={`${KALAMA}/kala-asi/story/3.mp3`} />
+<AudioPlayer src={`${KALAMA}/kala-asi/story/3.mp3`} />
 
 <Tabbed id="3">
   <Row sl="ni li ike tawa soweli Mumu." m="Муму от этого загрустила." />

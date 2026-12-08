@@ -3,7 +3,27 @@ slug: "es/04"
 title: "Lección 4: Adjetivos"
 description: "¡Aprende suli, lili, pona, ike, wawa, suwi!"
 practice:
-- title: "1. Revise"
+- title: "1. Vocabulario"
+  tasks:
+  - l1: "grande"
+    l2: "suli"
+    junkChips: ["lili", "wawa", "sona"]
+  - l1: "pequeño"
+    l2: "lili"
+    junkChips: ["suli", "suwi", "pona"]
+  - l1: "bueno"
+    l2: "pona"
+    junkChips: ["ike", "kasi", "suwi"]
+  - l1: "malo"
+    l2: "ike"
+    junkChips: ["wawa", "pipi", "suli"]
+  - l1: "fuerte"
+    l2: "wawa"
+    junkChips: ["suli", "soweli", "lili"]
+  - l1: "tierno"
+    l2: "suwi"
+    junkChips: ["pona", "waso", "lili"]
+- title: "2. Repaso"
   tasks:
   - l1: "un animal tierno"
     l2: "soweli suwi"
@@ -13,8 +33,10 @@ practice:
     l2: "waso wawa"
   - l1: "El pájaro conoce un animal fuerte."
     l2: "waso li sona e soweli wawa."
+    junkChips: ["lili"]
   - l1: "Un insecto pequeño mira a un animal grande."
     l2: "pipi lili li lukin e soweli suli."
+    junkChips: ["wawa"]
 ---
 
 import Sentence from "@/components/Sentence.astro";
@@ -22,10 +44,7 @@ import List from "@/components/List.astro";
 import Word from "@/components/Word.astro";
 import Practice from "@/components/Practice.astro";
 
-## ¡Describe!
-
-Después de los sustantivos (cosas) y verbos (acciones), ¡lo siguiente son los adjetivos (descripciones)!  
-Memoricemos unos cuantos:
+Después de los sustantivos (cosas) y verbos (acciones), ¡lo siguiente son los adjetivos (descripciones)! Memoricemos unos cuantos:
 
 <List>
   <Word sl="suli" m="grande, importante" />
@@ -60,14 +79,21 @@ Hagamos algunas frases con descripciones:
     sl="pipi ike li moku lili e soweli."
     m="Los bichos molestos muerden un poco al animal."
   />
+</List>
+
+Si estas frases se te hacen largas y tediosas, ¡no te preocupes! Pronto veremos algunas más cortas. ¡Recuerda: **󱤧 li** y **󱤉 e** son tus amigas! Te permiten partir una frase larga en tres trozos: el sujeto, el verbo, y el objeto:
+
+<List>
+  <Word sl="waso sona..." m="El ave sabia..."/>
+  <Word sl="...li sona pona..." m="...conoce bien..."/>
+  <Word sl="...e pipi lili." m="...a los bichos pequeños."/>
   <Sentence
-    sl="waso sona li sona pona e pipi."
-    m="El ave sabia conoce bien a los bichos."
+    sl="waso sona li sona pona e pipi lili."
+    m="El ave sabia conoce bien a los bichos pequeños."
   />
 </List>
 
-Si estas frases se te hacen largas y tediosas, ¡no te preocupes! Pronto veremos algunas más cortas. Recuerda: ¡la estructura de la frase es en realidad bastante simple! Siempre puedes identificar cuál es el sujeto, el verbo y el objeto, fijándote en **󱤧 li** y **󱤉 e**.
 
-Ojo al dato: en español, los adjetivos solo complementan sustantivos. Pero en toki pona, también pueden ir junto a verbos: _morder un poco_ ~ _moku lili_, _conocer bien_ ~ _sona pona_. No se distingue entre adjetivos y adverbios en toki pona. 
+Ojo al dato: en español, los adjetivos solo complementan sustantivos. Pero en toki pona, también pueden ir junto a verbos: _morder un poco_ ~ _moku lili_, _conocer bien_ ~ _sona pona_. No se distingue entre adjetivos y adverbios en toki pona.
 
 <Practice exercises={frontmatter.practice} />

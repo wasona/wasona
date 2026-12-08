@@ -71,6 +71,7 @@ practice:
     junkChips: ["e"]
 ---
 
+import Link from "@/components/Link.astro";
 import Sentence from "@/components/Sentence.astro";
 import List from "@/components/List.astro";
 import Word from "@/components/Word.astro";
@@ -98,7 +99,7 @@ Ud fra disse navne kan du se, at:
 
 1. Navne er adjektiver: de kommer efter et andet ord.
 2. Navne begynder med et stort bogstav. Hvis du ser et ord med stort begyndelsesbogstav på toki pona, ved du med det samme, at det er et navn!
-3. I _sitelen pona_ skriver vi navne i et stort **󱥂 nimi**. Den navneblok kalder vi for en _kartouche_, ligesom dem, der bruges i egyptiske hieroglyffer. For hver lyd i navnet vælger vi et ord, der start med den lyd. For eksempel kan 'Ema' staves 󱤉 **e**, 󱤶 **m**oku, 󱤂 **a**la. 
+3. I _sitelen pona_ skriver vi navne i et stort **󱥂 nimi**. Den navneblok kalder vi for en _kartouche_, ligesom dem, der bruges i egyptiske hieroglyffer. For hver lyd i navnet vælger vi et ord, der start med den lyd. For eksempel kan 'Ema' staves 󱤉 **e**, 󱤶 **m**oku, 󱤂 **a**la.
 
 Mennesker er ikke de eneste, der har navne! Lad os se på et sprog, et land og en by:
 
@@ -134,5 +135,5 @@ Lad os øve os i at bruge de nye ord og navne i nogle sætninger:
 <Practice exercises={frontmatter.practice} />
 
 ## Se også
-* [Q: hvad er mit navn på toki pona?](/da/make-a-name/)
-* [Q: navnene ser lange ud i sitelen pona. hvordan kan jeg forkorte dem?](/da/simpler-cartouches/)
+* <Link url="make-a-name" />
+* <Link url="simpler-cartouches" />

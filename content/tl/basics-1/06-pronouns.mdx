@@ -72,6 +72,7 @@ practice:
     - "waso mi lili suwi"
 ---
 
+import Link from "@/components/Link.astro";
 import Sentence from "@/components/Sentence.astro";
 import List from "@/components/List.astro";
 import Word from "@/components/Word.astro";
@@ -81,11 +82,11 @@ Baka napagod ka na sa pagaaral ng mga bahagi ng pagsasalita. Pumunta na muna tay
 
 <List>
   <Word sl="ni" m="ito, iyan, iyon" />
-  <Sentence sl="ni li soweli." m="Ito'y isang hayop." />
-  <Sentence sl="ni li kasi." m="Ito'y isang halaman." />
-  <Sentence sl="ni li moku suwi." m="Ito'y pagkaing matamis." />
-  <Sentence sl="ni li suli." m="Ito'y importante." />
-  <Sentence sl="ni li pona wawa." m="Ito'y talagang mabuti." />
+  <Word sl="ni li soweli." m="Ito'y isang hayop." />
+  <Word sl="ni li kasi." m="Ito'y isang halaman." />
+  <Word sl="ni li moku suwi." m="Ito'y pagkaing matamis." />
+  <Word sl="ni li suli." m="Ito'y importante." />
+  <Word sl="ni li pona wawa." m="Ito'y talagang mabuti." />
 </List>
 
 Iyan ay ang ating pinakaunang _pangungusap na walang object_, at dahil doon, sa pangungusap na ito, walang **󱤉 e** dito!
@@ -125,4 +126,4 @@ Mayroong isang eksepsyon ang Toki Pona: kung ang **󱤴 mi** o ang **󱥞 sina**
 <Practice exercises={frontmatter.practice} />
 
 ## Puwede mo rin tignan ang...
-* [Q: magkaparehas lang ba ang "li" at "ay"/"maging"?](/en/li-and-is/)
+* <Link url="li-and-is" />

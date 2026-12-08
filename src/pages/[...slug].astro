@@ -2,21 +2,44 @@
 import "selo-components/common.css"; // has to be above site-specific css
 
 import PageNav from "@/components/PageNav.astro";
-import SessionRestore from "@/components/capacitor/SessionRestore.astro";
 import AndroidNav from "@/components/capacitor/AndroidNav.astro";
+import SessionRestore from "@/components/capacitor/SessionRestore.astro";
 import "@/global.css";
 import { getLang, posts, prevnexts } from "@/lib/content";
 import { render } from "astro:content";
 import { Layout } from "selo-components";
 
-export const getStaticPaths = async () =>
-  posts.map((post) => ({
-    params: { slug: post.id },
-    props: post,
-  }));
+export const langCodeAlts: Record<string, string[]> = {
+  'cs': ['cz'],
+  'ja': ['jp'],
+  'ko': ['kr'],
+  'uk': ['ua'],
+};
 
-const post = Astro.props;
-const { Content } = await render(Astro.props);
+export async function getStaticPaths() {
+  let paths = [];
+  for (let post of posts) {
+    paths.push({
+      params: { slug: post.id },
+      props: { post },
+    });
+
+    let langCode = post.id.split("/")[0];
+    for (let altCode of langCodeAlts[langCode] ?? []) {
+      let components = post.id.split("/");
+      components[0] = altCode;
+      paths.push({
+        params: { slug: components.join("/") },
+        props: { post, redirect: true },
+      });
+    }
+  }
+  return paths;
+}
+
+const { post, redirect } = Astro.props;
+if (redirect) return Astro.redirect(`/${post.id}`);
+const { Content } = await render(post);
 const lang = getLang(post);
 const prevnext = post.filePath!.includes("index.md")
   ? undefined
@@ -27,10 +50,11 @@ const prevnext = post.filePath!.includes("index.md")
   title={post.data.title}
   description={post.data.description}
   dir={["he", "ar"].includes(lang) ? "rtl" : "ltr"}
-  lang={["jp"].includes(lang) ? lang : "en"}
+  lang={lang}
 >
   <SessionRestore slot="head"></SessionRestore>
-  <PageNav prevnext={prevnext} current={post.id} slot="pagenav" />
+  {prevnext && <PageNav prevnext={prevnext} current={post.id} slot="pagenav" />}
+  {!prevnext && <PageNav current={post.id} />}
   <Content />
 </Layout>
 <AndroidNav></AndroidNav>

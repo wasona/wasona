@@ -4,19 +4,21 @@ title: "P: jak mogę pisać sitelen ponę na klawiaturze?"
 description: "Dowiedz się o czcionkach!"
 ---
 
-*sitelen pona* jest naprawdę fajna! Ale jeszcze nie ma jej w Unicodzie. Większość czcionek zna tylko znaki zdefiniowane przez Unicode. To znaczy, że czcionki na Twoim urządzeniu pewnie nic nie wiedzą o sitelen ponie. 
+import FontExample from "@/components/FontExample.astro";
+
+*sitelen pona* jest naprawdę fajna! Ale jeszcze nie ma jej w Unicodzie. Większość czcionek zna tylko znaki zdefiniowane przez Unicode. To znaczy, że czcionki na Twoim urządzeniu pewnie nic nie wiedzą o sitelen ponie.
 
 Żeby to naprawić, możesz zainstalować czcionkę z sitelen poną! Można wybierać z ponad [stu](https://linku.la/fonts/) dostępnych czcionek, więc wyróżnię kilka z nich:
 
-* [nasin nanpa](https://raw.githubusercontent.com/lipu-linku/ijo/main/nasinsitelen/nasin-nanpa.otf) stworzona przez jan Itan to czcionka, której używam na tej stronie. Ma dość solidny, geometryczny wygląd.<br /><img src="/example-nasin-nanpa.webp" />
-* [sitelen seli kiwen](https://raw.githubusercontent.com/lipu-linku/ijo/main/nasinsitelen/sitelenselikiwenasuki.ttf) stworzona przez jan Lepeka ma mniej poważny, bardziej odręczny wygląd.<br /><img src="/example-sitelen-seli-kiwen.webp" />
-* [nasin sitelen pu mono](https://raw.githubusercontent.com/lipu-linku/ijo/main/nasinsitelen/nasin-sitelen-pu-mono.otf) to kolejna ręcznie pisana czcionka. Używa odręcznego pisma Sonji Lang z jej książki z r. 2014, i kilku nowszych znaków narysowanych przez jan Pensa.<br /><img src="/example-pu-mono.webp" />
+* [nasin nanpa](https://raw.githubusercontent.com/lipu-linku/ijo/main/nasinsitelen/nasin-nanpa.otf) stworzona przez jan Itan to czcionka, której używam na tej stronie. Ma dość solidny, geometryczny wygląd.<br /><FontExample font="nasin-nanpa" />
+* [sitelen seli kiwen](https://raw.githubusercontent.com/lipu-linku/ijo/main/nasinsitelen/sitelenselikiwenasuki.ttf) stworzona przez jan Lepeka ma mniej poważny, bardziej odręczny wygląd.<br /><FontExample font="sitelen-seli-kiwen" />
+* [nasin sitelen pu mono](https://raw.githubusercontent.com/lipu-linku/ijo/main/nasinsitelen/nasin-sitelen-pu-mono.otf) to kolejna ręcznie pisana czcionka. Używa odręcznego pisma Sonji Lang z jej książki z r. 2014, i kilku nowszych znaków narysowanych przez jan Pensa.<br /><FontExample font="pu-mono" />
 
 Powinienieś też znać jedną historycznie ważną czcionkę:
 
-* [linja pona](https://raw.githubusercontent.com/lipu-linku/ijo/main/nasinsitelen/linja-pona.otf) stworzona przez jan Same. Była tworzona od 2016 do 2021, i była pierwszą popularną czcionką z sitelen poną. Ma nieco niestandardowy wygląd, jest szersza i bardziej kwadratowa niż większość dzisiejszych czcionek. Podczas popularności linja pona, *sitelen pona* zdobyła kilka nowych znaków, jak **󱦀 kijetesantakalu** czy **󱥽 monsuta**.<br /><img src="/example-linja-pona.webp" />
+* [linja pona](https://raw.githubusercontent.com/lipu-linku/ijo/main/nasinsitelen/linja-pona.otf) stworzona przez jan Same. Była tworzona od 2016 do 2021, i była pierwszą popularną czcionką z sitelen poną. Ma nieco niestandardowy wygląd, jest szersza i bardziej kwadratowa niż większość dzisiejszych czcionek. Podczas popularności linja pona, *sitelen pona* zdobyła kilka nowych znaków, jak **󱦀 kijetesantakalu** czy **󱥽 monsuta**.<br /><FontExample font="linja-pona" />
 
-**Na Discordzie** mamy bota, ilo Linku, który potrafi rysować tekst dowolną czcionką sitelen pony na obrazie. W ten sposób można rozmawiać w sitelen ponie bez instalowania czegokolwiek 
+**Na Discordzie** mamy bota, ilo Linku, który potrafi rysować tekst dowolną czcionką sitelen pony na obrazie. W ten sposób można rozmawiać w sitelen ponie bez instalowania czegokolwiek
 **Na komputerze** możesz pobrać dowolną z wyżej wymienionych czcionek i na nią kliknąć. Wtedy Twój system spróbuje ją zainstalować
 **Na urządzeniach przenośnych**, instalowanie czcionek jest dość trudne. Możesz chcieć porozmawiać z kimś obytym technicznie.
 
@@ -24,12 +26,12 @@ Powinienieś też znać jedną historycznie ważną czcionkę:
 
 Są dwa główne sposoby robienia czcionek z sitelen poną, na które mówimy **czcionki ascii** i **czcionki ucsur**
 
-W **czcionkach ascii** wpisujesz znaki łacińskie a czcionka je zbiera i automatycznie przerabia na znaki sitelen pony podczas rysowania.
+W **czcionkach ascii** wpisujesz znaki łacińskie, a czcionka je zbiera i automatycznie przerabia na znaki sitelen pony podczas rysowania.
 * 🎉 bardzo intuicyjne w użyciu!
 * 🙁 dużo roboty żeby stworzyć.
-* 🙁 nie w ten sposób działają inne systemy pisma działają na komputerach.
+* 🙁 nie w ten sposób działają inne systemy pisma na komputerach.
 
-W **czcionkach ucsur**, zamiast wpisywać litery alfabetu łacińskiego, wpisuje się znaki z *innej części Unicodu*. Unicode specjalnie zostawia tą część pustą, żeby inni mogli używać jej do [swoich własnych potrzeb](https://en.wikipedia.org/wiki/Private_Use_Areas). Więc inna organizacja, [UCSUR](https://www.kreativekorp.com/ucsur/) zdecydowała, że ta część teraz zawiera sitelen ponę.
+W **czcionkach ucsur**, zamiast wpisywać litery alfabetu łacińskiego, wpisuje się znaki z *innej części Unicodu*. Unicode specjalnie zostawia tą część pustą, żeby inni mogli używać jej do [swoich własnych potrzeb](https://en.wikipedia.org/wiki/Private_Use_Areas). Więc inna organizacja, [UCSUR](https://www.kreativekorp.com/ucsur/), zdecydowała, że ta część teraz zawiera sitelen ponę.
 
 * 🎉 w ten sposób działają inne systemy pisma!
 * 🎉 łatwiejsze do stworzenia!

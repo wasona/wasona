@@ -64,7 +64,7 @@ practice:
   - l1: "мій миленький маленький голуб"
     l2: "waso lili suwi mi"
     junkChips: ["e"]
-    alsoAccept: 
+    alsoAccept:
     - "waso lili mi suwi"
     - "waso suwi lili mi"
     - "waso suwi mi lili"
@@ -72,6 +72,7 @@ practice:
     - "waso mi lili suwi"
 ---
 
+import Link from "@/components/Link.astro";
 import Sentence from "@/components/Sentence.astro";
 import List from "@/components/List.astro";
 import Word from "@/components/Word.astro";
@@ -81,11 +82,11 @@ import Practice from "@/components/Practice.astro";
 
 <List>
   <Word sl="ni" m="цей, той" />
-  <Sentence sl="ni li soweli." m="Це звір." />
-  <Sentence sl="ni li kasi." m="Це рослина." />
-  <Sentence sl="ni li moku suwi." m="Це солодка їжа." />
-  <Sentence sl="ni li suli." m="Це важливо." />
-  <Sentence sl="ni li pona wawa." m="Це вражаюче добре." />
+  <Word sl="ni li soweli." m="Це звір." />
+  <Word sl="ni li kasi." m="Це рослина." />
+  <Word sl="ni li moku suwi." m="Це солодка їжа." />
+  <Word sl="ni li suli." m="Це важливо." />
+  <Word sl="ni li pona wawa." m="Це вражаюче добре." />
 </List>
 
 Це наші перші _речення без додатку_, тому в них немає **󱤉 e**!
@@ -125,4 +126,4 @@ import Practice from "@/components/Practice.astro";
 <Practice exercises={frontmatter.practice} />
 
 ## Див. також
-* [Q: чи значить 'li' 'бути'?](/en/li-and-is/)
+* <Link url="li-and-is" />

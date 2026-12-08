@@ -64,7 +64,7 @@ practice:
   - l1: "мой миленький маленький голубушек"
     l2: "waso lili suwi mi"
     junkChips: ["e"]
-    alsoAccept: 
+    alsoAccept:
     - "waso lili mi suwi"
     - "waso suwi lili mi"
     - "waso suwi mi lili"
@@ -72,6 +72,7 @@ practice:
     - "waso mi lili suwi"
 ---
 
+import Link from "@/components/Link.astro";
 import Sentence from "@/components/Sentence.astro";
 import List from "@/components/List.astro";
 import Word from "@/components/Word.astro";
@@ -81,11 +82,11 @@ import Practice from "@/components/Practice.astro";
 
 <List>
   <Word sl="ni" m="этот, тот" />
-  <Sentence sl="ni li soweli." m="Это животное." />
-  <Sentence sl="ni li kasi." m="Это растение." />
-  <Sentence sl="ni li moku suwi." m="Это сладкая еда." />
-  <Sentence sl="ni li suli." m="Это важно." />
-  <Sentence sl="ni li pona wawa." m="Это поразительно хорошо." />
+  <Word sl="ni li soweli." m="Это животное." />
+  <Word sl="ni li kasi." m="Это растение." />
+  <Word sl="ni li moku suwi." m="Это сладкая еда." />
+  <Word sl="ni li suli." m="Это важно." />
+  <Word sl="ni li pona wawa." m="Это поразительно хорошо." />
 </List>
 
 Это наши первые _предложения без дополнения_, и поэтому здесь нет частицы **󱤉 e**!
@@ -125,4 +126,4 @@ import Practice from "@/components/Practice.astro";
 <Practice exercises={frontmatter.practice} />
 
 ## См. также
-* [Q: разве 'li' не глагольная связка?](/ru/li-and-is/)
+* <Link url="li-and-is" />

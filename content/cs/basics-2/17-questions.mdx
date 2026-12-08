@@ -38,6 +38,7 @@ practice:
     alsoAccept: ["sina wile e moku seme?"]
 ---
 
+import Link from "@/components/Link.astro";
 import Sentence from "@/components/Sentence.astro";
 import List from "@/components/List.astro";
 import Word from "@/components/Word.astro";
@@ -52,7 +53,7 @@ Otázky se obvykle dělí na dva typy:
 ## Ano / ne otázky
 
 ### Otázka
-Pamatujete si, jak jsme se v předchozí lekci naučili, že můžeme vytvořit zápor věty tím, že najdeme první slovo slovesa? Pro ano / ne otázky děláme něco podobného. *Zdvojnásobíme* první slovo slovesa a dáme mezi ně **󱤂 ala**: 
+Pamatujete si, jak jsme se v předchozí lekci naučili, že můžeme vytvořit zápor věty tím, že najdeme první slovo slovesa? Pro ano / ne otázky děláme něco podobného. *Zdvojnásobíme* první slovo slovesa a dáme mezi ně **󱤂 ala**:
 
 <List>
   <Word sl="moku ala moku" m="jí ... ?" />
@@ -106,4 +107,4 @@ Všimněte si, že v odpovědi se jenom **󱥙 seme** vymění za odpověď -- v
 <Practice exercises={frontmatter.practice} />
 
 ## Viz také
-* [O: jak se řekne 'dělat'? [eng]](/en/doing/)
+* <Link url="doing" text="O: jak se řekne 'dělat'?" />
