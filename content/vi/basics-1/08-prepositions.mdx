@@ -1,0 +1,170 @@
+---
+slug: "vi/08"
+title: "bài 8: giới từ"
+description: "Học weka, pana, kama, awen, tawa, lon, tan!"
+practice:
+- title: "1. Từ vựng"
+  tasks:
+  - l1: "xoá bỏ"
+    l2: "weka"
+    junkChips: ["pana", "kama", "ma"]
+  - l1: "đưa"
+    l2: "pana"
+    junkChips: ["weka", "awen", "sona"]
+  - l1: "đến"
+    l2: "kama"
+    junkChips: ["weka", "awen", "pana"]
+  - l1: "ở lại"
+    l2: "awen"
+    junkChips: ["kama", "weka", "pana"]
+  - l1: "hướng đến"
+    l2: "tawa"
+    junkChips: ["lon", "e", "tan"]
+  - l1: "ở"
+    l2: "lon"
+    junkChips: ["e", "tan", "tawa"]
+  - l1: "từ"
+    l2: "tan"
+    junkChips: ["tawa", "lon", "e"]
+- title: "2. Ôn tập"
+  tasks:
+  - l1: "ở Anh"
+    l2: "lon ma Inli"
+  - l1: "đến Ali"
+    l2: "tawa jan Ali"
+  - l1: "Bạn bỏ con bọ ra khỏi nhà."
+    l2: "sina weka e pipi tan tomo."
+    junkChips: ["li"]
+  - l1: "Tôi thích thực vật. (Thực vật tốt cho tôi.)"
+    l2: "kasi li pona tawa mi."
+    junkChips: ["e"]
+  - l1: "Tôi đưa con sâu cho con chim."
+    l2: "mi pana e pipi tawa waso."
+    junkChips: ["li"]
+  - l1: "Con người ở yên trong nhà."
+    l2: "jan li awen lon tomo."
+    junkChips: ["e"]
+  - l1: "Noah đi đến Pháp."
+    l2: "jan Nowa li tawa ma Kanse."
+    junkChips: ["e"]
+  - l1: "Toronto ở Canada."
+    l2: "ma tomo Towano li lon ma Kanata."
+    junkChips: ["e"]
+    alsoAccept: ["ma Towano li lon ma Kanata."]
+- title: "3. Luyện thêm"
+  tasks:
+  - l1: "Có con chim trong nhà hàng."
+    l2: "waso li lon tomo moku."
+    junkChips: ["e"]
+  - l1: "Con mèo chạy tránh xa tôi."
+    l2: "soweli mi li weka tan mi."
+    junkChips: ["e"]
+  - l1: "Tôi ở lại vì bạn."
+    l2: "mi awen tan sina."
+    junkChips: ["e"]
+  - l1: "Địa lí quan trọng với tôi."
+    l2: "sona ma li suli tawa mi."
+    junkChips: ["e"]
+  - l1: "San Francisco nằm ở Mĩ."
+    l2: "ma Sanpansiko li lon ma Mewika."
+    junkChips: ["e"]
+  - l1: "Con chim bảo vệ tổ của nó."
+    l2: "waso li awen e tomo ona."
+    junkChips: ["tawa"]
+---
+
+import Sentence from "@/components/Sentence.astro";
+import List from "@/components/List.astro";
+import Word from "@/components/Word.astro";
+import Practice from "@/components/Practice.astro";
+
+Giờ bạn đã biết vài đất nước, hãy nói về du lịch nào! Nhưng làm sao để nói "đi đến" và "đến từ"? Ta sẽ cần vài động từ:
+
+<List>
+  <Word sl="weka" m="xoá bỏ, ra khỏi; vắng, cách xa" />
+  <Word sl="pana" m="đưa, tặng, đặt" />
+  <Word sl="kama" m="đến, tới" />
+  <Word sl="awen" m="ở lại, còn lại, bảo vệ" />
+</List>
+
+Đứng sau những động từ này thường sẽ là giới từ:
+
+<List>
+  <Word sl="tawa" m="đến, tới, về" />
+  <Word sl="lon" m="ở, tại, trên, trong" />
+  <Word sl="tan" m="từ, bởi vì, vì" />
+</List>
+
+{/* A note for translators */}
+{/*
+  If your language has noun case, please think about
+  how "tawa, lon, tan" compare to your noun cases.
+  The terms "dative case" and "locative case" are
+  especially important to check.
+*/}
+
+_Giới từ_ là những từ đứng trước từ khác. Nó cho bạn biết từ đằng sau liên quan gì đến câu. Một giới từ + từ kèm theo sau gọi là một _cụm giới từ_:
+
+<List>
+  <Word sl="tawa soweli" m="đến con động vật" />
+  <Word sl="lon ma" m="trên đất, trong đất nước" />
+  <Word sl="tan tomo" m="từ nhà" />
+</List>
+
+Trong tiếng Toki Pona, cụm giới từ có thể được dùng theo hai cách. Đầu tiên, ta có thể ghép nó vào cuối câu. Ta có thể làm vậy để nhắc đến địa điểm hoặc phương hướng của một hành động:
+
+<List>
+  <Sentence sl="mi pana e waso tawa kasi." m="Tôi cho con chim lên cây." />
+  <Sentence sl="waso li awen lon kasi." m="Con chim ở yên trên cây." />
+  <Sentence
+    sl="sina weka e waso tan kasi."
+    m="Bạn bỏ con chim ra khỏi cây."
+  />
+</List>
+
+Thứ hai, nếu ta muốn nói về một nơi chốn hoặc phương hướng mà không kèm theo hành động thì sao? May là ta cũng có thể làm được thế. Cụm giới từ cũng có thể đứng ngay sau **󱤧 li**, và đóng vai trò là động từ. Khi giới từ làm động từ, chúng có nghĩa là: **󱥩 tawa** 'đến', **󱤬 lon** 'ở', **󱥧 tan** 'đến từ':
+
+<List>
+  <Sentence sl="jan Ema li tawa ma Nijon." m="Emma đến Nhật Bản." />
+  <Sentence sl="jan Nina li lon ma Lusi." m="Nina ở Nga." />
+  <Sentence sl="jan Mili li tan ma Kanse." m="Millie đến từ Pháp." />
+</List>
+
+Trong tiếng Việt, các từ chỉ phương hướng như 'đến', 'tới', 'về', 'ra', 'ở', 'lên', 'xuống', 'sang', 'lại', v.v. vốn là động từ, nhưng cũng có thể làm giới từ, tương tự với tiếng Toki Pona. Ví dụ, "Emma _đến_ Nhật Bản" và "Emma đi _đến_ Nhật Bản" đều giống nhau về nghĩa.
+
+Hãy luyện tập với những câu sau:
+
+<List>
+  <Sentence
+    sl="mi tawa ma kasi."
+    m="Tôi đến vùng đất thực vật.<br />(Có thể là rừng, thảm cỏ hoặc chỗ nào đó sum sê.)"
+  />
+  <Sentence
+    sl="sona li weka tan mi."
+    m="Kiến thức rời khỏi tôi.<br />(Tôi quên.)"
+  />
+  <Sentence
+    sl="soweli suwi li pona tawa mi."
+    m="Động vật dễ thương tốt cho tôi.<br />(Tôi thích động vật dễ thương.)"
+  />
+
+{/* A note for translators */}
+{/*
+  Some languages have a verb "I like ...",
+  other languages have a verb more like "to me it is nice ...".
+  If your language is more like the second group,
+  you might not need the text in brackets.
+*/}
+
+  <Sentence sl="jan Nowa li toki tawa jan Ema." m="Noah nói với Emma." />
+  <Sentence
+    sl="jan li toki Tosi lon ma Tosi."
+    m="Mọi người nói tiếng Đức ở nước Đức."
+  />
+</List>
+
+<Practice exercises={frontmatter.practice} />
+
+## Xem thêm
+* [Q: tôi có phải ghi nhớ tên ngôn ngữ và quốc gia không?](/vi/languages-countries/)
+* [Q: chẳng 'jan li toki Inli' hơi kì lạ sao?](/vi/named-verbs/)
