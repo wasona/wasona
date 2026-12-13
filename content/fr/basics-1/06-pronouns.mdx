@@ -31,6 +31,7 @@ practice:
     junkChips: ["e"]
 ---
 
+import Link from "@/components/Link.astro";
 import Sentence from "@/components/Sentence.astro";
 import List from "@/components/List.astro";
 import Word from "@/components/Word.astro";
@@ -42,11 +43,11 @@ Vous êtes sûrement fatigué des phrases à rallonge. Raccourcissons-les en poi
 
 <List>
   <Word sl="ni" m="ce, ces, ça, cet, cette" />
-  <Sentence sl="ni li soweli." m="C'est un animal." />
-  <Sentence sl="ni li kasi." m="C'est une plante." />
-  <Sentence sl="ni li moku suwi." m="C'est de la nourriture sucrée." />
-  <Sentence sl="ni li suli." m="C'est important." />
-  <Sentence sl="ni li pona wawa." m="C'est incroyablement bon." />
+  <Word sl="ni li soweli." m="C'est un animal." />
+  <Word sl="ni li kasi." m="C'est une plante." />
+  <Word sl="ni li moku suwi." m="C'est de la nourriture sucrée." />
+  <Word sl="ni li suli." m="C'est important." />
+  <Word sl="ni li pona wawa." m="C'est incroyablement bon." />
 </List>
 
 Ce sont nos premières _phrases sans objet_. La particule **󱤉 e** n'y apparaît donc pas.
@@ -88,4 +89,4 @@ Le toki pona a une règle spéciale : quand **󱤴 mi** et **󱥞 sina** sont l
 <Practice exercises={frontmatter.practice} />
 
 ## Voir aussi
-* [FAQ: Est-ce que 'li' signifie 'être'  ?](/fr/li-and-is)
+* <Link url="li-and-is" />

@@ -1,7 +1,7 @@
 ---
 slug: "uk/28"
 title: "урок 28: му!"
-description: "Вчимо taso, n, mu, pu, ku, kijetesantakalu!"
+description: "Вчимо taso, n, mu, kijetesantakalu!"
 practice:
 - title: "1. Лексика"
   tasks:
@@ -14,12 +14,6 @@ practice:
   - l1: "муу"
     l2: "mu"
     junkChips: ["musi", "kalama", "soweli"]
-  - l1: "'Toki Pona: The Language of Good (2014)' від Соні Ланг"
-    l2: "pu"
-    junkChips: ["ku", "lipu", "toki"]
-  - l1: "'Toki Pona Dictionary (2021)' від Соні Ланг"
-    l2: "ku"
-    junkChips: ["pu", "lipu", "nimi"]
   - l1: "єнот"
     l2: "kijetesantakalu"
     junkChips: ["soweli", "waso", "akesi"]
@@ -40,6 +34,7 @@ practice:
     junkChips: ["pona"]
 ---
 
+import Link from "@/components/Link.astro";
 import Sentence from "@/components/Sentence.astro";
 import List from "@/components/List.astro";
 import Word from "@/components/Word.astro";
@@ -93,15 +88,6 @@ import Practice from "@/components/Practice.astro";
 
 Воно таке довге! І таке вузьке! Це тому, що його придумали як жарт на перше квітня 2009 року. Але люди запам'ятали його надовго і воно стало таким ніби талісманом спільноти.
 
-Ось ще два слова, які варто згадати:
-
-<List>
-  <Word sl="pu" m="(взаємодіяти з) <i>Toki Pona: The Language of Good (2014)</i> від Соні Ланг" />
-  <Word sl="ku" m="(взаємодіяти з) <i>Toki Pona Dictionary (2021)</i> від Соні Ланг" />
-</List>
-
-Ці слова стосуються саме книжок <a href="https://tokipona.org/" rel="nofollow">Соні Ланг</a>, творця токі пони. Це хороші книжки! Чому їм треба спеціальні слова? Мабуть, тому що це смішно. Також, ми часто говоримо про те, що є в цих книжках, і чого немає, тому ці слова досить зручні.
-
 Якщо ви приєднаєтесь до спільноти з токі пони, скоріше всього, побачите більше слів. Про них варто думати як про *культурні артефакти*. Вони існують не для того, щоб мова працювала, адже ви вивчили все, що треба, у цьому курсі. Вони є лиш експериментом чи забавою, виявом креативності чи локальним жартом.
 
 <List>
@@ -113,6 +99,5 @@ import Practice from "@/components/Practice.astro";
 <Practice exercises={frontmatter.practice} />
 
 ## Див. також
-* [Q: які ще слова я можу зустріти?](/en/uncommon-words/)
-* [чим нині займається Соня Ланг?](https://tokipona.org/madame_lang)
+* <Link url="uncommon-words" />
 * [смішне відео: всі звуки тварин -- **󱤹 mu**](https://www.youtube.com/watch?v=zh-kLJI43xw)

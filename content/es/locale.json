@@ -10,11 +10,12 @@
   "Dorsal": "Dorsales",
 
   "Vowels": "Vocales",
-  "Front": "Posteriores",
+  "Front": "Anteriores",
   "Central": "Centrales",
-  "Back": "Anteriores",
+  "Back": "Posteriores",
 
   "translate": "Traduce esta oración",
+  "translate_word": "¿Cuál de estos significa...",
   "check": "comprobar",
   "continue": "continuar",
   "incorrect": "❌ Incorrecto. Respuesta correcta: ",

@@ -64,7 +64,7 @@ practice:
   - l1: "мой миленький маленький голубушек"
     l2: "waso lili suwi mi"
     junkChips: ["e"]
-    alsoAccept: 
+    alsoAccept:
     - "waso lili mi suwi"
     - "waso suwi lili mi"
     - "waso suwi mi lili"
@@ -72,22 +72,21 @@ practice:
     - "waso mi lili suwi"
 ---
 
+import Link from "@/components/Link.astro";
 import Sentence from "@/components/Sentence.astro";
 import List from "@/components/List.astro";
 import Word from "@/components/Word.astro";
 import Practice from "@/components/Practice.astro";
 
-## Местоимения
-
-Вероятно, вы уже устали от длинных предложений и заморочках частей речи. Давайте немного сбавим обороты и просто поуказываем на предметы:
+Вероятно, вы уже устали от длинных предложений и заморочек частей речи. Давайте немного сбавим обороты и просто поуказываем на предметы:
 
 <List>
   <Word sl="ni" m="этот, тот" />
-  <Sentence sl="ni li soweli." m="Это животное." />
-  <Sentence sl="ni li kasi." m="Это растение." />
-  <Sentence sl="ni li moku suwi." m="Это сладкая еда." />
-  <Sentence sl="ni li suli." m="Это важно." />
-  <Sentence sl="ni li pona wawa." m="Это поразительно хорошо." />
+  <Word sl="ni li soweli." m="Это животное." />
+  <Word sl="ni li kasi." m="Это растение." />
+  <Word sl="ni li moku suwi." m="Это сладкая еда." />
+  <Word sl="ni li suli." m="Это важно." />
+  <Word sl="ni li pona wawa." m="Это поразительно хорошо." />
 </List>
 
 Это наши первые _предложения без дополнения_, и поэтому здесь нет частицы **󱤉 e**!
@@ -110,7 +109,7 @@ import Practice from "@/components/Practice.astro";
   <Sentence sl="pipi ni li pipi mi." m="Это насекомое — моё." />
   <Sentence sl="waso sina li lukin e mi." m="Твоя птица смотрит на меня." />
   <Sentence sl="waso li moku e pipi ni." m="Птица ест эту букашку." />
-  <Sentence sl="soweli mi li moku e kasi ona." m="Моё животное ест эту зелень." />
+  <Sentence sl="soweli mi li moku e kasi ona." m="Моё животное ест его растение." />
 </List>
 
 Вы уже знакомы с подобными предложениями! В большинстве случаев местоимения ничем не отличаются от обычных существительных или прилагательных. Но есть одна особенность, когда **󱤴 mi** или **󱥞 sina** выступают в роли подлежащего:
@@ -122,7 +121,9 @@ import Practice from "@/components/Practice.astro";
   <Sentence sl="sina sona e suli kasi." m="Ты знаешь размер растения." />
 </List>
 
-В токи поне есть специальное правило: если подлежащее -- это **󱤴 mi** or **󱥞 sina**, то частица **󱤧 li** после него опускается. Это потому, что такие предложения встречаются особенно часто!
+В токи поне есть специальное правило: если подлежащее -- это **󱤴 mi** или **󱥞 sina**, то частица **󱤧 li** после него опускается. Это потому, что такие предложения встречаются особенно часто!
 
-## See also
-* [Q: разве 'li' не глагольная связка?](/ru/li-and-is/)
+<Practice exercises={frontmatter.practice} />
+
+## См. также
+* <Link url="li-and-is" />

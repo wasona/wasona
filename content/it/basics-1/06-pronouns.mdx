@@ -64,7 +64,7 @@ practice:
   - l1: "il mio adorabile piccolo colombo"
     l2: "waso lili suwi mi"
     junkChips: ["e"]
-    alsoAccept: 
+    alsoAccept:
     - "waso lili mi suwi"
     - "waso suwi lili mi"
     - "waso suwi mi lili"
@@ -72,6 +72,7 @@ practice:
     - "waso mi lili suwi"
 ---
 
+import Link from "@/components/Link.astro";
 import Sentence from "@/components/Sentence.astro";
 import List from "@/components/List.astro";
 import Word from "@/components/Word.astro";
@@ -82,16 +83,16 @@ Probabilmente ora ne avete abbastanza di frasi lunghe e di tutti questi discorsi
 {/* A note for translators */}
 {/*
   By "pointing at things", I mean standing in a room
-  and pointing a finger at objects in your eyesight. 
+  and pointing a finger at objects in your eyesight.
 */}
 
 <List>
   <Word sl="ni" m="questo, quello, ciò" />
-  <Sentence sl="ni li soweli." m="Questo è un mammifero." />
-  <Sentence sl="ni li kasi." m="Questa è una pianta." />
-  <Sentence sl="ni li moku suwi." m="Questo è cibo dolce." />
-  <Sentence sl="ni li suli." m="Ciò è importante." />
-  <Sentence sl="ni li pona wawa." m="Questo va estremamente bene." />
+  <Word sl="ni li soweli." m="Questo è un mammifero." />
+  <Word sl="ni li kasi." m="Questa è una pianta." />
+  <Word sl="ni li moku suwi." m="Questo è cibo dolce." />
+  <Word sl="ni li suli." m="Ciò è importante." />
+  <Word sl="ni li pona wawa." m="Questo va estremamente bene." />
 </List>
 
 Queste sono le nostre prime _frasi senza un oggetto_, e quindi in queste frasi **󱤉 e** non c'è!
@@ -148,4 +149,4 @@ La toki pona ha una regola speciale: quando il soggetto della frase è **󱤴 mi
 <Practice exercises={frontmatter.practice} />
 
 ## Vedi anche
-* [D: ma 'li' significa 'è'?](/it/li-and-is/)
+* <Link url="li-and-is" />

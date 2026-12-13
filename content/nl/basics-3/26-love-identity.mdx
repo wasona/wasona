@@ -1,0 +1,103 @@
+---
+slug: "nl/26"
+title: "les 26: liefde en identiteit"
+description: "Leer olin, unpa, mama, mije, meli, tonsi, en!"
+practice:
+- title: "1. Woorden"
+  tasks:
+  - l1: "liefde"
+    l2: "olin"
+    junkChips: ["pilin", "wile", "pan"]
+  - l1: "seks"
+    l2: "unpa"
+    junkChips: ["palisa", "lupa", "pilin"]
+  - l1: "ouder"
+    l2: "mama"
+    junkChips: ["olin", "jan", "soko"]
+  - l1: "man"
+    l2: "mije"
+    junkChips: ["tonsi", "meli", "suno"]
+  - l1: "vrouw"
+    l2: "meli"
+    junkChips: ["mije", "tonsi", "suno"]
+  - l1: "non-binair"
+    l2: "tonsi"
+    junkChips: ["mije", "meli", "suno"]
+  - l1: "(verbindt onderwerpen)"
+    l2: "en"
+    junkChips: ["ala", "lete", "sin"]
+- title: "2. Oefenen"
+  tasks:
+  - l1: "Mijn vader houdt van mijn moeder."
+    l2: "mama mije mi li olin e mama meli mi."
+    junkChips: ["pona"]
+    alsoAccept:
+      - "mama mi mije li olin e mama mi meli."
+      - "mama mi li olin e mama mi." # lol
+  - l1: "Mijn vriendin is schattig."
+    l2: "meli mi li suwi."
+    junkChips: ["pi"]
+  - l1: "Ik houd van vrouwen, mannen, en non-binaire mensen."
+    l2: "meli en mije en tonsi li pona tawa mi."
+    junkChips: ["e"]
+---
+
+import Sentence from "@/components/Sentence.astro";
+import List from "@/components/List.astro";
+import Word from "@/components/Word.astro";
+import Practice from "@/components/Practice.astro";
+
+Je hebt al gezien dat **󱤧󱥔󱥩󱤴 ... li pona tawa mi** een veelgebruikte manier is om te zeggen '*ik vind ... leuk*'. En we kunnen natuurlijk ook **󱥔󱤼 pona mute** zeggen om aan te geven dat we iemand *heel erg leuk vinden*. Maar dat is niet hetzelfde als *houden van* iemand! Dus nu gaan we het hebben over woorden voor liefde, en hoe je je geliefden aanduidt:
+
+<List>
+  <Word sl="olin" m="liefhebben, houden van" />
+  <Word sl="unpa" m="seks hebben" />
+  <Word sl="mama" m="ouder" />
+  <Word sl="mije" m="man, mannelijk persoon; mannelijk" />
+  <Word sl="meli" m="vrouw, vrouwelijk persoon; vrouwelijk" />
+  <Word sl="tonsi" m="non-binair, gender-nonconform; trans" />
+</List>
+
+{/* A note for translators */}
+{/*
+  The definition for "tonsi" can be difficult to translate.
+  Please check the queer communities in your language, see what words they prefer.
+
+  Although I list "trans" for tonsi, this is not super central to the word.
+  Trans women usually call themselves meli, and trans men usually call themselves mije.
+  In the end, everyone chooses the label they like best.
+*/}
+
+Veel taalcursussen beginnen met de woorden voor man, vrouw, meisje, jongen, moeder, vader en dergelijke. In Toki Pona is gender niet zo belangrijk. Je zult **󱤵 mije**, **󱤳 meli**, **󱥾 tonsi** niet in elke zin voorbij horen komen. Deze woorden worden voornamelijk gebruikt als het gaat over sociale verwachtingen rond gender en in het bijzonder relaties.
+
+<List>
+  <Sentence sl="mi olin e mije mi." m="Ik hou van mijn vriend."/>
+  <Sentence sl="mama o!" m="Mama! (of) Papa!"/>
+  <Sentence sl="mi olin e meli." m="Ik val op vrouwen."/>
+</List>
+
+Het woord ‘niet-binair’ komt uit de recente Westerse cultuur, maar een identiteit anders dan mannelijk en vrouwelijk is van alle tijden en bestaat in vele andere culturen, zoals de Scythische [enarei](https://en.wikipedia.org/wiki/Enaree), de Samoaanse [fa'afafine](https://en.wikipedia.org/wiki/Fa%CA%BBafafine), de Thaise [katoey](https://en.wikipedia.org/wiki/Kathoey), enzovoorts. Het woord **󱥾 tonsi** beschrijft al deze groepen, en is dus niet gebonden aan één bepaalde cultuur.
+
+Nog een paar voorbeelden van situaties waar gender relevant kan zijn:
+
+<List>
+  <Sentence sl="len mi li mije." m="Ik draag mannelijke kleding." />
+  <Sentence sl="jan olin mi li tonsi." m="Mijn partner is non-binair." />
+  <Sentence sl="mi meli e sijelo mi kepeken misikeke." m="Ik maak mijn lichaam vrouwelijker met medicijnen." />
+</List>
+
+## Meerdere onderwerpen
+
+We weten al dat *'e ... e ...'* gebruikt kan worden om meerdere lijdende voorwerpen in een zin te hebben, en dat *'li ... li ...'* gebruikt kan woorden om meerdere werkwoorden te hebben. Maar als we twee onderwerpen hebben, kunnen we die niet gewoon naast elkaar zetten, want dan zou je niet weten waar het ene ophoudt en het andere begint. Om dat probleem op te lossen, gebruiken we een nieuw partikel ertussenin:
+
+<List>
+  <Word sl="en" m="staat tussen meerdere onderwerpen" />
+  <Sentence sl="mi en ona li toki." m="Zij en ik zijn aan het praten." />
+  <Sentence sl="soweli en waso li utala." m="Het dier en de vogel vechten." />
+  <Sentence sl="meli en mije li unpa." m="De vrouw en de man hebben seks." />
+</List>
+
+<Practice exercises={frontmatter.practice} />
+
+## Zie ook
+* [Een meer diepgaande discussie over gender en Toki Pona, door wan Tansin](https://www.tamz.in/toki_mi/there-is-no-gender-in-toki-pona/)
