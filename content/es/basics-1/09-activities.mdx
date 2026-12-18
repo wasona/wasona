@@ -3,30 +3,78 @@ slug: "es/09"
 title: "Lección 9: Actividades"
 description: "¡Aprende utala, lape, musi, nasa, kalama, wile, ken, alasa!"
 practice:
-- title: "1. Revise"
+- title: "1. Vocabulario"
+  tasks:
+  - l1: "pelear"
+    l2: "utala"
+    junkChips: ["weka", "kalama", "wile"]
+  - l1: "dormir"
+    l2: "lape"
+    junkChips: ["ona", "nasa", "musi"]
+  - l1: "chistoso"
+    l2: "musi"
+    junkChips: ["ma", "kalama", "alasa"]
+  - l1: "extraño"
+    l2: "nasa"
+    junkChips: ["ma", "wile", "utala"]
+  - l1: "sonido"
+    l2: "kalama"
+    junkChips: ["pana", "sona", "musi"]
+  - l1: "querer"
+    l2: "wile"
+    junkChips: ["ken", "alasa", "lape"]
+  - l1: "poder"
+    l2: "ken"
+    junkChips: ["alasa", "waso", "kalama"]
+  - l1: "intentar"
+    l2: "alasa"
+    junkChips: ["pipi", "ni", "wile"]
+- title: "2. Repaso"
   tasks:
   - l1: "Un pájaro adorable duerme."
     l2: "waso suwi li lape."
+    junkChips: ["e"]
   - l1: "Su nombre es largo."
     l2: "nimi ona li suli."
+    junkChips: ["e"]
   - l1: "querer divertirse"
     l2: "wile musi"
   - l1: "intentar cantar"
     l2: "alasa kalama"
   - l1: "Empiezo a dibujar la planta."
     l2: "mi kama sitelen e kasi."
+    junkChips: ["li"]
   - l1: "El cachorro puede pelear de forma juguetona."
     l2: "soweli lili li ken utala musi."
+    junkChips: ["e"]
   - l1: "Intentamos ir a China."
     l2: "mi alasa tawa ma Sonko."
+    junkChips: ["li"]
+- title: "3. Más práctica"
+  tasks:
+  - l1: "El pájaro sigue queriendo dormir."
+    l2: "waso li awen wile lape."
+    junkChips: ["e"]
+  - l1: "El insecto quiere ser fuerte."
+    l2: "pipi li wile wawa."
+    junkChips: ["e"]
+  - l1: "Pelear requiere fuerza."
+    l2: "utala li wile e wawa."
+    junkChips: ["pipi"]
+  - l1: "Empiezo a cantar de alegría."
+    l2: "mi kama kalama tan musi."
+    junkChips: ["li"]
+  - l1: "Los jugadores intentan encontrar a la persona ausente."
+    l2: "jan musi li alasa lukin e jan weka."
+    junkChips: ["li"]
+    alsoAccept: ["jan musi li alasa e jan weka."]
 ---
 
+import Link from "@/components/Link.astro";
 import Sentence from "@/components/Sentence.astro";
 import List from "@/components/List.astro";
 import Word from "@/components/Word.astro";
 import Practice from "@/components/Practice.astro";
-
-## Actividades
 
 ¡Aprendamos algunas palabras más para cosas que se pueden hacer!
 
@@ -66,10 +114,12 @@ En español, estos se conocen como *verbos auxiliares* y las construcciones ente
 Solamente unos pocos verbos en toki pona pueden ser preverbos. Así que aprendamos el resto también:
 
 <List>
-  <Word sl="wile" m="querer ..." />
-  <Word sl="ken" m="poder ..., ser capaz de ..." />
-  <Word sl="alasa" m="intentar ..." />
+  <Word sl="wile" m="querer ...; querer, requerir" />
+  <Word sl="ken" m="poder ..., ser capaz de ...; permitir, ser posible" />
+  <Word sl="alasa" m="intentar ...; buscar, cazar, recolectar" />
 </List>
+
+¡Al igual que **󱤖 kama** y **󱤈 awen**, estos pueden ser tanto preverbos como verbos normales!
 
 ¡Los preverbos son muy versátiles! Veamos algunas expresiones con preverbos:
 
@@ -96,5 +146,5 @@ Probemos a usarlos en oraciones:
 
 <Practice exercises={frontmatter.practice} />
 
-## See also
-* [Q: ¿Existe algún preverbo más?](/es/more-preverbs//)
+## Véase también
+* <Link url="more-preverbs" />

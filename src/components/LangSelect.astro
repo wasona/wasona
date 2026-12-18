@@ -1,45 +1,175 @@
 ---
-import { langs, locales } from "@/lib/i18n";
+import { langs, languageMetadata } from "@/lib/i18n";
+import timeZoneData from "@/data/timezone-countries.json";
+import fallbackLanguagesByZone from "@/data/timezone-language-fallbacks.json";
+import { recommendLanguages } from "@/lib/language-recommendations";
 import { getRelativeLocaleUrl } from "astro:i18n";
+
 interface Props {
   current: string;
 }
-const current = Astro.currentLocale!;
-const langLinks = [];
-for (let lang of langs) {
-  langLinks.push([lang, locales[lang]["lang_name"], getRelativeLocaleUrl(lang)]);
-}
-langLinks.push(["translate", "add language", "/translate/"]);
-const highlightLang = Astro.url.pathname === "/translate/" ? "translate" : current;
+
+const currentPageLang = Astro.url.pathname.startsWith("/translate/")
+  ? "translate"
+  : (Astro.currentLocale ?? "en");
+
+const toggleId = `all-languages-toggle`;
+const listId = `all-language-list`;
+const languageLinks = langs
+  .map((code) => ({
+    code,
+    name: languageMetadata[code].endonym,
+    url: getRelativeLocaleUrl(code),
+  }))
+  .sort((a, b) =>
+    a.code === "en"
+      ? -1
+      : b.code === "en"
+        ? 1
+        : a.name.localeCompare(b.name, undefined, { sensitivity: "base" }),
+  );
 ---
 
 <style>
   nav {
     width: 100%;
-    padding: 20px 0px;
+    padding: 20px 0;
     text-align: center;
     border-top: 2px solid var(--accent);
     border-bottom: 2px solid var(--accent);
+  }
+  nav a {
+    text-decoration: none;
+  }
+  .recommendations {
+    display: inline;
+  }
+  .recommendations:empty + .toggle-separator {
+    display: none;
+  }
+  .all-language-list {
+    columns: 155px 4;
+    column-gap: 0;
+    padding-top: 20px;
+    margin-top: 20px;
+    border-top: 3px dotted var(--accent);
+  }
+  .all-language-list a,
+  .all-language-list strong {
+    display: block;
+    break-inside: avoid;
+    padding: 5px;
+    text-align: left;
+    text-transform: capitalize;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+  :global(html.language-selector-js:not([data-language-selector-open])) .all-language-list {
+    display: none;
+  }
+  :global(html:not(.language-selector-js)) .all-languages-toggle,
+  :global(html:not(.language-selector-js)) .toggle-separator,
+  :global(html:not(.language-selector-js)) .add-language-separator {
+    display: none;
+  }
+  .all-languages-toggle {
+    display: inline;
+    border: 0;
+    padding: 0;
+    background: none;
+    font: inherit;
+    cursor: pointer;
+    color: var(--accent);
+    font-weight: bold;
+    white-space: nowrap;
+  }
+  .all-languages-toggle:active,
+  .all-languages-toggle:hover {
+    color: var(--accent-1) !important;
   }
   a {
     white-space: nowrap;
   }
 </style>
 
-<nav dir="ltr">
-  {
-    langLinks
-    .map(([lang, langName, url]) =>
-        lang === highlightLang ? (
-          <strong>{langName}</strong>
-        ) : (
-          <a dir="ltr" href={url}>{langName}</a>
-        ),
-      )
-      .reduce((prev, curr, i) => (
-        <>
-          {prev} <b>{" · "}</b> {curr}
-        </>
-      ))
+<script is:inline>
+  try {
+    document.documentElement.toggleAttribute(
+      "data-language-selector-open",
+      localStorage.getItem("wasona:language-selector:open") === "true",
+    );
+  } catch {
+    // Keep the selector usable when browser storage is unavailable.
   }
+  document.documentElement.classList.add("language-selector-js");
+</script>
+{/* Inline the tested function so recommendations are computed before the selector is parsed. */}
+<script is:inline set:html={recommendLanguages.toString()}></script>
+<script is:inline define:vars={{ languageMetadata, timeZoneData, fallbackLanguagesByZone }}>
+  window.__wasonaLanguageRecommendations = recommendLanguages({
+    languages: languageMetadata,
+    constructedLanguages: ["isv", "eo"],
+    browserLanguages: navigator.languages?.length ? navigator.languages : [navigator.language],
+    timeZone: Intl.DateTimeFormat().resolvedOptions().timeZone ?? "",
+    countriesByZone: timeZoneData.zones,
+    fallbackLanguagesByZone,
+    fallbackAliases: timeZoneData.fallbackAliases,
+  });
+</script>
+
+<nav aria-label="Course languages" dir="ltr" data-language-selector>
+  <div class="selector-actions">
+    <span class="recommendations" data-recommendations></span>
+    <b class="separator toggle-separator" aria-hidden="true">{" · "}</b>
+    <button type="button" class="all-languages-toggle" id={toggleId} aria-controls={listId} aria-expanded="false" data-language-toggle>All languages ({langs.length})</button>
+    <b class="separator add-language-separator" aria-hidden="true">{" · "}</b>
+    {currentPageLang === "translate"
+      ? <strong>Add language</strong>
+      : <a href="/translate/">Add language</a>}
+    <div class="all-language-list" id={listId} role="region" aria-labelledby={toggleId} data-all-language-list>
+      {
+        languageLinks.map(({ code, name, url }) =>
+          code === currentPageLang ? (
+            <strong lang={code} dir="auto" data-language-option={code}>{name}</strong>
+          ) : (
+            <a href={url} lang={code} dir="auto" data-language-option={code}>{name}</a>
+          ),
+        )
+      }
+    </div>
+  </div>
 </nav>
+
+<script is:inline>
+  (() => {
+    const selector = document.currentScript.previousElementSibling;
+    const disclosureStorageKey = "wasona:language-selector:open";
+    const toggle = selector.querySelector("[data-language-toggle]");
+    toggle.setAttribute("aria-expanded", String(document.documentElement.hasAttribute("data-language-selector-open")));
+    toggle.addEventListener("click", () => {
+      const open = toggle.getAttribute("aria-expanded") !== "true";
+      document.documentElement.toggleAttribute("data-language-selector-open", open);
+      toggle.setAttribute("aria-expanded", String(open));
+      try {
+        localStorage.setItem(disclosureStorageKey, String(open));
+      } catch {
+        // Keep the disclosure usable when browser storage is unavailable.
+      }
+    });
+
+    const recommendations = window.__wasonaLanguageRecommendations;
+    const container = selector.querySelector("[data-recommendations]");
+    for (const code of recommendations.length ? ["en", ...recommendations] : []) {
+      const option = selector.querySelector(`[data-language-option="${code}"]`);
+      if (!option) continue;
+      if (container.childElementCount) {
+        const separator = document.createElement("b");
+        separator.className = "separator";
+        separator.setAttribute("aria-hidden", "true");
+        separator.textContent = " · ";
+        container.append(separator);
+      }
+      container.append(option.cloneNode(true));
+    }
+  })();
+</script>

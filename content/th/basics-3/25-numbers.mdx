@@ -44,6 +44,7 @@ practice:
     alsoAccept: ["mun nanpa tu tu li open."]
 ---
 
+import Link from "@/components/Link.astro";
 import Sentence from "@/components/Sentence.astro";
 import List from "@/components/List.astro";
 import Word from "@/components/Word.astro";
@@ -77,7 +78,7 @@ import Practice from "@/components/Practice.astro";
     <Word sl="luka luka" m="สิบ" />
 </List>
 
-ในสถานการณ์ส่วนใหญ่ แค่รู้เลขจำนวนน้อยก็เพียงพอสำหรับการสื่อสารแล้ว แต่ถ้าคุณต้องการพูดถึงการซื้อขาย หรือวันเดือนปีในปฏิทินเกรกอเรียน เรามีหน้าพิเศษที่พูดถึงเลขจำนวนมากอยู่ข้างล่าง
+ในสถานการณ์ส่วนใหญ่ แค่รู้เลขจำนวนน้อยก็เพียงพอสำหรับการสื่อสารแล้ว แต่ถ้าคุณต้องการพูดถึงการซื้อขาย หรือวันเดือนปีในปฏิทินเกรกอเรียน เรามีบทความพิเศษที่พูดถึงเลขจำนวนมากอยู่ข้างล่างบทเรียนนี้
 
 ## เลขลำดับ
 
@@ -103,4 +104,4 @@ import Practice from "@/components/Practice.astro";
 <Practice exercises={frontmatter.practice} />
 
 ## อ่านเพิ่มเติม
-* [(eng) Q: ฉันจะพูดตัวเลขจำนวนมากๆ ได้อย่างไร](/en/large-numbers/)
+* <Link url="large-numbers" />

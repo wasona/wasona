@@ -38,6 +38,7 @@ practice:
     alsoAccept: ["sina wile e moku seme?"]
 ---
 
+import Link from "@/components/Link.astro";
 import Sentence from "@/components/Sentence.astro";
 import List from "@/components/List.astro";
 import Word from "@/components/Word.astro";
@@ -47,7 +48,7 @@ import Practice from "@/components/Practice.astro";
 
 Il existe deux types de questions :
 
-* *Questions en oui ou non*. Ce sont des questions auxquelles on répond par l'affirmative ou la négative (oui ou non). 
+* *Questions en oui ou non*. Ce sont des questions auxquelles on répond par l'affirmative ou la négative (oui ou non).
 * *Questions ouvertes*. Ce sont des questions pour lesquelles plusieurs réponses sont possibles : qui a fait ça ? qu'est-ce qu'il a fait ? à qui ? où ? quand ? pourquoi ?
 
 ## Questions en oui ou non
@@ -112,4 +113,4 @@ Vous pouvez voir que **󱥙 seme** remplace la réponse -- le reste de la phrase
 <Practice exercises={frontmatter.practice} />
 
 ## Voir aussi
-* [FAQ : Comment dire 'faire' ?](/fr/doing/)
+* <Link url="doing" />

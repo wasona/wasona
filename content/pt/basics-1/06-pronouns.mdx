@@ -37,25 +37,26 @@ practice:
     l2: "ona li moku pona."
 ---
 
+import Link from "@/components/Link.astro";
 import Sentence from "@/components/Sentence.astro";
 import List from "@/components/List.astro";
 import Word from "@/components/Word.astro";
 import Practice from "@/components/Practice.astro";
 
-Você provavelmente está cansado de frases longas e classes gramaticais e etc, etc, etc. Vamos nos acalmar um pouco, apontando para coisas:
+Você está provavelmente cansado de frases longas, classes gramaticais, etc., etc., etc. Vamos nos acalmar um pouco, apontando para coisas:
 
 <List>
   <Word sl="ni" m="Isso, aquilo" />
-  <Sentence sl="ni li soweli." m="Isso é um animal." />
-  <Sentence sl="ni li kasi." m="Isso é uma planta." />
-  <Sentence sl="ni li moku suwi." m="Isso é comida doce." />
-  <Sentence sl="ni li suli." m="Isso é importante." />
-  <Sentence sl="ni li pona wawa." m="Isso é incrivelmente bom." />
+  <Word sl="ni li soweli." m="Isso é um animal." />
+  <Word sl="ni li kasi." m="Isso é uma planta." />
+  <Word sl="ni li moku suwi." m="Isso é comida doce." />
+  <Word sl="ni li suli." m="Isso é importante." />
+  <Word sl="ni li pona wawa." m="Isso é incrivelmente bom." />
 </List>
 
 Essas são as nossas primeiras _frases sem um objeto_ e por isso não existe **󱤉 e** nelas!
 
-Você pode estar se perguntando: **󱤧 li** inicia o verbo. Mas onde ele está? No português, é o verbo 'ser' ou 'estar'. Em toki pona, não existe o verbo 'ser', ou o verbo 'estar'. Invés disso, quando preenchemos o papel do verbo na frase, palavras automaticamente incluem o verbo 'ser/estar' em seus significados: **󱥢 soweli** 'ser um animal', **󱥣 suli** 'ser importante'.
+Você pode estar se perguntando: **󱤧 li** inicia o verbo... Mas onde ele está? No português, é o verbo 'ser' ou 'estar'. Em toki pona, não existe o verbo 'ser' ou o verbo 'estar'. Invés disso, quando preenchemos o papel do verbo na frase, palavras incluem automaticamente os verbos 'ser' ou 'estar' nos seus significados: **󱥢 soweli** 'ser um animal', **󱥣 suli** 'ser importante'.
 
 Agora que já vimos um pronome, vamos ver mais alguns:
 
@@ -90,4 +91,4 @@ Toki pona tem uma regra especial: quando **󱤴 mi** ou **󱥞 sina** é o sujei
 <Practice exercises={frontmatter.practice} />
 
 ## Veja também
-* [P: 'li' significa 'ser/estar'?](/pt/li-and-is/)
+* <Link url="li-and-is" />

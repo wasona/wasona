@@ -64,7 +64,7 @@ practice:
   - l1: "meine putzige kleine Taube"
     l2: "waso lili suwi mi"
     junkChips: ["e"]
-    alsoAccept: 
+    alsoAccept:
     - "waso lili mi suwi"
     - "waso suwi lili mi"
     - "waso suwi mi lili"
@@ -72,6 +72,7 @@ practice:
     - "waso mi lili suwi"
 ---
 
+import Link from "@/components/Link.astro";
 import Sentence from "@/components/Sentence.astro";
 import List from "@/components/List.astro";
 import Word from "@/components/Word.astro";
@@ -81,11 +82,11 @@ Du bist vermutlich langsam ermüdet von langen Sätzen und Wortarten. Drehen wir
 
 <List>
   <Word sl="ni" m="das hier, das da; dieses" />
-  <Sentence sl="ni li soweli." m="Das ist ein Tier." />
-  <Sentence sl="ni li kasi." m="Das ist eine Pflanze." />
-  <Sentence sl="ni li moku suwi." m="Das ist süßes Essen." />
-  <Sentence sl="ni li suli." m="Das ist wichtig." />
-  <Sentence sl="ni li pona wawa." m="Das ist supergut." />
+  <Word sl="ni li soweli." m="Das ist ein Tier." />
+  <Word sl="ni li kasi." m="Das ist eine Pflanze." />
+  <Word sl="ni li moku suwi." m="Das ist süßes Essen." />
+  <Word sl="ni li suli." m="Das ist wichtig." />
+  <Word sl="ni li pona wawa." m="Das ist supergut." />
 </List>
 
 Das sind unsere ersten Sätze *ohne* Objekt, also gibt es kein **󱤉 e** in diesen Sätzen!
@@ -125,4 +126,4 @@ Toki Pona hat eine besondere Regel: Wenn **󱤴 mi** oder **󱥞 sina** das Subj
 <Practice exercises={frontmatter.practice} />
 
 ## Siehe auch
-* [F: Bedeutet 'li' 'ist'?](/de/li-and-is/)
+* <Link url="li-and-is" />

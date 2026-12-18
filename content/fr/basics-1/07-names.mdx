@@ -29,6 +29,7 @@ practice:
     junkChips: ["li"]
 ---
 
+import Link from "@/components/Link.astro";
 import Sentence from "@/components/Sentence.astro";
 import List from "@/components/List.astro";
 import Word from "@/components/Word.astro";
@@ -36,7 +37,7 @@ import Practice from "@/components/Practice.astro";
 
 ## Noms propres
 
-Pointer les choses, c'est bien, mais des fois il faut aussi être plus spécifique. 
+Pointer les choses, c'est bien, mais des fois il faut aussi être plus spécifique.
 
 Bientôt chez vous : les noms propres ! Une technologie révolutionnaire qui permet à toute la famille de parler de choses ou de personnes spécifiques !
 
@@ -98,5 +99,5 @@ Entraînons-nous à utiliser les nouveaux mots :
 <Practice exercises={frontmatter.practice} />
 
 ## Voir aussi
-* [FAQ: Quel est mon nom en toki pona ?](/fr/make-a-name)
-* [FAQ: En sitelen pona, les noms propres sont très longs. Comment faire pour les raccourcir ?](/fr/simpler-cartouches)
+* <Link url="make-a-name" />
+* <Link url="simpler-cartouches" />

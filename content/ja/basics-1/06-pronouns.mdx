@@ -43,7 +43,7 @@ practice:
   - l1: "あの人は良く食べる。"
     l2: "ona li moku pona."
     junkChips: ["e"]
-- title: "3. さらに演習"
+- title: "3. More practice"
   tasks:
   - l1: "この強いカブトムシ"
     l2: "pipi wawa ni"
@@ -64,7 +64,7 @@ practice:
   - l1: "私の小さなかわいいハト"
     l2: "waso lili suwi mi"
     junkChips: ["e"]
-    alsoAccept: 
+    alsoAccept:
     - "waso lili mi suwi"
     - "waso suwi lili mi"
     - "waso suwi mi lili"
@@ -72,6 +72,7 @@ practice:
     - "waso mi lili suwi"
 ---
 
+import Link from "@/components/Link.astro";
 import Sentence from "@/components/Sentence.astro";
 import List from "@/components/List.astro";
 import Word from "@/components/Word.astro";
@@ -82,19 +83,19 @@ import Practice from "@/components/Practice.astro";
 {/* A note for translators */}
 {/*
   By "pointing at things", I mean standing in a room
-  and pointing a finger at objects in your eyesight. 
+  and pointing a finger at objects in your eyesight.
 */}
 
 <List>
   <Word sl="ni" m="これ、これら、この、それ、それら、その、あれ、あれら、あの" />
-  <Sentence sl="ni li soweli." m="これは獣だ。" />
-  <Sentence sl="ni li kasi." m="これは植物だ。" />
-  <Sentence sl="ni li moku suwi." m="これはあまい食べ物だ。" />
-  <Sentence sl="ni li suli." m="これは重要だ。" />
-  <Sentence sl="ni li pona wawa." m="これはすごく良い。" />
+  <Word sl="ni li soweli." m="これはけものだ。" />
+  <Word sl="ni li kasi." m="これは植物だ。" />
+  <Word sl="ni li moku suwi." m="これはあまい食べ物だ。" />
+  <Word sl="ni li suli." m="これは重要だ。" />
+  <Word sl="ni li pona wawa." m="これはすごく良い。" />
 </List>
 
-この文章には目的語が無いので、**󱤉 e** が必要ありません！　また、「だ。」や「だった。」などは、トキポナ語には訳しません。
+この文章には目的語が無いので、**󱤉 e** が必要ありません！　また、「だ。」や「だった。」などは、トキポナには訳しません。
 
 {/* A note for translators */}
 {/*
@@ -139,11 +140,11 @@ import Practice from "@/components/Practice.astro";
   <Sentence sl="sina sona e suli kasi." m="あなたは木の大きさを知っている。" />
 </List>
 
-トキポナ語では、**󱤴 mi** や **󱥞 sina** が主語である文が多いので、**󱤴 mi** と **󱥞 sina** の後にあるはずの **󱤧 li** は略されます。
+トキポナでは、**󱤴 mi** や **󱥞 sina** が主語である文が多いので、**󱤴 mi** と **󱥞 sina** の後にあるはずの **󱤧 li** は略されます。
 
 ## コロン
 
-コロン（:）は、文の後に具体的な情報を追加するときに使う記号です。トキポナ語だけでなく、英語などの言語ではよく使いますが、日本語ではあまり現れません。トキポナ語では特に誰かが何かを言ったということを表すときによく使います。
+コロン（:）は、文の後に具体的な情報を追加するときに使う記号です。トキポナだけでなく、英語などの言語ではよく使いますが、日本語ではあまり現れません。トキポナでは特に誰かが何かを言ったということを表すときによく使います。
 
 <List>
   <Sentence sl="mi toki e ni: mi moku e kasi" m="私は言う。「私は植物を食べる」と。" />
@@ -152,4 +153,4 @@ import Practice from "@/components/Practice.astro";
 <Practice exercises={frontmatter.practice} />
 
 ## 参考
-* [Q. li は「は」や「が」と同じ意味なの？](/ja/li-and-is/)
+* <Link url="li-and-is" />

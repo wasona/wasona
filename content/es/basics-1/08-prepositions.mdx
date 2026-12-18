@@ -3,7 +3,30 @@ slug: "es/08"
 title: "Lección 8: Preposiciones"
 description: "¡Aprende weka, pana, kama, awen, tawa, lon, tan!"
 practice:
-- title: "1. Revise"
+- title: "1. Vocabulario"
+  tasks:
+  - l1: "quitar"
+    l2: "weka"
+    junkChips: ["pana", "kama", "ma"]
+  - l1: "dar"
+    l2: "pana"
+    junkChips: ["weka", "awen", "sona"]
+  - l1: "venir"
+    l2: "kama"
+    junkChips: ["weka", "awen", "pana"]
+  - l1: "quedarse"
+    l2: "awen"
+    junkChips: ["kama", "weka", "pana"]
+  - l1: "hacia"
+    l2: "tawa"
+    junkChips: ["lon", "e", "tan"]
+  - l1: "en"
+    l2: "lon"
+    junkChips: ["e", "tan", "tawa"]
+  - l1: "desde"
+    l2: "tan"
+    junkChips: ["tawa", "lon", "e"]
+- title: "2. Repaso"
   tasks:
   - l1: "en Inglaterra"
     l2: "lon ma Inli"
@@ -11,24 +34,50 @@ practice:
     l2: "tawa jan Ali"
   - l1: "Quitaste el bicho de la casa."
     l2: "sina weka e pipi tan tomo."
+    junkChips: ["li"]
   - l1: "Me gustan las plantas. (Las plantas son buenas para mí.)"
     l2: "kasi li pona tawa mi."
+    junkChips: ["e"]
   - l1: "Le di una oruga al pájaro."
     l2: "mi pana e pipi tawa waso."
+    junkChips: ["li"]
   - l1: "La gente permanece en la casa."
     l2: "jan li awen lon tomo."
+    junkChips: ["e"]
   - l1: "Noa va a Francia."
     l2: "jan Nowa li tawa ma Kanse."
+    junkChips: ["e"]
   - l1: "Toronto está en Canadá."
     l2: "ma tomo Towano li lon ma Kanata."
+    junkChips: ["e"]
+    alsoAccept: ["ma Towano li lon ma Kanata."]
+- title: "3. Más práctica"
+  tasks:
+  - l1: "Hay un pájaro en el restaurante."
+    l2: "waso li lon tomo moku."
+    junkChips: ["e"]
+  - l1: "Mi gato se me escapó."
+    l2: "soweli mi li weka tan mi."
+    junkChips: ["e"]
+  - l1: "Me quedo a causa de ti."
+    l2: "mi awen tan sina."
+    junkChips: ["e"]
+  - l1: "La geografía es importante para mí."
+    l2: "sona ma li suli tawa mi."
+    junkChips: ["e"]
+  - l1: "San Francisco está en Estados Unidos."
+    l2: "ma Sanpansiko li lon ma Mewika."
+    junkChips: ["e"]
+  - l1: "El ave protege su nido."
+    l2: "waso li awen e tomo ona."
+    junkChips: ["tawa"]
 ---
 
+import Link from "@/components/Link.astro";
 import Sentence from "@/components/Sentence.astro";
 import List from "@/components/List.astro";
 import Word from "@/components/Word.astro";
 import Practice from "@/components/Practice.astro";
-
-## Preposiciones
 
 Ahora que conocemos algunos países, ¡hablemos de viajar! Pero, ¿cómo se dice "ir a" y "venir de"? Para eso, necesitaremos algunos verbos y preposiciones: 
 
@@ -37,6 +86,11 @@ Ahora que conocemos algunos países, ¡hablemos de viajar! Pero, ¿cómo se dice
   <Word sl="pana" m="dar, poner" />
   <Word sl="kama" m="venir, llegar" />
   <Word sl="awen" m="quedarse, permanecer, proteger" />
+</List>
+
+Al lado de estos verbos a menudo encontrarás preposiciones:
+
+<List>
   <Word sl="tawa" m="a, hacia, para" />
   <Word sl="lon" m="en, sobre" />
   <Word sl="tan" m="de, desde, a causa de" />
@@ -94,5 +148,5 @@ Practiquemos con estas frases:
 <Practice exercises={frontmatter.practice} />
 
 ## Véase también
-* [Q: ¿Me tengo que memorizar los nombres de idiomas y países?](/es/languages-countries/)
-* [Q: ¿'jan li toki Inli' no es un poco raro?](/es/named-verbs/)
+* <Link url="languages-countries" />
+* <Link url="named-verbs" />
