@@ -1,0 +1,111 @@
+---
+slug: "vi/04"
+title: "bài 4: tính từ"
+description: "Học suli, lili, pona, ike, wawa, suwi!"
+practice:
+- title: "1. Từ vựng"
+  tasks:
+  - l1: "lớn"
+    l2: "suli"
+    junkChips: ["lili", "wawa", "sona"]
+  - l1: "bé"
+    l2: "lili"
+    junkChips: ["suli", "suwi", "pona"]
+  - l1: "tốt"
+    l2: "pona"
+    junkChips: ["ike", "kasi", "suwi"]
+  - l1: "tệ"
+    l2: "ike"
+    junkChips: ["wawa", "pipi", "suli"]
+  - l1: "khoẻ"
+    l2: "wawa"
+    junkChips: ["suli", "soweli", "lili"]
+  - l1: "dễ thương"
+    l2: "suwi"
+    junkChips: ["pona", "waso", "lili"]
+- title: "2. Ôn tập"
+  tasks:
+  - l1: "con động vật dễ thương"
+    l2: "soweli suwi"
+  - l1: "con côn trùng tệ"
+    l2: "pipi ike"
+  - l1: "con chim khoẻ"
+    l2: "waso wawa"
+  - l1: "Con chim biết con động vật khoẻ."
+    l2: "waso li sona e soweli wawa."
+    junkChips: ["lili"]
+  - l1: "Con côn trùng nhỏ thấy con động vật to."
+    l2: "pipi lili li lukin e soweli suli."
+    junkChips: ["wawa"]
+---
+
+import Sentence from "@/components/Sentence.astro";
+import List from "@/components/List.astro";
+import Word from "@/components/Word.astro";
+import Practice from "@/components/Practice.astro";
+
+Giờ bạn đã biết một vài danh từ (sự vật) và động từ (hành động). Giờ là lúc thêm tính từ (miêu tả)! Hãy học thuộc vài từ nào:
+
+<List>
+  <Word sl="suli" m="lớn, quan trọng" />
+  <Word sl="lili" m="nhỏ, trẻ" />
+  <Word sl="pona" m="tốt, thoải mái" />
+  <Word sl="ike" m="tồi tệ, khó chịu" />
+  <Word sl="wawa" m="mạnh, tuyệt" />
+  <Word sl="sona" m="biết nhiều, khôn" />
+  <Word sl="suwi" m="dễ thương, ngọt ngào" />
+</List>
+
+Trong tiếng Toki Pona, tính từ đứng sau danh từ, giống như trong tiếng Việt:
+
+<List>
+  <Word sl="soweli suli" m="con động vật lớn" />
+  <Word sl="pipi lili" m="con bọ nhỏ" />
+  <Word sl="waso suwi" m="con chim dễ thương" />
+</List>
+
+
+{/* A note for translators */}
+{/*
+  If your language puts adjectives after nouns, just like Toki Pona,
+  please highlight this as a nice similarity between the two languages.
+*/}
+
+Hãy làm vài câu kèm miêu tả:
+
+<List>
+  <Sentence
+    sl="waso li lukin e soweli suwi."
+    m="Con chim thấy con động vật dễ thương."
+  />
+  <Sentence
+    sl="soweli wawa li moku e kasi suli."
+    m="Con động vật mạnh ăn cây to."
+  />
+  <Sentence
+    sl="pipi ike li moku lili e soweli."
+    m="Con bọ xấu tính ăn một ít động vật."
+  />
+</List>
+
+Nếu những câu này trông dài dòng và gây chán, đừng lo! Chúng ta sẽ nhanh chóng xét những câu ngắn hơn mà. Hãy nhớ: **󱤧 li** và **󱤉 e** là những trợ thủ đắc lực! Chúng sẽ giúp bạn tách một câu dài thành ba phần: chủ ngữ, động từ và tân ngữ:
+
+<List>
+  <Word sl="waso sona..." m="Chim khôn..."/>
+  <Word sl="...li sona pona..." m="...am hiểu (biết + giỏi)..."/>
+  <Word sl="...e pipi lili." m="...bọ nhỏ."/>
+  <Sentence
+    sl="waso sona li sona pona e pipi lili."
+    m="Con chim khôn am hiểu về bọ nhỏ."
+  />
+</List>
+
+Điều thú vị là, trong tiếng Toki Pona, tính từ có thể đi với cả danh từ lẫn động từ: cắn ít_ ~ _moku lili_, _biết giỏi ~ _sona pona_. Phần lớn tính từ trong tiếng Việt cũng có đặc điểm này, như các vị dụ trên.
+
+{/* A note for translators */}
+{/*
+  If your language also uses the same words as adjectives and adverbs,
+  please highlight this as a nice similarity between the two languages.
+*/}
+
+<Practice exercises={frontmatter.practice} />
