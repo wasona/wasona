@@ -1,5 +1,5 @@
 {
-  "Index": "Index",
+  "Index": "Inhalt",
   "Next": "Weiter",
   "Previous": "Zurück",
   "Translation": "Übersetzung",
@@ -15,8 +15,8 @@
   "Back": "Hinten",
 
   "translate": "Übersetze den Satz",
-  "check": "prüfen",
-  "continue": "weiter",
+  "check": "Prüfen",
+  "continue": "Weiter",
   "incorrect": "❌ Nicht ganz. Richtige Antwort: ",
   "correct": "✅ Korrekt! Sehr gut!",
   "done": "🎉 Alle Übungen abgeschlossen!"
