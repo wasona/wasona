@@ -1,0 +1,149 @@
+---
+slug: "vi/06"
+title: "bài 6: đại từ"
+description: "Học ni, mi, sina, ona!"
+practice:
+- title: "1. Từ vựng"
+  tasks:
+  - l1: "đây"
+    l2: "ni"
+    junkChips: ["mi", "sina", "ona"]
+  - l1: "tôi"
+    l2: "mi"
+    junkChips: ["ni", "sina", "ona"]
+  - l1: "bạn"
+    l2: "sina"
+    junkChips: ["ni", "mi", "ona"]
+  - l1: "họ"
+    l2: "ona"
+    junkChips: ["ni", "mi", "sina"]
+- title: "2. Ôn tập"
+  tasks:
+  - l1: "Đây là cây ngọt."
+    l2: "ni li kasi suwi."
+    junkChips: ["e"]
+  - l1: "Đó là mắt to."
+    l2: "ni li lukin suli."
+    junkChips: ["e"]
+  - l1: "Mắt bạn to."
+    l2: "lukin sina li suli."
+    junkChips: ["e"]
+  - l1: "Chim này bé."
+    l2: "waso ni li lili."
+    junkChips: ["e"]
+  - l1: "Con bọ xấu tính ăn cây của tôi."
+    l2: "pipi ike li moku e kasi mi."
+    junkChips: ["ona"]
+  - l1: "Bạn dễ thương."
+    l2: "sina suwi."
+    junkChips: ["li"]
+  - l1: "Tôi thấy họ."
+    l2: "mi lukin e ona."
+    junkChips: ["li"]
+  - l1: "Họ ăn giỏi."
+    l2: "ona li moku pona."
+    junkChips: ["e"]
+- title: "3. Luyện thêm"
+  tasks:
+  - l1: "con bọ khoẻ này"
+    l2: "pipi wawa ni"
+    junkChips: ["mi"]
+    alsoAccept: ["pipi ni wawa"]
+  - l1: "Tôi biết rõ sức mạnh của bạn."
+    l2: "mi sona pona e wawa sina."
+    junkChips: ["li"]
+  - l1: "Biết về chim là quan trọng."
+    l2: "sona waso li suli."
+    junkChips: ["e"]
+  - l1: "Cây của họ to gớm."
+    l2: "kasi ona li suli ike."
+    junkChips: ["e"]
+  - l1: "Lòng tốt của bạn đã làm tôi mạnh lên."
+    l2: "pona sina li wawa e mi."
+    junkChips: ["ike"]
+  - l1: "bồ câu nhỏ dễ thương của tôi"
+    l2: "waso lili suwi mi"
+    junkChips: ["e"]
+    alsoAccept: 
+    - "waso lili mi suwi"
+    - "waso suwi lili mi"
+    - "waso suwi mi lili"
+    - "waso mi suwi lili"
+    - "waso mi lili suwi"
+---
+
+import Sentence from "@/components/Sentence.astro";
+import List from "@/components/List.astro";
+import Word from "@/components/Word.astro";
+import Practice from "@/components/Practice.astro";
+
+Có lẽ bạn đã quá chán những câu dài và các lí thuyết vớ vẩn về loại từ. Giờ ta sẽ giảm tải, bằng cách điểm mặt chỉ tên những thứ gần gũi hơn:
+
+{/* A note for translators */}
+{/*
+  By "pointing at things", I mean standing in a room
+  and pointing a finger at objects in your eyesight. 
+*/}
+
+<List>
+  <Word sl="ni" m="này, đó, kia" />
+  <Sentence sl="ni li soweli." m="Đó là con vật." />
+  <Sentence sl="ni li kasi." m="Đó là cây." />
+  <Sentence sl="ni li moku suwi." m="Đó là đồ ăn ngọt." />
+  <Sentence sl="ni li suli." m="Điều đó quan trọng." />
+  <Sentence sl="ni li pona wawa." m="Cái này tốt cực kì." />
+</List>
+
+Những câu trên là những câu đầu tiên _không có tân ngữ_, cho nên sẽ không có **󱤉 e** nào cả!
+
+Có thể bạn sẽ tự hỏi: **󱤧 li** đánh dấu nơi bắt đầu động từ. Thế động từ nằm ở đâu? Trong tiếng Việt, từ gần nhất với 'li' là động từ 'là' như một số ví dụ trên, và kết từ 'thì', ngoài ra còn có thể dùng từ 'ở' cho rõ nghĩa hơn. Trong tiếng Toki Pona, không có động từ 'là'. Thay vào đó, khi đứng vào vị trí của động từ, nó sẽ ngầm có thêm từ nối tương ứng với 'là' và 'thì': **󱥢 soweli** 'là động vật', **󱥣 suli** '(thì) quan trọng'. Thực ra, trong tiếng Việt, nhiều khi có thể viết liền chủ ngữ và tính từ, như một số ví dụ trên. Khi này, nếu coi phần đằng sau chủ ngữ là vị ngữ, có thể coi **󱤧 li** dùng để đánh dấu nơi bắt đầu vị ngữ.
+
+{/* A note for translators */}
+{/*
+  Your language may not have a verb that is exactly like 'to be'.
+  If your sentences look more like "I animal", "I important", please consider
+  sentences in the past, or future, or commands, or imaginary situations --
+  it is likely that a 'be'-like verb comes up in those.
+*/}
+
+Giờ ta đã học về một đại từ, hãy học thêm vài từ:
+
+<List>
+  <Word sl="mi" m="tôi, ta, tao, tớ; của tôi, của chúng tôi" />
+  <Word sl="sina" m="bạn, mày; của bạn, của mày" />
+  <Word sl="ona" m="họ, nó, chúng; của họ, của chúng" />
+</List>
+
+{/* A note for translators */}
+{/*
+  List only the pronouns that are commonly used in daily life.
+  It is likely that your language has more translations for "sina"
+  and fewer translations for "ona" than English.
+*/}
+
+Hãy luyện cách dùng **󱤴 mi**, **󱥞 sina**, **󱥆 ona**, và **󱥁 ni** trong câu:
+
+<List>
+  <Sentence sl="kasi ni li suli." m="Cây này lớn." />
+  <Sentence sl="sona sina li wawa." m="Kiến thức của bạn thì tuyệt." />
+  <Sentence sl="pipi ni li pipi mi." m="Con bọ này là bọ của tôi." />
+  <Sentence sl="waso sina li lukin e mi." m="Chim bạn thấy tôi." />
+  <Sentence sl="waso li moku e pipi ni." m="Con chim ăn con bọ này." />
+  <Sentence sl="soweli mi li moku e kasi ona." m="Động vật của tôi ăn thực vật của nó." />
+</List>
+
+Chắc hẳn bạn đã làm quen với những câu như trên! Trong hầu hếu vị trí trong câu, đại từ có cách dùng cũng giống như danh từ thông thường và tính từ. Nhưng có chuyện lạ xảy ra khi **󱤴 mi** hoặc **󱥞 sina** là chủ ngữ trong câu:
+
+<List>
+  <Sentence sl="mi wawa." m="Tôi khoẻ." />
+  <Sentence sl="sina lukin e moku." m="Bạn thấy thức ăn." />
+  <Sentence sl="mi sona e kasi suli." m="Tôi biết cây to." />
+  <Sentence sl="sina sona e suli kasi." m="Bạn biết kích thước của cái cây." />
+</List>
+
+Tiếng Toki Pona có một quy tắc đặc biệt: khi **󱤴 mi** hoặc **󱥞 sina** là chủ ngữ của câu, ta bỏ **󱤧 li** thường theo sau chủ ngữ đi. Lý do là vì những câu bắt đầu bằng **󱤴 mi** hoặc **󱥞 sina** rất hay gặp!
+
+<Practice exercises={frontmatter.practice} />
+
+## Xem thêm
+* [Q: does 'li' mean 'is'?](/vi/li-and-is/)
