@@ -1,0 +1,105 @@
+---
+slug: "zh/26"
+title: "第二十六课：爱情与身份"
+description: "学习这些单词：olin、unpa、mama、mije、meli、tonsi、和 en！"
+practice:
+- title: "1. 词汇回顾"
+  tasks:
+  - l1: "爱情"
+    l2: "olin"
+    junkChips: ["pilin", "wile", "pan"]
+  - l1: "性交"
+    l2: "unpa"
+    junkChips: ["palisa", "lupa", "pilin"]
+  - l1: "家长"
+    l2: "mama"
+    junkChips: ["olin", "jan", "soko"]
+  - l1: "男"
+    l2: "mije"
+    junkChips: ["tonsi", "meli", "suno"]
+  - l1: "女"
+    l2: "meli"
+    junkChips: ["mije", "tonsi", "suno"]
+  - l1: "非二元性别"
+    l2: "tonsi"
+    junkChips: ["mije", "meli", "suno"]
+  - l1: "（合并主语）"
+    l2: "en"
+    junkChips: ["ala", "lete", "sin"]
+- title: "2. 练习"
+  tasks:
+  - l1: "我爸爸很爱我妈妈。"
+    l2: "mama mije mi li olin e mama meli mi."
+    junkChips: ["pona"]
+    alsoAccept:
+      - "mama mi mije li olin e mama mi meli."
+      - "mama mi li olin e mama mi." # lol
+  - l1: "我的女朋友很温和。"
+    l2: "meli mi li suwi."
+    junkChips: ["pi"]
+  - l1: "我喜欢女生、男生、和非二元性别的人。"
+    l2: "meli en mije en tonsi li pona tawa mi."
+    junkChips: ["e"]
+---
+
+import Sentence from "@/components/Sentence.astro";
+import List from "@/components/List.astro";
+import Word from "@/components/Word.astro";
+import Practice from "@/components/Practice.astro";
+
+我们已经知道 **󱤧󱥔󱥩󱤴 ... li pona tawa mi** 通常用来表述 「我喜欢……」的方法。 当然，我们亦懂得使用 **󱥔󱤼 pona mute** 来表达我们**特别喜欢**一个人。但是这跟「**爱**一个人」不同啊！那么让我们看看关于爱情的单词，和怎么称呼我们爱的人：
+
+<List>
+  <Word sl="olin" m="爱情" />
+  <Word sl="unpa" m="性交" />
+  <Word sl="mama" m="家长" />
+  <Word sl="mije" m="男性，男性化的，丈夫" />
+  <Word sl="meli" m="女性，女性化的，妻子" />
+  <Word sl="tonsi" m="非二元性别，非常规性别；跨性别" />
+</List>
+{/* tonsi here uses the article names used in Chinese Wikipedia 
+  not sure my translation of masculine/feminine akin to wan Tansin's analysis is good or not*/}
+
+{/* A note for translators */}
+{/*
+  The definition for "tonsi" can be difficult to translate.
+  Please check the queer communities in your language, see what words they prefer.
+
+  Although I list "trans" for tonsi, this is not super central to the word.
+  Trans women usually call themselves meli, and trans men usually call themselves mije.
+  In the end, everyone chooses the label they like best.
+*/}
+
+很多教程会以「男人，女人，女孩，男孩，妈妈，爸爸」这类型的单词作开始。不过在道本语里，性别并没有那么重要。您不会在每个句子里看见 **󱤵 mije**、**󱤳 meli**、**󱥾 tonsi** 这些单词。它们往往只会在谈及性别角色或其互相关系的话题里出现。
+
+<List>
+  <Sentence sl="mi olin e mije mi." m="我爱我男朋友。"/>
+  <Sentence sl="mama o!" m="妈妈！（或）爸爸！"/>
+  <Sentence sl="mi olin e meli." m="我喜欢女生。"/>
+</List>
+
+「非二元性别」是一个来自西方文化的单词，但是与男女不同的身份亦存在于很多不同文化里，比如斯基泰人的 [Enarei](https://en.wikipedia.org/wiki/Enaree)、波里尼西亚的 [Fa'afafine](https://zh.wikipedia.org/wiki/Fa%27afafine)、泰国的 [Kathoey](https://zh.wikipedia.org/wiki/Kathoey) 等。您可以使用 **󱥾 tonsi** 来表示这些身份。**󱥾 tonsi** 并不意味某个特定的文化。
+
+这些例子或于谈及性别的时候出现：
+
+<List>
+  <Sentence sl="len mi li mije." m="我以男装打扮。" />
+  <Sentence sl="jan olin mi li tonsi." m="我的伴侣是非二元性别的。" />
+  <Sentence sl="mi meli e sijelo mi kepeken misikeke." m="我用药物来让我变得更女​性​化。" />
+</List>
+
+## 多个主语
+
+我们已经学会使用 *'e ... e ...'* 在句子中添加更多宾语，以及使用 *'li ... li ...'* 在句子中添加更多谓语。但是我们并不可以直接把两个主语放在句子前面，否则我们会难以分辨两个主语的边界是在那儿。因此，我们可以使用一个新的虚词并放在两个主语中间：
+
+<List>
+  <Word sl="en" m="合并主语的虚词" />
+  <Sentence sl="mi en ona li toki." m="我和她在聊天。" />
+  <Sentence sl="soweli en waso li utala." m="陆地动物与鸟儿在打架" />
+  <Sentence sl="meli en mije li unpa." m="女人与男人在性交。" />
+</List>
+
+<Practice exercises={frontmatter.practice} />
+
+## 拓展阅读
+* [一篇更深入讨论关于道本语与性别的文章，由 wan Tansin 写作（英）](https://essays-by.tamz.in/there-is-no-gender-in-toki-pona/)
