@@ -6,12 +6,12 @@ interface Props {
 }
 const { url } = Astro.props;
 
-const icons = import.meta.glob<string>("../icons/*.svg", {
+const icons = import.meta.glob<string>("../assets/icons/*.svg", {
   eager: true,
   query: "?raw",
   import: "default",
 });
-const icon = icons[`../icons/${url.split("/")[1]}.svg`];
+const icon = icons[`../assets/icons/${url.split("/")[1]}.svg`];
 let post = postsById.get(url)!;
 let title = post.data.title;
 let desc = post.data.description;
